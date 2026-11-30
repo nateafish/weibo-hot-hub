@@ -14,7 +14,7 @@ import httpx
 
 from .topic import TopicBundle
 from .ai_search import REFERENCE_CATEGORIES, AiAnswer, fetch_reference_posts, reference_list_url
-from .weibo import Post
+from .weibo import ENGAGEMENT_FIELDS, INTERACTION_FIELDS, Post
 
 
 def slug_id(value: str) -> str:
@@ -121,21 +121,27 @@ def save_post_pages(
     topic_id: str,
     captured_at: datetime,
     pages: Iterable[Iterable[Post]],
+    *,
+    capture_engagement: bool = True,
 ) -> list[Path]:
     topic_root = root / "topics" / slug_id(topic_id)
     objects = topic_root / "posts" / "objects"
     index_pages: list[list[str]] = []
     accounts: dict[str, dict[str, Any]] = {}
+    engagement: dict[str, dict[str, Any]] = {}
     written: list[Path] = []
     for page in pages:
         mids: list[str] = []
         for post in page:
             mids.append(post.mid)
+            if capture_engagement and post.mid not in engagement:
+                engagement[post.mid] = _post_engagement(post)
             if post.account:
                 accounts.setdefault(post.mid, post.account)
             object_path = objects / f"{post.mid}.json"
             if not object_path.exists():
                 record = asdict(post)
+                record.pop("engagement")
                 if not post.account:
                     record.pop("account")
                 atomic_json(object_path, record)
@@ -157,10 +163,38 @@ def save_post_pages(
             "pages": index_pages,
             "unique_posts": len({mid for page in index_pages for mid in page}),
             **({"accounts": accounts} if accounts else {}),
+            **({"engagement": engagement} if capture_engagement else {}),
         },
     )
     written.append(index_path)
     return written
+
+
+def _post_engagement(post: Post | None) -> dict[str, Any]:
+    if post is not None and post.engagement is not None:
+        return post.engagement
+    return {**dict.fromkeys(ENGAGEMENT_FIELDS), "raw": {}, "source": None, "observed_at": None}
+
+
+def _reference_engagement(search_post: Post | None, reference_post: Post | None) -> dict[str, Any]:
+    search = _post_engagement(search_post)
+    reference = _post_engagement(reference_post)
+    if not any(search[key] is not None for key in ENGAGEMENT_FIELDS):
+        return reference if reference["source"] is not None else search
+    supplemented = [
+        key for key in ENGAGEMENT_FIELDS if search[key] is None and reference[key] is not None
+    ]
+    if not supplemented:
+        return search
+    return {
+        **search,
+        **{key: reference[key] for key in supplemented},
+        "raw": {**search["raw"], **{key: reference["raw"][key] for key in supplemented}},
+        "field_observations": {
+            key: {"source": reference["source"], "observed_at": reference["observed_at"]}
+            for key in supplemented
+        },
+    }
 
 
 def save_ai_answer(
@@ -172,6 +206,7 @@ def save_ai_answer(
     *,
     reference_http: httpx.Client | None = None,
     known_posts: Iterable[Post] = (),
+    capture_hour: datetime | None = None,
 ) -> Path | None:
     if answer.refused or not answer.markdown:
         return None
@@ -185,6 +220,12 @@ def save_ai_answer(
         answer_revision,
         [references.percentages, list(references.members.items())] if references else None,
     ])
+    reference_snapshot = None
+    if capture_hour is not None and references and references.members:
+        reference_snapshot = (
+            topic_root / "reference-index" / capture_hour.strftime("%Y/%m/%d/%H")
+            / f"{captured_at:%H%M%S}-{revision[:8]}.json"
+        )
     state = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
     previous_path = state.get("path")
     previous = topic_root / previous_path if previous_path else None
@@ -196,8 +237,10 @@ def save_ai_answer(
         existing = json.loads(trace_path.read_text(encoding="utf-8")) if trace_path.exists() else None
         if existing is None or state.get("revision_sha256") == revision:
             _save_answer_thinking(previous, answer)
-            if existing is None or any(not post.get("username") for post in existing["posts"]):
-                _save_answer_references(trace_path, captured_at, answer, source_url, reference_http, known_posts, existing)
+            _archive_answer_references(
+                topic_root, previous, captured_at, answer, source_url, reference_http,
+                known_posts, existing, capture_hour, reference_snapshot,
+            )
             if state.get("revision_sha256") != revision:
                 atomic_json(state_path, {**state, "revision_sha256": revision})
             return None
@@ -232,10 +275,13 @@ def save_ai_answer(
         sources = "\n\n## 信源\n\n" + "\n".join(
             f"- {url}" for url in answer.sources
         )
-    if references:
-        _save_answer_references(output.with_suffix(".references.json"), captured_at, answer, source_url, reference_http, known_posts)
-    _save_answer_thinking(output, answer)
     _atomic_text(output, f"---\n{metadata}\n---\n\n{answer.markdown}{sources}\n")
+    if references:
+        _archive_answer_references(
+            topic_root, output, captured_at, answer, source_url, reference_http,
+            known_posts, None, capture_hour, reference_snapshot,
+        )
+    _save_answer_thinking(output, answer)
     atomic_json(
         state_path,
         {
@@ -259,27 +305,61 @@ def _save_answer_thinking(answer_path: Path, answer: AiAnswer) -> None:
         atomic_json(path, {"answer_version": answer.version, "markdown": answer.thinking})
 
 
-def _save_answer_references(
-    path: Path,
+def _archive_answer_references(
+    topic_root: Path,
+    answer_path: Path,
     captured_at: datetime,
     answer: AiAnswer,
     source_url: str,
     http: httpx.Client | None,
     known_posts: Iterable[Post],
-    existing: dict[str, Any] | None = None,
+    existing: dict[str, Any] | None,
+    capture_hour: datetime | None,
+    snapshot: Path | None,
 ) -> None:
     refs = answer.references
     if refs is None:
         return
+    update_trace = existing is None or any(not post.get("username") for post in existing["posts"])
+    save_snapshot = snapshot is not None and not snapshot.exists()
+    if not update_trace and not save_snapshot:
+        return
     prior = {item["mid"]: item for item in existing["posts"]} if existing else {}
     posts = {post.mid: post for post in known_posts if post.mid in refs.members}
-    wanted = {
-        mid for mid in refs.members
-        if not prior.get(mid, {}).get("username") and (mid not in posts or not posts[mid].username)
-    }
-    if existing is None:
-        wanted.update(mid for mid, post in posts.items() if not post.account)
+    wanted: set[str] = set()
+    if update_trace:
+        wanted.update(
+            mid for mid in refs.members
+            if not prior.get(mid, {}).get("username") and (mid not in posts or not posts[mid].username)
+        )
+        if existing is None:
+            wanted.update(mid for mid, post in posts.items() if not post.account)
+    if save_snapshot:
+        wanted.update(
+            mid for mid in refs.members
+            if not all(_post_engagement(posts.get(mid))[key] is not None for key in INTERACTION_FIELDS)
+        )
     resolved = fetch_reference_posts(http, answer.query, wanted) if http is not None and wanted else {}
+
+    if save_snapshot and snapshot is not None and capture_hour is not None:
+        atomic_json(snapshot, {
+            "capture_hour": capture_hour.isoformat(),
+            "captured_at": captured_at.isoformat(),
+            "answer_version": answer.version,
+            "answer_path": str(answer_path.relative_to(topic_root)),
+            "reported_count": len(refs.members),
+            "resolved_count": sum(mid in posts or mid in resolved for mid in refs.members),
+            "posts": [
+                {
+                    "mid": mid,
+                    "category": REFERENCE_CATEGORIES.get(category) if category else None,
+                    "engagement": _reference_engagement(posts.get(mid), resolved.get(mid)),
+                }
+                for mid, category in refs.members.items()
+            ],
+        })
+    if not update_trace:
+        return
 
     rows = []
     for mid, category in refs.members.items():
@@ -315,4 +395,4 @@ def _save_answer_references(
         "posts": rows,
     }
     if trace != existing:
-        atomic_json(path, trace)
+        atomic_json(answer_path.with_suffix(".references.json"), trace)

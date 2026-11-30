@@ -1,5 +1,5 @@
 import json
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -7,6 +7,7 @@ import httpx
 from weibo_hot_hub.ai_search import fetch_ai_answer, message_to_markdown, normalize_ai_answer, reference_list_url
 from weibo_hot_hub.site_export import export_site_data
 from weibo_hot_hub.storage import save_ai_answer
+from weibo_hot_hub.weibo import post_from_mblog
 
 
 CAPTURED = datetime(2026, 8, 12, 20, 0, tzinfo=ZoneInfo("Asia/Shanghai"))
@@ -164,4 +165,64 @@ def test_reference_trace_is_archived_with_the_exact_version(tmp_path, monkeypatc
     assert [p["mid"] for p in traces["v2"]["posts"]] == ["22"]
     assert traces["v2"]["posts"][0]["account"]["badge"] == "无徽标"
     assert traces["v2"]["breakdown"][0]["percent"] == 100
+
+
+def test_same_answer_records_reference_engagement_each_hour(tmp_path) -> None:
+    answer = normalize_ai_answer({
+        "query": "#测试#",
+        "version": "v1",
+        "msg": "正文",
+        "reliable_tips": {"normal_mids": ["11", "22", "33"]},
+    })
+    requests = []
+
+    def respond(request: httpx.Request) -> httpx.Response:
+        requests.append(request.url.params["page"])
+        return httpx.Response(200, text=f'''
+            <div class="card-wrap" mid="22">
+              <a class="name" nick-name="作者">作者</a>
+              <p node-type="feed_list_content">这条微博有100万阅读量</p>
+              <div class="card-act">
+                <a action-type="feed_list_forward">转发 {len(requests)}</a>
+                <a action-type="feed_list_comment">评论</a>
+                <a action-type="fl_like"><em>1.2万</em></a>
+              </div>
+            </div>''')
+
+    with httpx.Client(transport=httpx.MockTransport(respond)) as http:
+        for offset in (0, 1):
+            hour = CAPTURED + timedelta(hours=offset)
+            search_posts = [
+                post_from_mblog({
+                    "id": "11", "reposts_count": offset, "comments_count": 0,
+                    "attitudes_count": 5, "reads_count": 80,
+                    "user": {"screen_name": "作者甲", "verified_type": -1, "verified": False},
+                }),
+                post_from_mblog({"id": "22", "comments_count": 4}),
+            ]
+            result = save_ai_answer(
+                tmp_path, "topic", hour + timedelta(minutes=10), answer, "https://example.com",
+                reference_http=http, known_posts=search_posts, capture_hour=hour,
+            )
+            assert (result is not None) == (offset == 0)
+
+    topic = tmp_path / "topics/topic"
+    [answer_path] = topic.glob("ai/**/*.md")
+    paths = sorted(topic.glob("reference-index/**/*.json"))
+    assert [path.parent.name for path in paths] == ["20", "21"]
+    assert requests == ["1", "1"]
+    for offset, path in enumerate(paths):
+        snapshot = json.loads(path.read_text())
+        assert snapshot["answer_path"] == str(answer_path.relative_to(topic))
+        posts = {row["mid"]: row["engagement"] for row in snapshot["posts"]}
+        assert posts["11"]["reposts_count"] == offset
+        assert posts["11"]["views_count"] == 80
+        assert posts["22"]["reposts_count"] == offset + 1
+        assert posts["22"]["comments_count"] == 4
+        assert posts["22"]["attitudes_count"] == 12_000
+        assert posts["22"]["raw"]["attitudes_count"] == "1.2万"
+        assert posts["22"]["views_count"] is None
+        assert posts["22"]["field_observations"]["reposts_count"]["source"] == "pc_search_card"
+        assert posts["33"]["reposts_count"] is None
+        assert posts["33"]["observed_at"] is None
 

@@ -49,6 +49,8 @@ def test_repair_posts_updates_failed_items(tmp_path, monkeypatch) -> None:
     assert result["summary"]["posts_saved"] == 1
     assert result["topics"][0]["posts"] == "saved"
     assert "posts_error" not in result["topics"][0]
+    [index] = tmp_path.glob("topics/t1/post-index/**/*.json")
+    assert "engagement" not in json.loads(index.read_text())
 
 
 def test_repair_posts_falls_back_to_pc_after_mobile_403(tmp_path, monkeypatch) -> None:

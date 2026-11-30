@@ -7,7 +7,8 @@ import random
 import re
 import time
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import datetime, timezone
+from decimal import Decimal, InvalidOperation
 from typing import Any, Iterable
 from urllib.parse import parse_qs, parse_qsl, urlencode, urlparse
 from zoneinfo import ZoneInfo
@@ -26,6 +27,9 @@ AVATAR_BADGES = {
     "vgold": "金V", "vorange": "橙V", "vyellow": "黄V", "vred": "红V",
     "vblue": "蓝V", "vgrey": "灰V", "club": "达人", "vgirl": "微女郎", "none": "无徽标",
 }
+INTERACTION_FIELDS = ("reposts_count", "comments_count", "attitudes_count")
+ENGAGEMENT_FIELDS = (*INTERACTION_FIELDS, "views_count")
+MOBILE_VIEW_FIELDS = ("views_count", "view_count", "reads_count", "read_count")
 
 
 class LoginRequired(RuntimeError):
@@ -45,6 +49,59 @@ class Post:
     body: str
     url: str | None
     account: dict[str, Any] | None = None
+    engagement: dict[str, Any] | None = None
+
+
+def _engagement_count(value: Any) -> int | None:
+    if type(value) is int:
+        return value if value >= 0 else None
+    if not isinstance(value, str):
+        return None
+    match = re.fullmatch(r"(\d+(?:\.\d+)?)\s*([万亿]?)\+?", value.strip().replace(",", ""))
+    if not match:
+        return None
+    try:
+        number = Decimal(match[1]) * {"": 1, "万": 10_000, "亿": 100_000_000}[match[2]]
+        return int(number) if number == number.to_integral_value() else None
+    except (InvalidOperation, ValueError, OverflowError):
+        return None
+
+
+def _engagement(raw: dict[str, Any], source: str) -> dict[str, Any]:
+    return {
+        **{key: _engagement_count(raw.get(key)) for key in ENGAGEMENT_FIELDS},
+        "raw": raw,
+        "source": source,
+        "observed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    }
+
+
+def _pc_engagement(card: Tag) -> dict[str, Any]:
+    raw: dict[str, Any] = {}
+    action_bar = card.select_one(".card-act")
+    if action_bar is not None:
+        for key, selector in (
+            ("reposts_count", '[action-type="feed_list_forward"]'),
+            ("comments_count", '[action-type="feed_list_comment"]'),
+            ("attitudes_count", '[action-type="feed_list_like"], [action-type="fl_like"]'),
+            ("views_count", '[action-type="feed_list_read"], [action-type="feed_list_view"]'),
+        ):
+            node = action_bar.select_one(selector)
+            if node is not None:
+                label = node.get_text("", strip=True)
+                raw[key] = re.sub(r"^(转发|评论|赞|阅读|浏览)\s*|\s*(次阅读|次浏览|阅读|浏览)$", "", label) or label
+    return _engagement(raw, "pc_search_card")
+
+
+def _mobile_engagement(mblog: dict[str, Any]) -> dict[str, Any]:
+    raw = {key: mblog[key] for key in INTERACTION_FIELDS if type(mblog.get(key)) in (str, int)}
+    for key in MOBILE_VIEW_FIELDS:
+        value = mblog.get(key)
+        if type(value) in (str, int):
+            raw["views_count"] = value
+            if _engagement_count(value) is not None:
+                break
+    return _engagement(raw, "mobile_mblog")
 
 
 def _badge_number(value: Any) -> int | None:
@@ -231,6 +288,7 @@ def parse_search_page(source: str) -> list[Post]:
                 body=_clean_text(content),
                 url=permalink,
                 account=_account_from_search_avatar(avatar, observed_at) if avatar else None,
+                engagement=_pc_engagement(card),
             )
         )
     if not posts:
@@ -271,6 +329,7 @@ def post_from_mblog(mblog: dict[str, Any], *, fallback_user: dict[str, Any] | No
         body=_plain_html(str(mblog.get("text") or "")),
         url=f"https://m.weibo.cn/detail/{mid}",
         account=account_from_user(user) or account_from_user(fallback_user or {}),
+        engagement=_mobile_engagement(mblog),
     )
 
 
@@ -360,7 +419,12 @@ def collect_mobile_search_pages(
                     search_user = mblog.get("user")
                     if isinstance(search_user, dict):
                         fallback_user = search_user
-                    mblog = full
+                    # The detail response can omit counts present on the search card.
+                    counts = {
+                        key: full[key] if _engagement_count(full.get(key)) is not None else mblog.get(key, full.get(key))
+                        for key in (*INTERACTION_FIELDS, *MOBILE_VIEW_FIELDS)
+                    }
+                    mblog = {**full, **counts}
                 _sleep_with_jitter(long_text_delay, long_text_jitter)
             seen.add(mid)
             page_posts.append(post_from_mblog(mblog, fallback_user=fallback_user))

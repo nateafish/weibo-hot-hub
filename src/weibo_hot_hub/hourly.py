@@ -179,6 +179,7 @@ def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str
                     ai_search_url(hot_topic.query),
                     reference_http=post_pc_http,
                     known_posts=known_posts,
+                    capture_hour=captured_at,
                 )
                 item["ai"] = "refused" if answer.refused else ("saved" if output else "unchanged")
             except Exception as exc:

@@ -270,11 +270,11 @@ def fetch_reference_posts(http: httpx.Client, topic: str, wanted: set[str]) -> d
         soup = BeautifulSoup(response.text, "html.parser")
         for anchor in soup.select('#pl_feedlist_index a[href*="page="]'):
             link = urlparse(str(anchor.get("href", "")))
-            params = parse_qs(link.query)
+            params = parse_qs(link.query, keep_blank_values=True)
             number = params.get("page", [""])[0]
             if (
                 link.path == "/aisearchmore" and params.get("res_type") == ["ref_blog"]
-                and params.get("q") == [topic] and "u_type" not in params
+                and params.get("q") == [topic] and params.get("u_type", [""]) == [""]
                 and number.isdecimal() and int(number) not in visited
             ):
                 pages.add(int(number))

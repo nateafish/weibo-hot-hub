@@ -6,7 +6,7 @@ from zoneinfo import ZoneInfo
 from weibo_hot_hub.storage import save_post_pages, save_topic_bundle
 from weibo_hot_hub.site_export import export_site_data
 from weibo_hot_hub.topic import TopicBundle
-from weibo_hot_hub.weibo import Post
+from weibo_hot_hub.weibo import Post, post_from_mblog
 
 
 CAPTURED = datetime(2026, 8, 12, 20, 0, tzinfo=ZoneInfo("Asia/Shanghai"))
@@ -33,6 +33,25 @@ def test_post_objects_are_not_duplicated(tmp_path) -> None:
     save_post_pages(tmp_path, "topic-id", CAPTURED, [[post], [post]])
     objects = list(tmp_path.glob("topics/topic-id/posts/objects/*.json"))
     assert len(objects) == 1
+
+
+def test_search_engagement_is_saved_beside_the_hourly_index(tmp_path) -> None:
+    for offset in (0, 1):
+        post = post_from_mblog({
+            "id": "1", "reposts_count": offset, "comments_count": 0,
+            "attitudes_count": "1万+", "reads_count": 500,
+        })
+        save_post_pages(tmp_path, "topic-id", CAPTURED + timedelta(hours=offset), [[post]])
+    topic = tmp_path / "topics/topic-id"
+    [object_path] = topic.glob("posts/objects/*.json")
+    assert "engagement" not in json.loads(object_path.read_text())
+    for offset, index in enumerate(sorted(topic.glob("post-index/**/*.json"))):
+        engagement = json.loads(index.read_text())["engagement"]["1"]
+        assert engagement["reposts_count"] == offset
+        assert engagement["comments_count"] == 0
+        assert engagement["attitudes_count"] == 10_000
+        assert engagement["raw"]["attitudes_count"] == "1万+"
+        assert engagement["views_count"] == 500
 
 
 def test_later_capture_keeps_account_observation_beside_existing_post(tmp_path) -> None:

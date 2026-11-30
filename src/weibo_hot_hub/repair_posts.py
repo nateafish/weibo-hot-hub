@@ -57,7 +57,7 @@ def repair_posts(data_root: Path, hour: str, pages: int = 1) -> dict[str, Any]:
                     post_pages = collect_search_pages(pc_http, query, pages=pages)
             else:
                 post_pages = collect_search_pages(pc_http, query, pages=pages)
-            save_post_pages(data_root, topic_id, captured_at, post_pages)
+            save_post_pages(data_root, topic_id, captured_at, post_pages, capture_engagement=False)
             item["posts"] = "saved"
             item["post_count"] = len(unique_posts(post_pages))
             item.pop("posts_error", None)
