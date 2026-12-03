@@ -9,7 +9,7 @@ import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
 from decimal import Decimal, InvalidOperation
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable, TypeVar
 from urllib.parse import parse_qs, parse_qsl, urlencode, urlparse
 from zoneinfo import ZoneInfo
 
@@ -30,6 +30,7 @@ AVATAR_BADGES = {
 INTERACTION_FIELDS = ("reposts_count", "comments_count", "attitudes_count")
 ENGAGEMENT_FIELDS = (*INTERACTION_FIELDS, "views_count")
 MOBILE_VIEW_FIELDS = ("views_count", "view_count", "reads_count", "read_count")
+_Result = TypeVar("_Result")
 
 
 class LoginRequired(RuntimeError):
@@ -367,7 +368,7 @@ def request_mobile_json(
             last_error = exc
             if attempt + 1 < attempts:
                 _sleep_with_jitter(retry_delay, 0.5)
-    raise ParseError(f"Mobile API failed after {attempts} attempts: {last_error}")
+    raise ParseError(f"Mobile API failed after {attempts} attempts: {last_error}") from last_error
 
 
 def fetch_full_mblog(http: httpx.Client, mid: str) -> dict[str, Any] | None:
@@ -385,6 +386,23 @@ def _sleep_with_jitter(delay: float, jitter: float) -> None:
     duration = max(0.0, delay + random.uniform(-jitter, jitter))
     if duration:
         time.sleep(duration)
+
+
+def retry_transient(operation: Callable[[], _Result], on_retry: Callable[[], None] | None = None) -> _Result:
+    for delay in (2.0, 4.0):
+        try:
+            return operation()
+        except (httpx.HTTPError, ParseError) as exc:
+            cause = exc.__cause__ if isinstance(exc, ParseError) else exc
+            temporary = isinstance(cause, httpx.TransportError) or (
+                isinstance(cause, httpx.HTTPStatusError) and cause.response.status_code in {408, 500, 502, 503, 504}
+            )
+            if not temporary:
+                raise
+            if on_retry is not None:
+                on_retry()
+            _sleep_with_jitter(delay, 0.35)
+    return operation()
 
 
 def collect_mobile_search_pages(
@@ -418,7 +436,10 @@ def collect_mobile_search_pages(
                 continue
             fallback_user = None
             if fetch_full_text and mblog.get("isLongText") is True:
-                full = fetch_full_mblog(http, mid)
+                try:
+                    full = retry_transient(lambda: fetch_full_mblog(http, mid))
+                except (httpx.HTTPError, json.JSONDecodeError):
+                    full = None
                 if full and str(full.get("id") or full.get("mid") or "") == mid:
                     search_user = mblog.get("user")
                     if isinstance(search_user, dict):

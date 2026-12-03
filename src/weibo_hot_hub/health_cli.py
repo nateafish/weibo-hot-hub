@@ -53,6 +53,7 @@ def main() -> None:
     parser.add_argument("--topic", default="#微博热搜#")
     parser.add_argument("--data-root", type=Path, default=Path("data"))
     parser.add_argument("--check-only", action="store_true", help="report health without writing repository data")
+    parser.add_argument("--enrichment-only", action="store_true", help="treat mobile login as diagnostic for cloud enrichment")
     args = parser.parse_args()
     checked_at = datetime.now(ZoneInfo("Asia/Shanghai")).replace(microsecond=0)
     state = {
@@ -92,11 +93,10 @@ def main() -> None:
     except Exception as exc:
         state["mobile"].setdefault("reason", _error(exc))
 
-    state["status"] = (
-        "valid"
-        if state["pc"]["status"] == state["mobile"]["status"] == "valid"
-        else "invalid"
-    )
+    state["mobile"]["required"] = not args.enrichment_only
+    pc_ready = state["pc"]["status"] == "valid"
+    mobile_ready = state["mobile"]["status"] == "valid"
+    state["status"] = "valid" if pc_ready and (args.enrichment_only or mobile_ready) else "invalid"
     if not args.check_only:
         path = args.data_root / "state" / "cookies.json"
         atomic_json(path, state)
@@ -106,6 +106,8 @@ def main() -> None:
         print(f"{side}={result['status']} {result.get('reason', '')}".strip())
     if state["pc"].get("hotlist_source") == "public_fallback":
         print(f"pc_hotlist=public_fallback {state['pc']['primary_reason']}")
+    if args.enrichment_only:
+        print("mobile_required=false (cloud enrichment)")
     if state["status"] != "valid":
         raise SystemExit(1)
 

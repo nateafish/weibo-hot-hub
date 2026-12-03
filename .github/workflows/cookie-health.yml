@@ -48,10 +48,14 @@ jobs:
           WEIBO_MOBILE_COOKIE: ${{ secrets.WEIBO_MOBILE_COOKIE }}
           TEST_TOPIC: ${{ inputs.topic || '#微博热搜#' }}
           CHECK_ONLY: ${{ inputs.check_only || 'false' }}
+          ARCHIVE_MODE: ${{ vars.WEIBO_ARCHIVE_MODE }}
         run: |
           flags=()
           if [ "$CHECK_ONLY" = "true" ]; then
             flags+=(--check-only)
+          fi
+          if [ "$ARCHIVE_MODE" = "cloud-and-windows" ]; then
+            flags+=(--enrichment-only)
           fi
           python -m weibo_hot_hub.health_cli --topic "$TEST_TOPIC" "${flags[@]}"
       - name: Refresh README

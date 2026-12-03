@@ -39,6 +39,7 @@ from .weibo import (
     mobile_client,
     mobile_cookie_from_env,
     _sleep_with_jitter,
+    retry_transient,
     unique_posts,
 )
 
@@ -73,7 +74,7 @@ def validate_report(report: dict[str, Any]) -> list[str]:
     }
     minimums = {"metrics": 0.7, "posts": 0.7, "ai": 0.5}
     if report.get("collection") == "enrichment":
-        del minimums["posts"]
+        minimums = {"metrics": 1.0, "ai": 1.0}
     return [
         f"{name}={rates[name]:.0%}"
         for name, minimum in minimums.items()
@@ -137,11 +138,11 @@ def run_hourly(
     hotlist_source = HOTLIST_URL
     try:
         with hotlist_client(pc_cookie) as pc_http:
-            hot_topics = fetch_hotlist(pc_http)
+            hot_topics = retry_transient(lambda: fetch_hotlist(pc_http))
     except HotlistLoginError as exc:
         if not allow_public_hotlist:
             raise
-        hot_topics = fetch_public_hotlist()
+        hot_topics = retry_transient(fetch_public_hotlist)
         hotlist_source = PUBLIC_HOTLIST_URL
         report["pc_hotlist_error"] = str(exc)
     save_hotlist(data_root, captured_at, hot_topics, source_url=hotlist_source)
@@ -156,7 +157,7 @@ def run_hourly(
         client(pc_cookie) as post_pc_http,
         ai_client(pc_cookie) as ai_http,
     ):
-        if mobile_http is not None and not check_mobile_login(mobile_http):
+        if mobile_http is not None and not retry_transient(lambda: check_mobile_login(mobile_http)):
             raise LoginRequired("WEIBO_MOBILE_COOKIE failed /api/config login check")
         use_mobile_posts = True
         for index, hot_topic in enumerate(selected):
@@ -170,7 +171,7 @@ def run_hourly(
                 "ai": "pending",
             }
             try:
-                bundle = fetch_topic_bundle(public_http, hot_topic.query, captured_at)
+                bundle = retry_transient(lambda: fetch_topic_bundle(public_http, hot_topic.query, captured_at))
                 item["topic_id"] = bundle.topic_id
                 save_topic_bundle(
                     data_root,
@@ -190,7 +191,7 @@ def run_hourly(
                     break
                 if enrichment_only and not item.get("topic_id"):
                     try:
-                        item["topic_id"], _ = fetch_topic_identity(public_http, hot_topic.query)
+                        item["topic_id"], _ = retry_transient(lambda: fetch_topic_identity(public_http, hot_topic.query))
                     except Exception as identity_error:
                         item["ai_error"] = error_message(identity_error)
                 if not enrichment_only or not item.get("topic_id"):
@@ -213,7 +214,7 @@ def run_hourly(
                     item["posts_error"] = error_message(exc)
 
             try:
-                answer = fetch_ai_answer(ai_http, hot_topic.query)
+                answer = retry_transient(lambda: fetch_ai_answer(ai_http, hot_topic.query))
                 output = save_ai_answer(
                     data_root,
                     item["topic_id"],
