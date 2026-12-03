@@ -76,8 +76,8 @@ def validate_report(report: dict[str, Any]) -> list[str]:
         del minimums["posts"]
     return [
         f"{name}={rates[name]:.0%}"
-        for name, rate in rates.items()
-        if rate < minimums[name]
+        for name, minimum in minimums.items()
+        if rates[name] < minimum
     ]
 
 

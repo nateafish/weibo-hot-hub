@@ -80,3 +80,11 @@ def test_hourly_posts_switch_to_pc_after_mobile_403(monkeypatch) -> None:
     assert use_mobile is False
     assert len(mobile_calls) == 1
     assert pc_calls == [("#测试#", 1)]
+def test_cloud_enrichment_validation_accepts_posts_collected_by_windows():
+    report = {
+        "collection": "enrichment",
+        "selected_count": 51,
+        "summary": {"metrics_saved": 51, "posts_saved": 0, "ai_saved": 50, "ai_refused": 1},
+    }
+    assert validate_report(report) == []
+
