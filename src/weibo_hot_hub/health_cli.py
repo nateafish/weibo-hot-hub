@@ -7,7 +7,8 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
-from .hotlist import HotlistLoginError, fetch_hotlist, hotlist_client
+from .ai_search import ai_client, fetch_ai_answer
+from .hotlist import HotlistLoginError, fetch_hotlist, fetch_public_hotlist, hotlist_client
 from .storage import atomic_json
 from .weibo import (
     check_mobile_login,
@@ -26,6 +27,27 @@ def _error(exc: Exception) -> str:
     return type(exc).__name__
 
 
+def check_pc() -> dict:
+    cookie = cookie_from_env()
+    try:
+        with hotlist_client(cookie) as http:
+            topics = fetch_hotlist(http)
+    except HotlistLoginError as exc:
+        primary_reason = str(exc)
+        if primary_reason not in {"pc_hotlist_no_rows_or_login_marker", "pc_logged_in_hotlist_rows_missing"}:
+            raise
+        topics = fetch_public_hotlist()
+        with ai_client(cookie) as http:
+            answer = fetch_ai_answer(http, topics[0].query)
+        if not (answer.markdown.strip() or answer.refused):
+            raise HotlistLoginError("pc_public_hotlist_available_ai_sample_empty")
+        return {
+            "status": "valid", "hotlist_topics": len(topics),
+            "hotlist_source": "public_fallback", "primary_reason": primary_reason,
+        }
+    return {"status": "valid", "hotlist_topics": len(topics)}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--topic", default="#微博热搜#")
@@ -40,9 +62,7 @@ def main() -> None:
     }
 
     try:
-        with hotlist_client(cookie_from_env()) as http:
-            topics = fetch_hotlist(http)
-        state["pc"] = {"status": "valid", "hotlist_topics": len(topics)}
+        state["pc"] = check_pc()
     except Exception as exc:
         state["pc"]["reason"] = _error(exc)
 
@@ -84,6 +104,8 @@ def main() -> None:
     for side in ("pc", "mobile"):
         result = state[side]
         print(f"{side}={result['status']} {result.get('reason', '')}".strip())
+    if state["pc"].get("hotlist_source") == "public_fallback":
+        print(f"pc_hotlist=public_fallback {state['pc']['primary_reason']}")
     if state["status"] != "valid":
         raise SystemExit(1)
 

@@ -20,6 +20,7 @@ concurrency:
 
 jobs:
   publish:
+    if: vars.WEIBO_PUBLISH_PAGES == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment:

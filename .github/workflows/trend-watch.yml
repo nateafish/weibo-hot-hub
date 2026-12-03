@@ -49,7 +49,7 @@ jobs:
           git push
           echo "pushed=true" >> "$GITHUB_OUTPUT"
       - name: Deploy updated trend archive
-        if: steps.commit.outputs.pushed == 'true'
+        if: steps.commit.outputs.pushed == 'true' && vars.WEIBO_PUBLISH_PAGES == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: >-

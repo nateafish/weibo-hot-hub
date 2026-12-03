@@ -23,6 +23,7 @@ concurrency:
 
 jobs:
   deploy:
+    if: vars.WEIBO_PUBLISH_PAGES == 'true'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
