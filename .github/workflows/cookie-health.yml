@@ -7,6 +7,11 @@ on:
         description: Topic used for the read-only check
         required: false
         default: "#微博热搜#"
+      check_only:
+        description: Diagnose login without updating the repository or Pages
+        required: false
+        type: boolean
+        default: false
   schedule:
     - cron: "17 */6 * * *"
 
@@ -15,18 +20,21 @@ permissions:
   contents: write
 
 concurrency:
-  group: weibo-data-writer
+  group: weibo-cookie-health
   cancel-in-progress: false
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
           fetch-depth: 1
+          sparse-checkout: |
+            src
+            data/state
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -39,13 +47,19 @@ jobs:
           WEIBO_COOKIE: ${{ secrets.WEIBO_COOKIE }}
           WEIBO_MOBILE_COOKIE: ${{ secrets.WEIBO_MOBILE_COOKIE }}
           TEST_TOPIC: ${{ inputs.topic || '#微博热搜#' }}
-        run: python -m weibo_hot_hub.health_cli --topic "$TEST_TOPIC"
+          CHECK_ONLY: ${{ inputs.check_only || 'false' }}
+        run: |
+          flags=()
+          if [ "$CHECK_ONLY" = "true" ]; then
+            flags+=(--check-only)
+          fi
+          python -m weibo_hot_hub.health_cli --topic "$TEST_TOPIC" "${flags[@]}"
       - name: Refresh README
-        if: always()
+        if: always() && inputs.check_only != true
         run: python -m weibo_hot_hub.readme_cli
       - name: Commit Cookie health state
         id: commit_health
-        if: always()
+        if: always() && inputs.check_only != true
         run: |
           echo "pushed=false" >> "$GITHUB_OUTPUT"
           if [ -n "$(git status --porcelain -- data/state/cookies.json README.md)" ]; then

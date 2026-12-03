@@ -38,11 +38,14 @@ def atomic_json(path: Path, value: Any) -> None:
 def _atomic_text(path: Path, payload: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(
-        "w", encoding="utf-8", dir=path.parent, delete=False
+        "w", encoding="utf-8", newline="\n", dir=path.parent, delete=False
     ) as handle:
         handle.write(payload)
         temporary = Path(handle.name)
-    os.replace(temporary, path)
+    try:
+        os.replace(temporary, path)
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def upsert_jsonl(path: Path, key: str, record: dict[str, Any]) -> None:
@@ -249,11 +252,12 @@ def save_ai_answer(
         if answer.version and previous is not None and previous.is_file():
             _save_answer_thinking(previous, answer)
         return None
+    archive_date = capture_hour or captured_at
     output = (
         ai_root
-        / captured_at.strftime("%Y")
-        / captured_at.strftime("%m")
-        / captured_at.strftime("%d")
+        / archive_date.strftime("%Y")
+        / archive_date.strftime("%m")
+        / archive_date.strftime("%d")
         / f"{captured_at:%H%M%S}-{revision[:8]}.md"
     )
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -291,7 +295,8 @@ def save_ai_answer(
             "revision_sha256": revision,
             "upstream_md5": answer.upstream_md5,
             "version": answer.version,
-            "path": str(output.relative_to(topic_root)),
+            "path": output.relative_to(topic_root).as_posix(),
+            **({"capture_hour": capture_hour.isoformat()} if capture_hour else {}),
         },
     )
     return output
@@ -346,7 +351,7 @@ def _archive_answer_references(
             "capture_hour": capture_hour.isoformat(),
             "captured_at": captured_at.isoformat(),
             "answer_version": answer.version,
-            "answer_path": str(answer_path.relative_to(topic_root)),
+            "answer_path": answer_path.relative_to(topic_root).as_posix(),
             "reported_count": len(refs.members),
             "resolved_count": sum(mid in posts or mid in resolved for mid in refs.members),
             "posts": [

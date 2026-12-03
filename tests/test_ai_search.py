@@ -213,7 +213,7 @@ def test_same_answer_records_reference_engagement_each_hour(tmp_path) -> None:
     assert requests == ["1", "1"]
     for offset, path in enumerate(paths):
         snapshot = json.loads(path.read_text())
-        assert snapshot["answer_path"] == str(answer_path.relative_to(topic))
+        assert snapshot["answer_path"] == answer_path.relative_to(topic).as_posix()
         posts = {row["mid"]: row["engagement"] for row in snapshot["posts"]}
         assert posts["11"]["reposts_count"] == offset
         assert posts["11"]["views_count"] == 80

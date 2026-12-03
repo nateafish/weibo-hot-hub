@@ -58,6 +58,7 @@ jobs:
       - if: steps.archive-check.outputs.should_run == 'true'
         run: pip install .
       - name: Archive hourly hotlist, metrics, posts, and AI answers
+        id: collector
         if: steps.archive-check.outputs.should_run == 'true'
         env:
           WEIBO_COOKIE: ${{ secrets.WEIBO_COOKIE }}
@@ -73,15 +74,20 @@ jobs:
             echo "max_topics must be a non-negative integer"
             exit 2
           fi
-          python -m weibo_hot_hub.hourly --pages "$PAGES" --max-topics "$MAX_TOPICS"
+          python -m weibo_hot_hub.hourly --pages "$PAGES" --max-topics "$MAX_TOPICS" --github-output "$GITHUB_OUTPUT"
           python -m weibo_hot_hub.readme_cli
       - name: Commit changed data
         id: commit
         if: steps.archive-check.outputs.should_run == 'true'
         env:
           FORCE: ${{ inputs.force || 'false' }}
+          ARCHIVE_HOUR: ${{ steps.collector.outputs.hour }}
         run: |
           echo "pushed=false" >> "$GITHUB_OUTPUT"
+          if ! [[ "$ARCHIVE_HOUR" =~ ^[0-9]{4}/[0-9]{2}/[0-9]{2}/[0-9]{2}$ ]]; then
+            echo "The collector did not report a valid Beijing capture hour"
+            exit 1
+          fi
           if [ -z "$(git status --porcelain -- data README.md)" ]; then
             echo "No hourly data changes"
             exit 0
@@ -91,8 +97,8 @@ jobs:
           git add data README.md
           git commit -m "data: hourly archive"
           git fetch origin main
-          snapshot="data/hotlists/$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
-          run_record="data/runs/$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
+          snapshot="data/hotlists/$ARCHIVE_HOUR.json"
+          run_record="data/runs/$ARCHIVE_HOUR.json"
           if [ "$FORCE" != "true" ] \
             && git cat-file -e "origin/main:$snapshot" 2>/dev/null \
             && git cat-file -e "origin/main:$run_record" 2>/dev/null; then

@@ -5,7 +5,9 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from .hotlist import fetch_hotlist, hotlist_client
+import httpx
+
+from .hotlist import HotlistLoginError, fetch_hotlist, hotlist_client
 from .storage import atomic_json
 from .weibo import (
     check_mobile_login,
@@ -17,13 +19,18 @@ from .weibo import (
 
 
 def _error(exc: Exception) -> str:
-    return f"{type(exc).__name__}: {exc}"[:300]
+    if isinstance(exc, HotlistLoginError):
+        return str(exc)
+    if isinstance(exc, httpx.HTTPStatusError):
+        return f"HTTP {exc.response.status_code}"
+    return type(exc).__name__
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--topic", default="#微博热搜#")
     parser.add_argument("--data-root", type=Path, default=Path("data"))
+    parser.add_argument("--check-only", action="store_true", help="report health without writing repository data")
     args = parser.parse_args()
     checked_at = datetime.now(ZoneInfo("Asia/Shanghai")).replace(microsecond=0)
     state = {
@@ -43,7 +50,8 @@ def main() -> None:
         with mobile_client(mobile_cookie_from_env()) as http:
             logged_in = check_mobile_login(http)
             if not logged_in:
-                raise RuntimeError("/api/config data.login != true")
+                state["mobile"]["reason"] = "mobile_api_config_reports_logged_out"
+                raise RuntimeError("mobile login failed")
             state["mobile"] = {"status": "valid", "login": True}
             try:
                 pages = collect_mobile_search_pages(
@@ -62,16 +70,20 @@ def main() -> None:
                 state["mobile"]["sample_status"] = "valid"
                 state["mobile"]["sample_posts"] = sum(len(page) for page in pages)
     except Exception as exc:
-        state["mobile"]["reason"] = _error(exc)
+        state["mobile"].setdefault("reason", _error(exc))
 
     state["status"] = (
         "valid"
         if state["pc"]["status"] == state["mobile"]["status"] == "valid"
         else "invalid"
     )
-    path = args.data_root / "state" / "cookies.json"
-    atomic_json(path, state)
-    print(f"status={state['status']} pc={state['pc']['status']} mobile={state['mobile']['status']}")
+    if not args.check_only:
+        path = args.data_root / "state" / "cookies.json"
+        atomic_json(path, state)
+    print(f"status={state['status']}")
+    for side in ("pc", "mobile"):
+        result = state[side]
+        print(f"{side}={result['status']} {result.get('reason', '')}".strip())
     if state["status"] != "valid":
         raise SystemExit(1)
 

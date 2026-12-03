@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from dataclasses import dataclass, asdict
+import re
+from dataclasses import asdict, dataclass
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -14,6 +15,11 @@ from .weibo import LoginRequired, cookie_from_env
 
 
 HOTLIST_URL = "https://s.weibo.com/top/summary"
+LOGIN_FLAG = re.compile(r"""['"](?:islogin|isLogin)['"]\]?\s*[:=]\s*['"]?([01])\b""")
+
+
+class HotlistLoginError(LoginRequired):
+    pass
 
 
 @dataclass(frozen=True)
@@ -84,8 +90,15 @@ def fetch_hotlist(http: httpx.Client) -> list[HotTopic]:
     response = http.get(HOTLIST_URL)
     response.raise_for_status()
     if "passport.weibo.com" in str(response.url) or "/visitor/" in str(response.url):
-        raise LoginRequired("Hotlist redirected to login")
-    return parse_hotlist(response.text)
+        raise HotlistLoginError("pc_hotlist_redirected_to_login")
+    login_flag = LOGIN_FLAG.search(response.text)
+    if login_flag and login_flag.group(1) == "0":
+        raise HotlistLoginError("pc_hotlist_reports_logged_out")
+    try:
+        return parse_hotlist(response.text)
+    except LoginRequired:
+        reason = "pc_logged_in_hotlist_rows_missing" if login_flag else "pc_hotlist_no_rows_or_login_marker"
+        raise HotlistLoginError(reason) from None
 
 
 def save_hotlist(root: Path, captured_at: datetime, topics: list[HotTopic]) -> Path:

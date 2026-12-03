@@ -3,7 +3,7 @@ from __future__ import annotations
 import argparse
 from datetime import datetime
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
 from .ai_search import ai_client, fetch_ai_answer
@@ -17,6 +17,7 @@ from .storage import (
 from .topic import fetch_topic_bundle, topic_client
 from .trend_watch import is_rate_limit_error
 from .weibo import (
+    LoginRequired,
     ParseError,
     ai_search_url,
     check_mobile_login,
@@ -91,14 +92,26 @@ def collect_post_pages(
     return collect_search_pages(pc_http, topic, pages=pages), False
 
 
-def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str, Any]:
-    captured_at = datetime.now(ZoneInfo("Asia/Shanghai")).replace(
-        minute=0, second=0, microsecond=0
-    )
-    pc_cookie = cookie_from_env()
-    mobile_cookie = mobile_cookie_from_env()
+def run_hourly(
+    data_root: Path,
+    pages: int = 1,
+    max_topics: int = 0,
+    *,
+    started_at: datetime | None = None,
+    pc_cookie: str | None = None,
+    mobile_cookie: str | None = None,
+    error_message: Callable[[Exception], str] = _error,
+) -> dict[str, Any]:
+    beijing = ZoneInfo("Asia/Shanghai")
+    if started_at is not None and started_at.utcoffset() is None:
+        raise ValueError("started_at must include a time zone")
+    started_at = started_at.astimezone(beijing) if started_at is not None else datetime.now(beijing)
+    captured_at = started_at.replace(minute=0, second=0, microsecond=0)
+    pc_cookie = cookie_from_env() if pc_cookie is None else pc_cookie
+    mobile_cookie = mobile_cookie_from_env() if mobile_cookie is None else mobile_cookie
     report: dict[str, Any] = {
         "captured_at": captured_at.isoformat(),
+        "started_at": started_at.isoformat(timespec="seconds"),
         "pages_per_topic": pages,
         "topic_delay_seconds": {"base": 1.5, "jitter": 0.5},
         "topics": [],
@@ -118,7 +131,7 @@ def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str
         ai_client(pc_cookie) as ai_http,
     ):
         if not check_mobile_login(mobile_http):
-            raise RuntimeError("WEIBO_MOBILE_COOKIE failed /api/config login check")
+            raise LoginRequired("WEIBO_MOBILE_COOKIE failed /api/config login check")
         use_mobile_posts = True
         for index, hot_topic in enumerate(selected):
             known_posts = []
@@ -142,7 +155,7 @@ def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str
                 item["metrics"] = "saved"
             except Exception as exc:
                 item["metrics"] = "failed"
-                item["metrics_error"] = _error(exc)
+                item["metrics_error"] = error_message(exc)
                 report["topics"].append(item)
                 if is_rate_limit_error(str(exc)):
                     # Stop hammering a throttled account; the raw hotlist is
@@ -167,7 +180,7 @@ def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str
                 item["post_count"] = len(known_posts)
             except Exception as exc:
                 item["posts"] = "failed"
-                item["posts_error"] = _error(exc)
+                item["posts_error"] = error_message(exc)
 
             try:
                 answer = fetch_ai_answer(ai_http, hot_topic.query)
@@ -184,7 +197,7 @@ def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str
                 item["ai"] = "refused" if answer.refused else ("saved" if output else "unchanged")
             except Exception as exc:
                 item["ai"] = "failed"
-                item["ai_error"] = _error(exc)
+                item["ai_error"] = error_message(exc)
             report["topics"].append(item)
             if index + 1 < len(selected):
                 _sleep_with_jitter(1.5, 0.5)
@@ -198,6 +211,7 @@ def run_hourly(data_root: Path, pages: int = 1, max_topics: int = 0) -> dict[str
     }
     issues = validate_report(report)
     report["status"] = "ok" if not issues else "degraded"
+    report["finished_at"] = datetime.now(beijing).isoformat(timespec="seconds")
     report["validation"] = {
         "failed": issues,
         "rates": {
@@ -227,12 +241,17 @@ def main() -> None:
     parser.add_argument("--data-root", type=Path, default=Path("data"))
     parser.add_argument("--pages", type=int, default=1)
     parser.add_argument("--max-topics", type=int, default=0)
+    parser.add_argument("--github-output", type=Path)
     args = parser.parse_args()
     if not 1 <= args.pages <= 10:
         parser.error("--pages must be between 1 and 10")
     if args.max_topics < 0:
         parser.error("--max-topics cannot be negative")
     report = run_hourly(args.data_root, args.pages, args.max_topics)
+    if args.github_output:
+        captured_at = datetime.fromisoformat(report["captured_at"])
+        with args.github_output.open("a", encoding="utf-8") as output:
+            output.write(f"hour={captured_at:%Y/%m/%d/%H}\n")
     print(report["summary"])
     if report["validation"]["failed"]:
         print("validation degraded: " + ", ".join(report["validation"]["failed"]))

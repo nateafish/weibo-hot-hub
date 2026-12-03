@@ -1,4 +1,7 @@
-from weibo_hot_hub.hotlist import parse_hotlist
+import httpx
+import pytest
+
+from weibo_hot_hub.hotlist import HotlistLoginError, fetch_hotlist, parse_hotlist
 
 
 def test_parse_upstream_hotlist_shape() -> None:
@@ -17,4 +20,18 @@ def test_parse_upstream_hotlist_shape() -> None:
     assert topics[0].heat == 123456
     assert topics[0].label == "新"
     assert topics[1].heat is None
+
+
+@pytest.mark.parametrize(
+    ("page", "reason"),
+    [
+        ("<script>$CONFIG['islogin'] = '0';</script>", "pc_hotlist_reports_logged_out"),
+        ("<script>$CONFIG['islogin'] = '1';</script>", "pc_logged_in_hotlist_rows_missing"),
+        ("<title>Unexpected page</title>", "pc_hotlist_no_rows_or_login_marker"),
+    ],
+)
+def test_pc_hotlist_reports_distinct_safe_failure_reasons(page, reason):
+    transport = httpx.MockTransport(lambda _request: httpx.Response(200, text=page))
+    with httpx.Client(transport=transport) as http, pytest.raises(HotlistLoginError, match=reason):
+        fetch_hotlist(http)
 
