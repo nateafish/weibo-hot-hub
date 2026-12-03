@@ -1,0 +1,507 @@
+{
+  "captured_at": "2026-12-03T23:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "1e69961a1b934439ac7a69a720ea6d3e",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-03T23:03:38+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "references": {
+    "attitudes_count": 2794,
+    "comments_count": 2330,
+    "posts": 3102,
+    "reposts_count": 1624,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3099
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-03T23:00:04+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记常念的县委书记#",
+      "rank": 1,
+      "title": "总书记常念的县委书记",
+      "topic_id": "2315229e244d89eea096230120b7191fc597d2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#奶茶大战又要来了吗#",
+      "rank": 1,
+      "title": "奶茶大战又要来了吗",
+      "topic_id": "23152222ef7563b2508a283d2ffe2352a57831"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "后会友期 变质",
+      "rank": 2,
+      "title": "后会友期 变质",
+      "topic_id": "2315227a15cf358c786e79e31934435746ac0d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026网络执法成效主题宣传#",
+      "rank": 3,
+      "title": "2026网络执法成效主题宣传",
+      "topic_id": "2315222bb9fe54e4aa393162e3bda425d048f0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#世界泳联回应张展硕夺冠#",
+      "rank": 4,
+      "title": "世界泳联回应张展硕夺冠",
+      "topic_id": "231522bb0be8c1e0fc6016aa2b1dad6ce8a4ef"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#BLG官宣Viper离队#",
+      "rank": 5,
+      "title": "BLG官宣Viper离队",
+      "topic_id": "231522eeca29bcfb617d30cd838b102d27163f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王楚钦vs郭勇",
+      "rank": 6,
+      "title": "王楚钦vs郭勇",
+      "topic_id": "231522d425f7c84e760fef2606b668d34cbb3c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#许飞最大的心结是王牌事件#",
+      "rank": 7,
+      "title": "许飞最大的心结是王牌事件",
+      "topic_id": "231522ead7bd835e04a5db81b2f2ab179fee6c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#那威去世#",
+      "rank": 8,
+      "title": "那威去世",
+      "topic_id": "2315221ede26c39c2f82119b20d697e87c0f9b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#微信iPhoneDuo适配#",
+      "rank": 9,
+      "title": "微信iPhoneDuo适配",
+      "topic_id": "2315224ba74fbb25cbc81d0939fda297c34cd7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张展硕400自金牌",
+      "rank": 10,
+      "title": "张展硕400自金牌",
+      "topic_id": "231522843c63575a131b2f3da805abb0dc195e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "中戏演员说600一天没法接",
+      "rank": 11,
+      "title": "中戏演员说600一天没法接",
+      "topic_id": "231522b7298e64c82a65607b1c8c5c8cc3e6f5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#爱情公寓AI短片作者向娄艺潇道歉#",
+      "rank": 12,
+      "title": "爱情公寓AI短片作者向娄艺潇道歉",
+      "topic_id": "231522e52a6378eeda8b442af64cbbc2283b5d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#花海发怒了#",
+      "rank": 13,
+      "title": "花海发怒了",
+      "topic_id": "231522cbd9d9068de2f5a4c2626a4d857aeefa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨洋拍完吻戏为啥擦嘴",
+      "rank": 14,
+      "title": "杨洋拍完吻戏为啥擦嘴",
+      "topic_id": "231522974c4317c91ca8721e2f77a4332ac1b6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#GTA6把台湾地区旗帜混进主权国家#",
+      "rank": 15,
+      "title": "GTA6把台湾地区旗帜混进主权国家",
+      "topic_id": "231522f3fdb81434090c908bf7b08b46a42b86"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#承重800公斤电梯被1.5吨景观石压沉#",
+      "rank": 16,
+      "title": "承重800公斤电梯被1.5吨景观石压沉",
+      "topic_id": "231522dc6d4dbfc0315ce1b9764cd1889968fd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "教师轮岗同校满6年",
+      "rank": 17,
+      "title": "教师轮岗同校满6年",
+      "topic_id": "231522f615958c08e003c2609d36a30058062f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "骑手杨超越",
+      "rank": 18,
+      "title": "骑手杨超越",
+      "topic_id": "231522ffd3ea160c4586a6e1250e212208e481"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#金价翻盘了#",
+      "rank": 19,
+      "title": "金价翻盘了",
+      "topic_id": "2315225f1fcedb4c0ebc83245dcfc3450b47cd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小落回应转会AG#",
+      "rank": 20,
+      "title": "小落回应转会AG",
+      "topic_id": "23152221aadd920cb099a417aaaa60958c9d6a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿王子璇有两个三万#",
+      "rank": 21,
+      "title": "文吉儿王子璇有两个三万",
+      "topic_id": "2315223b8daad4443b7ef9fd1f8e3fc161f07d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "微信都适配了 抖音呢",
+      "rank": 22,
+      "title": "微信都适配了 抖音呢",
+      "topic_id": "2315220fc334d25b9f880cfe165ed8bb6d51ab"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "厉娜舆论反转",
+      "rank": 23,
+      "title": "厉娜舆论反转",
+      "topic_id": "231522010cd8b688a1814a1ecb1bd7be966328"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#多位好友悼念那威#",
+      "rank": 24,
+      "title": "多位好友悼念那威",
+      "topic_id": "23152299e29fe005f01865cf504bdd39de89ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝TES新阵容#",
+      "rank": 25,
+      "title": "曝TES新阵容",
+      "topic_id": "23152274aad5b065b6c6624912dd3d1290bc94"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "文吉儿 打码",
+      "rank": 26,
+      "title": "文吉儿 打码",
+      "topic_id": "231522d753dfe47aba6570ca59176bf03c35b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#向太说冠夫姓是一种尊称#",
+      "rank": 27,
+      "title": "向太说冠夫姓是一种尊称",
+      "topic_id": "231522e436e932bac0eb9add7949b77c60951f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "巩俐新剧儿子智力7岁多难演",
+      "rank": 28,
+      "title": "巩俐新剧儿子智力7岁多难演",
+      "topic_id": "231522fc0c0468adae3dc3f3221b801a6ecdfb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#电梯被1.5吨景观石压沉知情者发声#",
+      "rank": 29,
+      "title": "电梯被1.5吨景观石压沉知情者发声",
+      "topic_id": "231522613c6ff3929985c6a5c5f6c1e1673641"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#那威是中国连珠开拓者#",
+      "rank": 30,
+      "title": "那威是中国连珠开拓者",
+      "topic_id": "231522d6cc6b3aebe347841e84f4c245c0db66"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "18周肝脏宫外孕母子双亡",
+      "rank": 31,
+      "title": "18周肝脏宫外孕母子双亡",
+      "topic_id": "2315226015bf084bae9026e62d47c6f1a1998d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#唐嫣新剧九分钟劝服老公买别墅#",
+      "rank": 32,
+      "title": "唐嫣新剧九分钟劝服老公买别墅",
+      "topic_id": "2315225e0d22dbc98f50d6a5ced01053cea4df"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨洋个体户还是吃亏啊#",
+      "rank": 33,
+      "title": "杨洋个体户还是吃亏啊",
+      "topic_id": "2315227734e62cc2132fdc596288ad6dcec34a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "义务教育教师工资水平不低于公务员",
+      "rank": 34,
+      "title": "义务教育教师工资水平不低于公务员",
+      "topic_id": "23152214566cc19c85505bcf0fe23203138082"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "人在干坏事的时候是不计成本的",
+      "rank": 35,
+      "title": "人在干坏事的时候是不计成本的",
+      "topic_id": "23152244312d0d72b685cd92b173242b95084a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝尖叫之夜剧王#",
+      "rank": 36,
+      "title": "曝尖叫之夜剧王",
+      "topic_id": "231522c79e66bbe7bffb389fa219c22cce4067"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝权志龙录祝福视频开价500万#",
+      "rank": 37,
+      "title": "曝权志龙录祝福视频开价500万",
+      "topic_id": "2315221dc464a62382159c43543981e311ca07"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#智力1岁女孩妈妈因孩子变得敏感#",
+      "rank": 38,
+      "title": "智力1岁女孩妈妈因孩子变得敏感",
+      "topic_id": "231522496ca2480b8b2778a86df1b18b5269ff"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "巴菲特语录",
+      "rank": 39,
+      "title": "巴菲特语录",
+      "topic_id": "231522a3ed67370d80092e33c7d9e42e41dc89"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜全是张凌赫的cp#",
+      "rank": 40,
+      "title": "尖叫之夜全是张凌赫的cp",
+      "topic_id": "2315228608e33ca87bf9810181b02e5a25940e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "太年轻接不住贵人",
+      "rank": 41,
+      "title": "太年轻接不住贵人",
+      "topic_id": "2315229cb06dc158e8bb5130bf2de6e1f7b620"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#此刻的生活富婆给小三备注10086#",
+      "rank": 42,
+      "title": "此刻的生活富婆给小三备注10086",
+      "topic_id": "2315226c82a3e95dd3792d777b70de84714bcb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨幂去大同旅行#",
+      "rank": 43,
+      "title": "杨幂去大同旅行",
+      "topic_id": "2315221614b39fbd6e084472fa78ef8e0f2c56"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#后会友期把TJB战绩挡住了#",
+      "rank": 44,
+      "title": "后会友期把TJB战绩挡住了",
+      "topic_id": "231522a6f32db7d2659887c6933ce07f8c3640"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "母亲看短剧2年花22万",
+      "rank": 45,
+      "title": "母亲看短剧2年花22万",
+      "topic_id": "231522880fa677a154d2f1bdedf5f2348c789d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#没想到是我们冤枉了许飞#",
+      "rank": 46,
+      "title": "没想到是我们冤枉了许飞",
+      "topic_id": "2315228bdb1ceebf14c8f43294570c99ffe820"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "教师轮岗通勤住宿谁管",
+      "rank": 47,
+      "title": "教师轮岗通勤住宿谁管",
+      "topic_id": "231522b59334e097e3fa158f7359226a5652d4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨幂直播",
+      "rank": 48,
+      "title": "杨幂直播",
+      "topic_id": "231522f288a99df1012715e47bf7f5948c9a0b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#耿同学称暂不能认定颜宁论文造假#",
+      "rank": 49,
+      "title": "耿同学称暂不能认定颜宁论文造假",
+      "topic_id": "231522ec83a665b7d091e3d51ac64454b69d4b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#金价或跌至3000美元#",
+      "rank": 50,
+      "title": "金价或跌至3000美元",
+      "topic_id": "231522ecf8eb3ec985ccf1144138eb2d8e14dc"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
