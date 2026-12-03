@@ -23,6 +23,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ARCHIVE_MODE: ${{ vars.WEIBO_ARCHIVE_MODE }}
+          LOCAL_ENRICHMENT_FROM: ${{ vars.WEIBO_LOCAL_ENRICHMENT_FROM }}
         run: |
           suffix="$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
           hotlist="data/hotlists/$suffix"
@@ -33,6 +34,22 @@ jobs:
             exit 0
           fi
 
+          local_hour=$(TZ=Asia/Shanghai date +'%Y%m%d%H')
+          if [[ "$LOCAL_ENRICHMENT_FROM" =~ ^[0-9]{10}$ ]]             && [[ ! "$local_hour" < "$LOCAL_ENRICHMENT_FROM" ]]             && [ "$FORCE" != "true" ] && [ "$DRY_RUN" != "true" ]; then
+            minute=$(TZ=Asia/Shanghai date +%M)
+            if (( 10#$minute < 40 )); then
+              echo "Local enrichment has priority until minute 40"
+              exit 0
+            fi
+            hour=$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H')
+            context="weibo/windows-enrichment/$hour"
+            minimum=$(date -u -d '20 minutes ago' +'%Y-%m-%dT%H:%M:%SZ')
+            lease=$(gh api "repos/$GITHUB_REPOSITORY/commits/9f5dccaf3d11dd45b15c5ad27707fbfeb084dab2/statuses?per_page=100"               --jq '([.[] | select(.context == "'"$context"'")][0] // {}) | select(.state == "pending" and .created_at >= "'"$minimum"'") | .state')
+            if [ "$lease" = "pending" ]; then
+              echo "Local enrichment is active this hour"
+              exit 0
+            fi
+          fi
           if [ "$ARCHIVE_MODE" = "windows-primary" ]; then
             minute=$(TZ=Asia/Shanghai date +%M)
             if (( 10#$minute < 40 )); then

@@ -2,9 +2,11 @@ from __future__ import annotations
 
 import argparse
 import json
+from concurrent.futures import ThreadPoolExecutor
 from contextlib import nullcontext
 from datetime import datetime
 from pathlib import Path
+from threading import Event, Lock
 from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
@@ -117,7 +119,10 @@ def run_hourly(
     error_message: Callable[[Exception], str] = _error,
     allow_public_hotlist: bool = False,
     enrichment_only: bool = False,
+    workers: int = 1,
 ) -> dict[str, Any]:
+    if workers not in (1, 2) or (workers != 1 and not enrichment_only):
+        raise ValueError("only enrichment collection supports two workers")
     beijing = ZoneInfo("Asia/Shanghai")
     if started_at is not None and started_at.utcoffset() is None:
         raise ValueError("started_at must include a time zone")
@@ -131,6 +136,7 @@ def run_hourly(
         "captured_at": captured_at.isoformat(),
         "started_at": started_at.isoformat(timespec="seconds"),
         "pages_per_topic": pages,
+        "workers": workers,
         "topic_delay_seconds": {"base": 1.5, "jitter": 0.5},
         "topics": [],
     }
@@ -160,7 +166,22 @@ def run_hourly(
         if mobile_http is not None and not retry_transient(lambda: check_mobile_login(mobile_http)):
             raise LoginRequired("WEIBO_MOBILE_COOKIE failed /api/config login check")
         use_mobile_posts = True
-        for index, hot_topic in enumerate(selected):
+        throttled = Event()
+        topic_locks = {}
+        lock_guard = Lock()
+
+        def write_lock(topic_id: str):
+            with lock_guard:
+                return topic_locks.setdefault(topic_id, Lock())
+
+        def collect_topic(job):
+            nonlocal use_mobile_posts
+
+            index, hot_topic = job
+            if index and not throttled.is_set():
+                _sleep_with_jitter(1.5, 0.5)
+            if throttled.is_set():
+                return None
             known_posts = []
             item: dict[str, Any] = {
                 "rank": hot_topic.rank,
@@ -173,12 +194,8 @@ def run_hourly(
             try:
                 bundle = retry_transient(lambda: fetch_topic_bundle(public_http, hot_topic.query, captured_at))
                 item["topic_id"] = bundle.topic_id
-                save_topic_bundle(
-                    data_root,
-                    bundle,
-                    captured_at,
-                    query=hot_topic.query,
-                )
+                with write_lock(bundle.topic_id):
+                    save_topic_bundle(data_root, bundle, captured_at, query=hot_topic.query)
                 item["metrics"] = "saved"
             except Exception as exc:
                 item["metrics"] = "failed"
@@ -187,18 +204,15 @@ def run_hourly(
                     # Stop hammering a throttled account; the raw hotlist is
                     # already saved and will still be committed this run.
                     item["circuit_breaker"] = "rate_limit"
-                    report["topics"].append(item)
-                    break
+                    throttled.set()
+                    return item
                 if enrichment_only and not item.get("topic_id"):
                     try:
                         item["topic_id"], _ = retry_transient(lambda: fetch_topic_identity(public_http, hot_topic.query))
                     except Exception as identity_error:
                         item["ai_error"] = error_message(identity_error)
                 if not enrichment_only or not item.get("topic_id"):
-                    report["topics"].append(item)
-                    if index + 1 < len(selected):
-                        _sleep_with_jitter(1.5, 0.5)
-                    continue
+                    return item
 
             if mobile_http is not None:
                 try:
@@ -215,23 +229,27 @@ def run_hourly(
 
             try:
                 answer = retry_transient(lambda: fetch_ai_answer(ai_http, hot_topic.query))
-                output = save_ai_answer(
-                    data_root,
-                    item["topic_id"],
-                    datetime.now(captured_at.tzinfo).replace(microsecond=0),
-                    answer,
-                    ai_search_url(hot_topic.query),
-                    reference_http=post_pc_http,
-                    known_posts=known_posts,
-                    capture_hour=captured_at,
-                )
+                with write_lock(item["topic_id"]):
+                    output = save_ai_answer(
+                        data_root, item["topic_id"], datetime.now(captured_at.tzinfo).replace(microsecond=0),
+                        answer, ai_search_url(hot_topic.query), reference_http=post_pc_http,
+                        known_posts=known_posts, capture_hour=captured_at,
+                    )
                 item["ai"] = "refused" if answer.refused else ("saved" if output else "unchanged")
             except Exception as exc:
                 item["ai"] = "failed"
                 item["ai_error"] = error_message(exc)
-            report["topics"].append(item)
-            if index + 1 < len(selected):
-                _sleep_with_jitter(1.5, 0.5)
+                if is_rate_limit_error(str(exc)):
+                    item["circuit_breaker"] = "rate_limit"
+                    throttled.set()
+            return item
+
+        jobs = enumerate(selected)
+        if workers == 1:
+            report["topics"] = [item for item in map(collect_topic, jobs) if item is not None]
+        else:
+            with ThreadPoolExecutor(max_workers=workers) as executor:
+                report["topics"] = [item for item in executor.map(collect_topic, jobs) if item is not None]
 
     report["summary"] = {
         "metrics_saved": sum(item["metrics"] == "saved" for item in report["topics"]),
