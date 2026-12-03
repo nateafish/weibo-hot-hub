@@ -18,10 +18,16 @@ on:
         required: false
         type: boolean
         default: false
+      dry_run:
+        description: Collect in a temporary directory and leave repository data untouched
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   actions: write
   contents: write
+  statuses: read
 
 concurrency:
   group: weibo-data-writer
@@ -29,21 +35,49 @@ concurrency:
 
 jobs:
   archive:
+    if: github.event_name != 'schedule' || vars.WEIBO_ARCHIVE_MODE != 'windows-primary'
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
+      - name: Honor the Windows collection window
+        id: windows-window
+        env:
+          ARCHIVE_MODE: ${{ vars.WEIBO_ARCHIVE_MODE }}
+          FORCE: ${{ inputs.force || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$ARCHIVE_MODE" = "windows-primary" ] && [ "$FORCE" != "true" ] && [ "$DRY_RUN" != "true" ]; then
+            minute=$(TZ=Asia/Shanghai date +%M)
+            if (( 10#$minute < 40 )); then
+              echo "Windows has priority until minute 40"
+              exit 0
+            fi
+            context="weibo/windows/$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H')"
+            lease=$(gh api "repos/$GITHUB_REPOSITORY/commits/9f5dccaf3d11dd45b15c5ad27707fbfeb084dab2/statuses?per_page=100" \
+              --jq '[.[] | select(.context == "'"$context"'")][0].state // ""')
+            if [ "$lease" = "pending" ]; then
+              echo "Windows has acquired this hour"
+              exit 0
+            fi
+            echo "hour=${context#weibo/windows/}" >> "$GITHUB_OUTPUT"
+          fi
+          echo "allowed=true" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        if: steps.windows-window.outputs.allowed == 'true'
         with:
           ref: main
           fetch-depth: 1
       - name: Check whether this hour is already archived
         id: archive-check
+        if: steps.windows-window.outputs.allowed == 'true'
         env:
           FORCE: ${{ inputs.force || 'false' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
         run: |
           snapshot="data/hotlists/$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
           run_record="data/runs/$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
-          if [ "$FORCE" != "true" ] && [ -f "$snapshot" ] && [ -f "$run_record" ]; then
+          if [ "$FORCE" != "true" ] && [ "$DRY_RUN" != "true" ] && [ -f "$snapshot" ] && [ -f "$run_record" ]; then
             echo "Current hour is already complete: $snapshot"
             echo "should_run=false" >> "$GITHUB_OUTPUT"
           else
@@ -65,6 +99,9 @@ jobs:
           WEIBO_MOBILE_COOKIE: ${{ secrets.WEIBO_MOBILE_COOKIE }}
           PAGES: ${{ inputs.pages || '1' }}
           MAX_TOPICS: ${{ inputs.max_topics || '0' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          ARCHIVE_MODE: ${{ vars.WEIBO_ARCHIVE_MODE }}
+          ELIGIBLE_HOUR: ${{ steps.windows-window.outputs.hour }}
         run: |
           if ! [[ "$PAGES" =~ ^([1-9]|10)$ ]]; then
             echo "pages must be between 1 and 10"
@@ -74,11 +111,23 @@ jobs:
             echo "max_topics must be a non-negative integer"
             exit 2
           fi
-          python -m weibo_hot_hub.hourly --pages "$PAGES" --max-topics "$MAX_TOPICS" --github-output "$GITHUB_OUTPUT"
-          python -m weibo_hot_hub.readme_cli
+          flags=()
+          if [ "$DRY_RUN" = "true" ]; then
+            root="$(mktemp -d)"
+            flags+=(--data-root "$root" --allow-public-hotlist)
+          elif [ "$ARCHIVE_MODE" = "windows-primary" ]; then
+            flags+=(--allow-public-hotlist)
+          fi
+          if [ -n "$ELIGIBLE_HOUR" ]; then
+            flags+=(--expected-hour "$ELIGIBLE_HOUR")
+          fi
+          python -m weibo_hot_hub.hourly --pages "$PAGES" --max-topics "$MAX_TOPICS" --github-output "$GITHUB_OUTPUT" "${flags[@]}"
+          if [ "$DRY_RUN" != "true" ]; then
+            python -m weibo_hot_hub.readme_cli
+          fi
       - name: Commit changed data
         id: commit
-        if: steps.archive-check.outputs.should_run == 'true'
+        if: steps.collector.outputs.hour != '' && inputs.dry_run != true
         env:
           FORCE: ${{ inputs.force || 'false' }}
           ARCHIVE_HOUR: ${{ steps.collector.outputs.hour }}

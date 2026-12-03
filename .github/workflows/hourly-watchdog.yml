@@ -8,6 +8,7 @@ on:
 permissions:
   actions: write
   contents: read
+  statuses: read
 
 concurrency:
   group: weibo-hourly-watchdog
@@ -21,6 +22,7 @@ jobs:
       - name: Dispatch a missing hourly archive
         env:
           GH_TOKEN: ${{ github.token }}
+          ARCHIVE_MODE: ${{ vars.WEIBO_ARCHIVE_MODE }}
         run: |
           suffix="$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
           hotlist="data/hotlists/$suffix"
@@ -29,6 +31,21 @@ jobs:
             && gh api "repos/$GITHUB_REPOSITORY/contents/$run_record?ref=$GITHUB_REF_NAME" >/dev/null 2>&1; then
             echo "Current hour is already complete: $hotlist"
             exit 0
+          fi
+
+          if [ "$ARCHIVE_MODE" = "windows-primary" ]; then
+            minute=$(TZ=Asia/Shanghai date +%M)
+            if (( 10#$minute < 40 )); then
+              echo "Windows has priority until minute 40"
+              exit 0
+            fi
+            context="weibo/windows/${suffix%.json}"
+            lease=$(gh api "repos/$GITHUB_REPOSITORY/commits/9f5dccaf3d11dd45b15c5ad27707fbfeb084dab2/statuses?per_page=100" \
+              --jq '[.[] | select(.context == "'"$context"'")][0].state // ""')
+            if [ "$lease" = "pending" ]; then
+              echo "Windows has acquired this hour"
+              exit 0
+            fi
           fi
 
           active_runs=$(gh api \

@@ -11,10 +11,11 @@ import httpx
 from bs4 import BeautifulSoup
 
 from .storage import atomic_json
-from .weibo import LoginRequired, cookie_from_env
+from .weibo import LoginRequired, cookie_from_env, search_url
 
 
 HOTLIST_URL = "https://s.weibo.com/top/summary"
+PUBLIC_HOTLIST_URL = "https://weibo.com/ajax/side/hotSearch"
 LOGIN_FLAG = re.compile(r"""['"](?:islogin|isLogin)['"]\]?\s*[:=]\s*['"]?([01])\b""")
 
 
@@ -101,7 +102,58 @@ def fetch_hotlist(http: httpx.Client) -> list[HotTopic]:
         raise HotlistLoginError(reason) from None
 
 
-def save_hotlist(root: Path, captured_at: datetime, topics: list[HotTopic]) -> Path:
+def parse_public_hotlist(payload: Any) -> list[HotTopic]:
+    if not isinstance(payload, dict) or payload.get("ok") != 1:
+        raise HotlistLoginError("public_hotlist_unavailable")
+    data = payload.get("data")
+    if not isinstance(data, dict) or not isinstance(data.get("realtime"), list):
+        raise HotlistLoginError("public_hotlist_invalid")
+    ranked = [
+        row for row in data["realtime"] if isinstance(row, dict)
+        and type(row.get("realpos")) is int and row["realpos"] > 0
+    ]
+    rows = [(row["realpos"], row) for row in sorted(ranked, key=lambda row: row["realpos"])]
+    pinned = data.get("hotgov")
+    if isinstance(pinned, dict):
+        rows.insert(0, (1, pinned))
+    topics = []
+    seen = set()
+    for rank, row in rows:
+        word = row.get("word")
+        if not isinstance(word, str) or not word.strip("# "):
+            continue
+        title = word.strip("# ")
+        if title in seen:
+            continue
+        seen.add(title)
+        scheme = row.get("word_scheme")
+        query = scheme if isinstance(scheme, str) and scheme else f"#{title}#"
+        heat = row.get("num")
+        label = row.get("label_name")
+        topics.append(HotTopic(rank, title, query, search_url(query, 1),
+                               heat if type(heat) is int else None,
+                               label if isinstance(label, str) and label else None))
+    if not topics:
+        raise HotlistLoginError("public_hotlist_empty")
+    return topics
+
+
+def fetch_public_hotlist() -> list[HotTopic]:
+    response = httpx.get(
+        PUBLIC_HOTLIST_URL,
+        headers={"Referer": "https://weibo.com/", "Accept": "application/json"},
+        timeout=30,
+    )
+    response.raise_for_status()
+    try:
+        return parse_public_hotlist(response.json())
+    except ValueError:
+        raise HotlistLoginError("public_hotlist_non_json") from None
+
+
+def save_hotlist(
+    root: Path, captured_at: datetime, topics: list[HotTopic], *, source_url: str = HOTLIST_URL
+) -> Path:
     path = (
         root
         / "hotlists"
@@ -114,7 +166,7 @@ def save_hotlist(root: Path, captured_at: datetime, topics: list[HotTopic]) -> P
         path,
         {
             "captured_at": captured_at.isoformat(),
-            "source_url": HOTLIST_URL,
+            "source_url": source_url,
             "count": len(topics),
             "topics": [asdict(topic) for topic in topics],
         },

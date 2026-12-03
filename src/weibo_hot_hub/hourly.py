@@ -7,7 +7,15 @@ from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
 from .ai_search import ai_client, fetch_ai_answer
-from .hotlist import fetch_hotlist, hotlist_client, save_hotlist
+from .hotlist import (
+    HOTLIST_URL,
+    PUBLIC_HOTLIST_URL,
+    HotlistLoginError,
+    fetch_hotlist,
+    fetch_public_hotlist,
+    hotlist_client,
+    save_hotlist,
+)
 from .storage import (
     atomic_json,
     save_ai_answer,
@@ -101,6 +109,7 @@ def run_hourly(
     pc_cookie: str | None = None,
     mobile_cookie: str | None = None,
     error_message: Callable[[Exception], str] = _error,
+    allow_public_hotlist: bool = False,
 ) -> dict[str, Any]:
     beijing = ZoneInfo("Asia/Shanghai")
     if started_at is not None and started_at.utcoffset() is None:
@@ -117,9 +126,18 @@ def run_hourly(
         "topics": [],
     }
 
-    with hotlist_client(pc_cookie) as pc_http:
-        hot_topics = fetch_hotlist(pc_http)
-    save_hotlist(data_root, captured_at, hot_topics)
+    hotlist_source = HOTLIST_URL
+    try:
+        with hotlist_client(pc_cookie) as pc_http:
+            hot_topics = fetch_hotlist(pc_http)
+    except HotlistLoginError as exc:
+        if not allow_public_hotlist:
+            raise
+        hot_topics = fetch_public_hotlist()
+        hotlist_source = PUBLIC_HOTLIST_URL
+        report["pc_hotlist_error"] = str(exc)
+    save_hotlist(data_root, captured_at, hot_topics, source_url=hotlist_source)
+    report["hotlist_source"] = hotlist_source
     selected = hot_topics[:max_topics] if max_topics > 0 else hot_topics
     report["hotlist_count"] = len(hot_topics)
     report["selected_count"] = len(selected)
@@ -242,17 +260,27 @@ def main() -> None:
     parser.add_argument("--pages", type=int, default=1)
     parser.add_argument("--max-topics", type=int, default=0)
     parser.add_argument("--github-output", type=Path)
+    parser.add_argument("--allow-public-hotlist", action="store_true")
+    parser.add_argument("--expected-hour")
     args = parser.parse_args()
     if not 1 <= args.pages <= 10:
         parser.error("--pages must be between 1 and 10")
     if args.max_topics < 0:
         parser.error("--max-topics cannot be negative")
-    report = run_hourly(args.data_root, args.pages, args.max_topics)
+    started_at = datetime.now(ZoneInfo("Asia/Shanghai"))
+    if args.expected_hour and args.expected_hour != started_at.strftime("%Y/%m/%d/%H"):
+        print("The cloud fallback window ended before collection started.")
+        return
+    report = run_hourly(
+        args.data_root, args.pages, args.max_topics, started_at=started_at,
+        allow_public_hotlist=args.allow_public_hotlist,
+    )
     if args.github_output:
         captured_at = datetime.fromisoformat(report["captured_at"])
         with args.github_output.open("a", encoding="utf-8") as output:
             output.write(f"hour={captured_at:%Y/%m/%d/%H}\n")
     print(report["summary"])
+    print("hotlist source: " + report["hotlist_source"])
     if report["validation"]["failed"]:
         print("validation degraded: " + ", ".join(report["validation"]["failed"]))
 
