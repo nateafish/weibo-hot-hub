@@ -397,14 +397,18 @@ def collect_mobile_search_pages(
     long_text_jitter: float = 0.5,
     fetch_full_text: bool = True,
     verify_login: bool = True,
+    *,
+    start_page: int = 1,
+    attempts: int = 5,
 ) -> list[list[Post]]:
     if verify_login and not check_mobile_login(http):
         raise LoginRequired("Mobile /api/config reports data.login != true")
     output: list[list[Post]] = []
     seen: set[str] = set()
-    for page in range(1, pages + 1):
+    last_page = start_page + pages - 1
+    for page in range(start_page, last_page + 1):
         data = request_mobile_json(
-            http, "/api/container/getIndex", params=mobile_search_params(topic, page)
+            http, "/api/container/getIndex", params=mobile_search_params(topic, page), attempts=attempts
         )
         page_posts: list[Post] = []
         for card in filter_search_cards(data.get("cards") or []):
@@ -429,7 +433,7 @@ def collect_mobile_search_pages(
             seen.add(mid)
             page_posts.append(post_from_mblog(mblog, fallback_user=fallback_user))
         output.append(page_posts)
-        if page != pages:
+        if page != last_page:
             _sleep_with_jitter(delay, jitter)
     return output
 

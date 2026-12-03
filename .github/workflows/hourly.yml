@@ -118,6 +118,9 @@ jobs:
           elif [ "$ARCHIVE_MODE" = "windows-primary" ]; then
             flags+=(--allow-public-hotlist)
           fi
+          if [ "$ARCHIVE_MODE" = "cloud-and-windows" ]; then
+            flags+=(--allow-public-hotlist --enrichment-only)
+          fi
           if [ -n "$ELIGIBLE_HOUR" ]; then
             flags+=(--expected-hour "$ELIGIBLE_HOUR")
           fi

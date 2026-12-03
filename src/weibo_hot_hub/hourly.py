@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import argparse
+import json
+from contextlib import nullcontext
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Callable
@@ -22,9 +24,10 @@ from .storage import (
     save_post_pages,
     save_topic_bundle,
 )
-from .topic import fetch_topic_bundle, topic_client
+from .topic import fetch_topic_bundle, fetch_topic_identity, topic_client
 from .trend_watch import is_rate_limit_error
 from .weibo import (
+    ENGAGEMENT_FIELDS,
     LoginRequired,
     ParseError,
     ai_search_url,
@@ -69,6 +72,8 @@ def validate_report(report: dict[str, Any]) -> list[str]:
         / selected,
     }
     minimums = {"metrics": 0.7, "posts": 0.7, "ai": 0.5}
+    if report.get("collection") == "enrichment":
+        del minimums["posts"]
     return [
         f"{name}={rates[name]:.0%}"
         for name, rate in rates.items()
@@ -110,6 +115,7 @@ def run_hourly(
     mobile_cookie: str | None = None,
     error_message: Callable[[Exception], str] = _error,
     allow_public_hotlist: bool = False,
+    enrichment_only: bool = False,
 ) -> dict[str, Any]:
     beijing = ZoneInfo("Asia/Shanghai")
     if started_at is not None and started_at.utcoffset() is None:
@@ -117,8 +123,10 @@ def run_hourly(
     started_at = started_at.astimezone(beijing) if started_at is not None else datetime.now(beijing)
     captured_at = started_at.replace(minute=0, second=0, microsecond=0)
     pc_cookie = cookie_from_env() if pc_cookie is None else pc_cookie
-    mobile_cookie = mobile_cookie_from_env() if mobile_cookie is None else mobile_cookie
+    if not enrichment_only and mobile_cookie is None:
+        mobile_cookie = mobile_cookie_from_env()
     report: dict[str, Any] = {
+        "collection": "enrichment" if enrichment_only else "full",
         "captured_at": captured_at.isoformat(),
         "started_at": started_at.isoformat(timespec="seconds"),
         "pages_per_topic": pages,
@@ -144,11 +152,11 @@ def run_hourly(
 
     with (
         topic_client() as public_http,
-        mobile_client(mobile_cookie) as mobile_http,
+        (nullcontext() if enrichment_only else mobile_client(mobile_cookie)) as mobile_http,
         client(pc_cookie) as post_pc_http,
         ai_client(pc_cookie) as ai_http,
     ):
-        if not check_mobile_login(mobile_http):
+        if mobile_http is not None and not check_mobile_login(mobile_http):
             raise LoginRequired("WEIBO_MOBILE_COOKIE failed /api/config login check")
         use_mobile_posts = True
         for index, hot_topic in enumerate(selected):
@@ -158,7 +166,7 @@ def run_hourly(
                 "title": hot_topic.title,
                 "query": hot_topic.query,
                 "metrics": "pending",
-                "posts": "pending",
+                "posts": "windows" if enrichment_only else "pending",
                 "ai": "pending",
             }
             try:
@@ -174,37 +182,41 @@ def run_hourly(
             except Exception as exc:
                 item["metrics"] = "failed"
                 item["metrics_error"] = error_message(exc)
-                report["topics"].append(item)
                 if is_rate_limit_error(str(exc)):
                     # Stop hammering a throttled account; the raw hotlist is
                     # already saved and will still be committed this run.
                     item["circuit_breaker"] = "rate_limit"
+                    report["topics"].append(item)
                     break
-                if index + 1 < len(selected):
-                    _sleep_with_jitter(1.5, 0.5)
-                continue
+                if enrichment_only and not item.get("topic_id"):
+                    try:
+                        item["topic_id"], _ = fetch_topic_identity(public_http, hot_topic.query)
+                    except Exception as identity_error:
+                        item["ai_error"] = error_message(identity_error)
+                if not enrichment_only or not item.get("topic_id"):
+                    report["topics"].append(item)
+                    if index + 1 < len(selected):
+                        _sleep_with_jitter(1.5, 0.5)
+                    continue
 
-            try:
-                post_pages, use_mobile_posts = collect_post_pages(
-                    mobile_http,
-                    post_pc_http,
-                    hot_topic.query,
-                    pages,
-                    use_mobile_posts,
-                )
-                save_post_pages(data_root, bundle.topic_id, captured_at, post_pages)
-                known_posts = unique_posts(post_pages)
-                item["posts"] = "saved"
-                item["post_count"] = len(known_posts)
-            except Exception as exc:
-                item["posts"] = "failed"
-                item["posts_error"] = error_message(exc)
+            if mobile_http is not None:
+                try:
+                    post_pages, use_mobile_posts = collect_post_pages(
+                        mobile_http, post_pc_http, hot_topic.query, pages, use_mobile_posts,
+                    )
+                    save_post_pages(data_root, item["topic_id"], captured_at, post_pages)
+                    known_posts = unique_posts(post_pages)
+                    item["posts"] = "saved"
+                    item["post_count"] = len(known_posts)
+                except Exception as exc:
+                    item["posts"] = "failed"
+                    item["posts_error"] = error_message(exc)
 
             try:
                 answer = fetch_ai_answer(ai_http, hot_topic.query)
                 output = save_ai_answer(
                     data_root,
-                    bundle.topic_id,
+                    item["topic_id"],
                     datetime.now(captured_at.tzinfo).replace(microsecond=0),
                     answer,
                     ai_search_url(hot_topic.query),
@@ -227,6 +239,16 @@ def run_hourly(
         "ai_unchanged": sum(item["ai"] == "unchanged" for item in report["topics"]),
         "ai_refused": sum(item["ai"] == "refused" for item in report["topics"]),
     }
+    if enrichment_only:
+        counts = {"snapshots": 0, "posts": 0, "with_account": 0, **dict.fromkeys(ENGAGEMENT_FIELDS, 0)}
+        for path in data_root.glob(f"topics/*/reference-index/{captured_at:%Y/%m/%d/%H}/*.json"):
+            counts["snapshots"] += 1
+            for post in json.loads(path.read_bytes())["posts"]:
+                counts["posts"] += 1
+                counts["with_account"] += bool(post.get("account"))
+                for field in ENGAGEMENT_FIELDS:
+                    counts[field] += post["engagement"].get(field) is not None
+        report["references"] = counts
     issues = validate_report(report)
     report["status"] = "ok" if not issues else "degraded"
     report["finished_at"] = datetime.now(beijing).isoformat(timespec="seconds")
@@ -262,6 +284,7 @@ def main() -> None:
     parser.add_argument("--github-output", type=Path)
     parser.add_argument("--allow-public-hotlist", action="store_true")
     parser.add_argument("--expected-hour")
+    parser.add_argument("--enrichment-only", action="store_true")
     args = parser.parse_args()
     if not 1 <= args.pages <= 10:
         parser.error("--pages must be between 1 and 10")
@@ -274,6 +297,7 @@ def main() -> None:
     report = run_hourly(
         args.data_root, args.pages, args.max_topics, started_at=started_at,
         allow_public_hotlist=args.allow_public_hotlist,
+        enrichment_only=args.enrichment_only,
     )
     if args.github_output:
         captured_at = datetime.fromisoformat(report["captured_at"])
@@ -281,6 +305,8 @@ def main() -> None:
             output.write(f"hour={captured_at:%Y/%m/%d/%H}\n")
     print(report["summary"])
     print("hotlist source: " + report["hotlist_source"])
+    if "references" in report:
+        print("reference coverage: " + json.dumps(report["references"]))
     if report["validation"]["failed"]:
         print("validation degraded: " + ", ".join(report["validation"]["failed"]))
 

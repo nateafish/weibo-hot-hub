@@ -82,12 +82,7 @@ def fetch_topic_bundle(
     http: httpx.Client, topic: str, captured_at: datetime
 ) -> TopicBundle:
     query = _topic_with_hashes(topic)
-    detail = _get(
-        http,
-        "/ajax_topic/detail",
-        topic,
-        {"q": query, "show_rank_info": "1"},
-    )
+    detail = _get(http, "/ajax_topic/detail", topic, {"q": query, "show_rank_info": "1"})
     # The 6m/1h trend endpoint overlaps with the 24h window and was dropped to
     # keep the per-topic request count low; a short jittered pause keeps the
     # three remaining requests from arriving as an identical burst.
@@ -106,6 +101,20 @@ def fetch_topic_bundle(
         {"q": _topic_without_hashes(topic)},
     )
     return normalize_topic_bundle(detail, {}, trend_24h, level, captured_at)
+
+
+def _topic_identity(detail: dict[str, Any]) -> tuple[str, str]:
+    obj = (detail.get("baseInfo") or {}).get("object") or {}
+    topic_id = str((obj.get("biz") or {}).get("containerid") or obj.get("id") or "")
+    title = str(obj.get("display_name") or "").strip("#")
+    if not topic_id or not title:
+        raise TopicFetchError("Topic detail is missing a stable id or title")
+    return topic_id, title
+
+
+def fetch_topic_identity(http: httpx.Client, topic: str) -> tuple[str, str]:
+    detail = _get(http, "/ajax_topic/detail", topic, {"q": _topic_with_hashes(topic), "show_rank_info": "1"})
+    return _topic_identity(detail)
 
 
 def fetch_topic_trends(
@@ -238,11 +247,7 @@ def normalize_topic_bundle(
     base_info = detail.get("baseInfo") or {}
     obj = base_info.get("object") or {}
     base_data = detail.get("baseData") or {}
-    biz = obj.get("biz") or {}
-    topic_id = str(biz.get("containerid") or obj.get("id") or "")
-    title = str(obj.get("display_name") or "").strip("#")
-    if not topic_id or not title:
-        raise TopicFetchError("Topic detail is missing a stable id or title")
+    topic_id, title = _topic_identity(detail)
 
     claims = detail.get("baseClaimList") or {}
     meta = {

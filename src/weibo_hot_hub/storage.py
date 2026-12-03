@@ -325,7 +325,9 @@ def _archive_answer_references(
     refs = answer.references
     if refs is None:
         return
-    update_trace = existing is None or any(not post.get("username") for post in existing["posts"])
+    update_trace = existing is None or any(
+        not post.get("username") or not post.get("account") for post in existing["posts"]
+    )
     save_snapshot = snapshot is not None and not snapshot.exists()
     if not update_trace and not save_snapshot:
         return
@@ -339,6 +341,11 @@ def _archive_answer_references(
         )
         if existing is None:
             wanted.update(mid for mid, post in posts.items() if not post.account)
+        else:
+            wanted.update(
+                mid for mid in refs.members
+                if not prior.get(mid, {}).get("account") and (mid not in posts or not posts[mid].account)
+            )
     if save_snapshot:
         wanted.update(
             mid for mid in refs.members
@@ -359,6 +366,8 @@ def _archive_answer_references(
                     "mid": mid,
                     "category": REFERENCE_CATEGORIES.get(category) if category else None,
                     "engagement": _reference_engagement(posts.get(mid), resolved.get(mid)),
+                    "account": (posts[mid].account if mid in posts else None)
+                    or (resolved[mid].account if mid in resolved else None),
                 }
                 for mid, category in refs.members.items()
             ],
@@ -372,7 +381,7 @@ def _archive_answer_references(
         post = resolved.get(mid) or known
         fallback = prior.get(mid, {})
         account = fallback.get("account")
-        if existing is None:
+        if account is None:
             account = (known.account if known else None) or (post.account if post else None)
         body = known.body if known and known.body else (post.body if post else "")
         rows.append({
