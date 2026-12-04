@@ -1,14 +1,17 @@
 {
-  "checked_at": "2026-12-03T15:12:02+08:00",
+  "checked_at": "2026-12-04T21:38:23+08:00",
   "mobile": {
     "login": true,
+    "required": false,
     "sample_posts": 15,
     "sample_status": "valid",
     "status": "valid"
   },
   "pc": {
-    "reason": "pc_hotlist_no_rows_or_login_marker",
-    "status": "invalid"
+    "hotlist_source": "public_fallback",
+    "hotlist_topics": 51,
+    "primary_reason": "pc_hotlist_no_rows_or_login_marker",
+    "status": "valid"
   },
-  "status": "invalid"
+  "status": "valid"
 }
