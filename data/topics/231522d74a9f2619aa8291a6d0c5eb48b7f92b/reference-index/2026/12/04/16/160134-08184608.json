@@ -2044,7 +2044,15 @@
       "mid": "5191655864929098"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T20:54:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -2055,7 +2063,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5315595742479992"
+      "mid": "5315595742479992",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T20:54:17+08:00",
+            "started_at": "2026-12-04T20:54:17+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2198,5 +2215,5 @@
     }
   ],
   "reported_count": 63,
-  "resolved_count": 62
+  "resolved_count": 63
 }

@@ -229,7 +229,15 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T20:47:05+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电竞博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -240,7 +248,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372430566559444"
+      "mid": "5372430566559444",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T20:47:05+08:00",
+            "started_at": "2026-12-04T20:47:05+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2282,5 +2299,5 @@
     }
   ],
   "reported_count": 65,
-  "resolved_count": 64
+  "resolved_count": 65
 }

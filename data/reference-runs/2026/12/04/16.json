@@ -18,7 +18,7 @@
     "reposts_count": 1550,
     "snapshots": 50,
     "views_count": 0,
-    "with_account": 2656
+    "with_account": 3009
   },
   "lookups": [
     {
@@ -33,6 +33,23 @@
       "finished_at": "2026-12-04T19:00:42+08:00",
       "method": "archive_mid_match",
       "started_at": "2026-12-04T19:00:39+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T19:52:18+08:00",
+      "method": "archive_mid_match",
+      "started_at": "2026-12-04T19:52:15+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T20:58:04+08:00",
+      "method": "original_post_detail_exact_mid",
+      "reference_http": {
+        "interval_seconds": 2.0,
+        "requests": 349,
+        "responses": {
+          "200": 349
+        }
+      },
+      "started_at": "2026-12-04T20:46:05+08:00"
     }
   ],
   "original_capture": {
@@ -44,5 +61,41 @@
       "finished_at": "2026-12-04T16:24:16+08:00",
       "started_at": "2026-12-04T16:00:02+08:00"
     }
+  },
+  "unresolved_detail_check": {
+    "finished_at": "2026-12-04T20:59:04+08:00",
+    "results": {
+      "5372415574016006": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T20:58:53+08:00",
+        "reason": "no_matching_post_in_response"
+      },
+      "5372418184971522": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T20:58:55+08:00",
+        "reason": "deleted_or_missing"
+      },
+      "5372418311851515": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T20:58:57+08:00",
+        "reason": "deleted_or_missing"
+      },
+      "5372422195773727": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T20:59:00+08:00",
+        "reason": "deleted_or_missing"
+      },
+      "5372428379488802": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T20:59:02+08:00",
+        "reason": "no_matching_post_in_response"
+      },
+      "5372432052650804": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T20:59:04+08:00",
+        "reason": "deleted_or_missing"
+      }
+    },
+    "started_at": "2026-12-04T20:58:53+08:00"
   }
 }
