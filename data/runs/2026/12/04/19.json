@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-04T19:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "0b85959d81e14b1db9104cde1f7d68ae",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-04T19:10:17+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 304,
+    "responses": {
+      "200": 304
+    }
+  },
+  "references": {
+    "attitudes_count": 2517,
+    "comments_count": 2225,
+    "posts": 2828,
+    "reposts_count": 1599,
+    "snapshots": 49,
+    "views_count": 0,
+    "with_account": 2755
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-04T19:00:04+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 2,
+    "ai_saved": 49,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记讲述包拯著诗明志故事的深意#",
+      "rank": 1,
+      "title": "总书记讲述包拯著诗明志故事的深意",
+      "topic_id": "231522e4baee3115fbbc9229eedefdc18105d2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "老板想7000块挖李佳琦",
+      "rank": 1,
+      "title": "老板想7000块挖李佳琦",
+      "topic_id": "231522c266f1ed016b3d3b1c150db96d1e91d5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#加油时不要让一次加满#",
+      "rank": 2,
+      "title": "加油时不要让一次加满",
+      "topic_id": "23152238d64ebd261c7f492293dd61b3403416"
+    },
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "良法善治",
+      "rank": 3,
+      "title": "良法善治",
+      "topic_id": "231522696d1bae63f5701f97fec066475e7b0a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "FSD 推送",
+      "rank": 4,
+      "title": "FSD 推送",
+      "topic_id": "2315227d39bd3ae10764dc62c97c1d5bb513b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九阳股份否认收购腾讯阿里#",
+      "rank": 5,
+      "title": "九阳股份否认收购腾讯阿里",
+      "topic_id": "23152267070552c27f2282373a3d4cdad65cd4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "司美格鲁肽或降八成痴呆风险",
+      "rank": 6,
+      "title": "司美格鲁肽或降八成痴呆风险",
+      "topic_id": "2315223e59174896e9139f1ca0baf9f5ba2499"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张萌爸爸听到马天宇的语音很开心#",
+      "rank": 7,
+      "title": "张萌爸爸听到马天宇的语音很开心",
+      "topic_id": "231522c175d3d3412e150f3d951ac73f9dc875"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特斯拉中国官网辅助驾驶产品调整#",
+      "rank": 8,
+      "title": "特斯拉中国官网辅助驾驶产品调整",
+      "topic_id": "231522c81b446b5c1c523caec9652a81737e1b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋频现无语表情包#",
+      "rank": 9,
+      "title": "黄仁勋频现无语表情包",
+      "topic_id": "231522f0fa6f74737d814fd238e05e01b752a4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#两京十五日豆瓣分型#",
+      "rank": 10,
+      "title": "两京十五日豆瓣分型",
+      "topic_id": "231522b4b542af3588fb40654c9530921b48cf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美发夫妻月入一万供儿读二本",
+      "rank": 11,
+      "title": "美发夫妻月入一万供儿读二本",
+      "topic_id": "2315227d2c519453260375dbea9ce64bc441a4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝艺人杂志分成比例这么高#",
+      "rank": 12,
+      "title": "曝艺人杂志分成比例这么高",
+      "topic_id": "231522912683ce04b2bc0800d4a93be0d12a19"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#A股调整原因只有5个字#",
+      "rank": 13,
+      "title": "A股调整原因只有5个字",
+      "topic_id": "231522acb19305750dbb0c2fc6ad4048935724"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝青稚与前女友新合照#",
+      "rank": 14,
+      "title": "曝青稚与前女友新合照",
+      "topic_id": "231522730da37512366f51efcd5db0080d5212"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa圣诞节服装#",
+      "rank": 15,
+      "title": "Lisa圣诞节服装",
+      "topic_id": "2315223d7c331964428ef1f760784f73abb8fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫丞磊合作女主全重复了#",
+      "rank": 16,
+      "title": "张凌赫丞磊合作女主全重复了",
+      "topic_id": "2315229cb1b4e1f02287138c69e7600881c5dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#无畏回应休息#",
+      "rank": 17,
+      "title": "无畏回应休息",
+      "topic_id": "231522b8529db7d45c1e8ad9ea41b4a7da5949"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋也是能绷#",
+      "rank": 18,
+      "title": "黄仁勋也是能绷",
+      "topic_id": "2315226bd705e59fc1538d8647e4babb1bc1dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#蔡天凤案警员听到裁决后落泪#",
+      "rank": 19,
+      "title": "蔡天凤案警员听到裁决后落泪",
+      "topic_id": "231522e663742b14f86e25c400744a9b0ad887"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王一博换兰博基尼赛车#",
+      "rank": 20,
+      "title": "王一博换兰博基尼赛车",
+      "topic_id": "231522d0e9e1cef05b0c2a77dbed7a8b43a1e1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "曝张萌文吉儿去波密前吵过架",
+      "rank": 21,
+      "title": "曝张萌文吉儿去波密前吵过架",
+      "topic_id": "23152228790b99ab21154bb1caf7baa3a1daa5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九尾签对赌协议#",
+      "rank": 22,
+      "title": "九尾签对赌协议",
+      "topic_id": "231522185a67101f2f7e13664ca600bc89d64f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝艺人杂志分成款960万#",
+      "rank": 23,
+      "title": "曝艺人杂志分成款960万",
+      "topic_id": "231522df8fd401920cd11cb2aed8a310d2b41f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#娜扎这一段比AI还美#",
+      "rank": 24,
+      "title": "娜扎这一段比AI还美",
+      "topic_id": "231522e5348f5984ce4e9ffb73e529729a9630"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "难怪国宴会选淮扬菜",
+      "rank": 25,
+      "title": "难怪国宴会选淮扬菜",
+      "topic_id": "23152218f45cf6040448f3e7b1114facd23cd4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高迪因抑郁症住院#",
+      "rank": 26,
+      "title": "高迪因抑郁症住院",
+      "topic_id": "2315224613374781fb890b364f3ac8fafd3641"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘雅瑟疑似暗讽后会友期#",
+      "rank": 27,
+      "title": "刘雅瑟疑似暗讽后会友期",
+      "topic_id": "231522b575433cfc356ad1b7d54a919378b82c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#俄罗斯一核中心发生严重意外#",
+      "rank": 28,
+      "title": "俄罗斯一核中心发生严重意外",
+      "topic_id": "23152200de62db3bd607d6e655f4b7a2570793"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄金这是咋了#",
+      "rank": 29,
+      "title": "黄金这是咋了",
+      "topic_id": "23152201cb8c1a6717ec1b6e3fd2672d63cafb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#今年爱奇艺的五部破万剧豆瓣分数#",
+      "rank": 30,
+      "title": "今年爱奇艺的五部破万剧豆瓣分数",
+      "topic_id": "2315229d125ed3281b9427da5cae6a32b8bade"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#KRX官宣大名单#",
+      "rank": 31,
+      "title": "KRX官宣大名单",
+      "topic_id": "2315226976c0da5a3a99fedc2699276aaf5750"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "罗小黑战记",
+      "rank": 32,
+      "title": "罗小黑战记",
+      "topic_id": "2315221602c610a58c2bd3545101db2907ef87"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#都以为他第一天入职#",
+      "rank": 33,
+      "title": "都以为他第一天入职",
+      "topic_id": "231522ae4abc2093739dba6526d8fbd2319f2a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#到底谁这么恨Angelababy#",
+      "rank": 34,
+      "title": "到底谁这么恨Angelababy",
+      "topic_id": "231522821ef35c759d43a4ef23d15fa50552ee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黎姿 冠夫姓",
+      "rank": 35,
+      "title": "黎姿 冠夫姓",
+      "topic_id": "2315221a81e78785a869242b7258985ddfb5ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#可别说你压力大了看看黄仁勋#",
+      "rank": 36,
+      "title": "可别说你压力大了看看黄仁勋",
+      "topic_id": "2315222d09950f4c518a6218c57cb0415f693e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "宁艺卓好大好闪的珠宝",
+      "rank": 37,
+      "title": "宁艺卓好大好闪的珠宝",
+      "topic_id": "231522f5008f9ad121c7056fd33a3659d70ae4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#我休息日就孙俪这样#",
+      "rank": 38,
+      "title": "我休息日就孙俪这样",
+      "topic_id": "231522cbd282f62ab2de0054bf6f894c590b53"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#欧洲人排队买中国热泵排到2027年#",
+      "rank": 39,
+      "title": "欧洲人排队买中国热泵排到2027年",
+      "topic_id": "231522fde1b2ee50e907507fae7bfa2e35f784"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "疾风劲草",
+      "rank": 40,
+      "title": "疾风劲草",
+      "topic_id": "23152202e1dac9f0752d58cad05c073c09d7df"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#24岁独居女生被入室杀害遗体已安葬#",
+      "rank": 41,
+      "title": "24岁独居女生被入室杀害遗体已安葬",
+      "topic_id": "231522adbe68b202b8eef15712fcef8fef4c8f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝无畏九尾一诺春季赛休息#",
+      "rank": 42,
+      "title": "曝无畏九尾一诺春季赛休息",
+      "topic_id": "2315229eb6916d0aeed5fa49e7ef7e2f78ac94"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九尾自愿签署不代表法院全额支持#",
+      "rank": 43,
+      "title": "九尾自愿签署不代表法院全额支持",
+      "topic_id": "2315228fbdd9c2362be303d2f806af2e949f71"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#火烧小狗涉事饭店已经营异常#",
+      "rank": 44,
+      "title": "火烧小狗涉事饭店已经营异常",
+      "topic_id": "23152247383b13b3e6711e672e62c71fa8abeb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#全新至境世家上市36.99万起售#",
+      "rank": 45,
+      "title": "全新至境世家上市36.99万起售",
+      "topic_id": "23152286c9a9c99fedb01b5d90393fbda559ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美议员无视黄仁勋打招呼转身离开#",
+      "rank": 46,
+      "title": "美议员无视黄仁勋打招呼转身离开",
+      "topic_id": "231522ed9749c1f181b30b62af211b55e2815f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#初代跑男只有杨颖没有综艺和拍戏了#",
+      "rank": 47,
+      "title": "初代跑男只有杨颖没有综艺和拍戏了",
+      "topic_id": "231522cecb33e03e98d1c3f61a1f7bf03df992"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#蔡天凤丈夫说会照顾四个小朋友#",
+      "rank": 48,
+      "title": "蔡天凤丈夫说会照顾四个小朋友",
+      "topic_id": "2315221e5997f1625d9ef1841fe9ec3d9f3478"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "第一次见面他问生理期",
+      "rank": 49,
+      "title": "第一次见面他问生理期",
+      "topic_id": "2315227f2a4381e3a8972149a2113390b28388"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张云龙提醒虞书欣讲话注意#",
+      "rank": 50,
+      "title": "张云龙提醒虞书欣讲话注意",
+      "topic_id": "23152249dd5f225494bea3bbf024f8b57939df"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
