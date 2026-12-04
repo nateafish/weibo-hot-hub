@@ -683,7 +683,11 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T18:55:05+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -694,7 +698,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5365490532746983"
+      "mid": "5365490532746983",
+      "reference_observations": {
+        "account": {
+          "source": "s.weibo.com/aisearchmore",
+          "window": {
+            "finished_at": "2026-12-04T18:55:13+08:00",
+            "started_at": "2026-12-04T18:55:03+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1202,5 +1215,5 @@
     }
   ],
   "reported_count": 42,
-  "resolved_count": 34
+  "resolved_count": 35
 }

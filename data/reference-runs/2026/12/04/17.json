@@ -18,7 +18,7 @@
     "reposts_count": 1301,
     "snapshots": 50,
     "views_count": 0,
-    "with_account": 2381
+    "with_account": 2671
   },
   "lookups": [
     {
@@ -41,6 +41,19 @@
       "finished_at": "2026-12-04T18:37:36+08:00",
       "method": "archive_mid_match",
       "started_at": "2026-12-04T18:37:32+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T18:55:58+08:00",
+      "method": "current_reference_page_exact_mid",
+      "reference_http": {
+        "interval_seconds": 2.0,
+        "paused": 0,
+        "requests": 160,
+        "responses": {
+          "200": 160
+        }
+      },
+      "started_at": "2026-12-04T18:50:37+08:00"
     }
   ],
   "original_capture": {

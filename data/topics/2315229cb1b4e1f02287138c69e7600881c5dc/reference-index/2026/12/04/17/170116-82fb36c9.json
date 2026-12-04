@@ -908,7 +908,11 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T18:55:23+08:00",
+        "source": "search_avatar"
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -919,7 +923,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372428748587223"
+      "mid": "5372428748587223",
+      "reference_observations": {
+        "account": {
+          "source": "s.weibo.com/aisearchmore",
+          "window": {
+            "finished_at": "2026-12-04T18:55:25+08:00",
+            "started_at": "2026-12-04T18:55:13+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1587,5 +1600,5 @@
     }
   ],
   "reported_count": 55,
-  "resolved_count": 47
+  "resolved_count": 48
 }
