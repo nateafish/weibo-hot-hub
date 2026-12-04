@@ -373,15 +373,37 @@
       "mid": "5372406663482168"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:54:27+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 38,
+        "comments_count": 12,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-04T08:54:27+00:00",
+            "source": "pc_search_card"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-04T08:54:27+00:00",
+            "source": "pc_search_card"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-04T08:54:27+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:54:27+00:00",
+        "raw": {
+          "attitudes_count": "38",
+          "comments_count": "12",
+          "reposts_count": "5"
+        },
+        "reposts_count": 5,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372405670218680"
@@ -1344,5 +1366,5 @@
     }
   ],
   "reported_count": 48,
-  "resolved_count": 35
+  "resolved_count": 36
 }

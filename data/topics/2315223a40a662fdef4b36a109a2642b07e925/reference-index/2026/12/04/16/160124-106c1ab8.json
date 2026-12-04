@@ -45,15 +45,37 @@
       "mid": "5372324377529681"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:54:54+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 62,
+        "comments_count": 12,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-04T08:54:54+00:00",
+            "source": "pc_search_card"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-04T08:54:54+00:00",
+            "source": "pc_search_card"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-04T08:54:54+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:54:54+00:00",
+        "raw": {
+          "attitudes_count": "62",
+          "comments_count": "12",
+          "reposts_count": "3"
+        },
+        "reposts_count": 3,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372413212887874"
@@ -771,15 +793,27 @@
       "mid": "5372402467081156"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:55:00+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
+        "comments_count": 1,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-04T08:55:00+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:55:00+00:00",
+        "raw": {
+          "comments_count": "1"
+        },
         "reposts_count": null,
-        "source": null,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372329425373101"
@@ -1975,5 +2009,5 @@
     }
   ],
   "reported_count": 65,
-  "resolved_count": 57
+  "resolved_count": 59
 }

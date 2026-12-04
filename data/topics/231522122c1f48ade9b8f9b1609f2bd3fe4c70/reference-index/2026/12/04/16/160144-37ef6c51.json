@@ -1203,15 +1203,32 @@
       "mid": "5372417901856078"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T16:53:21+08:00",
+        "source": "search_avatar"
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
+        "attitudes_count": 8,
+        "comments_count": 5,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-04T08:53:21+00:00",
+            "source": "pc_search_card"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-04T08:53:21+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:53:21+00:00",
+        "raw": {
+          "attitudes_count": "8",
+          "comments_count": "5"
+        },
         "reposts_count": null,
-        "source": null,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372404387812209"
@@ -1412,15 +1429,32 @@
       "mid": "5372396565694716"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:53:20+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
+        "attitudes_count": 2,
+        "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-04T08:53:20+00:00",
+            "source": "pc_search_card"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-04T08:53:20+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:53:20+00:00",
+        "raw": {
+          "attitudes_count": "2",
+          "comments_count": "1"
+        },
         "reposts_count": null,
-        "source": null,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372408748836593"
@@ -2073,15 +2107,32 @@
       "mid": "5372052552552217"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:53:21+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
+        "attitudes_count": 1,
         "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-04T08:53:21+00:00",
+            "source": "pc_search_card"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-04T08:53:21+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:53:21+00:00",
+        "raw": {
+          "attitudes_count": "1",
+          "reposts_count": "1"
+        },
+        "reposts_count": 1,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372173675399300"
@@ -2217,5 +2268,5 @@
     }
   ],
   "reported_count": 65,
-  "resolved_count": 60
+  "resolved_count": 63
 }

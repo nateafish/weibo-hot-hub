@@ -1021,15 +1021,27 @@
       "mid": "5372425967242766"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T16:55:49+08:00",
+        "source": "search_avatar"
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
+        "attitudes_count": 10,
         "comments_count": null,
-        "observed_at": null,
-        "raw": {},
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-04T08:55:49+00:00",
+            "source": "pc_search_card"
+          }
+        },
+        "observed_at": "2026-12-04T08:55:49+00:00",
+        "raw": {
+          "attitudes_count": "10"
+        },
         "reposts_count": null,
-        "source": null,
+        "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5372427448356162"
@@ -1448,5 +1460,5 @@
     }
   ],
   "reported_count": 64,
-  "resolved_count": 35
+  "resolved_count": 36
 }
