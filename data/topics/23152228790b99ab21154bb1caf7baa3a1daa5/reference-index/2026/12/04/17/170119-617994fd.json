@@ -1394,7 +1394,11 @@
       "mid": "5372432471034627"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T18:03:47+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1405,10 +1409,28 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372433630757047"
+      "mid": "5372433630757047",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T18:03:39+08:00",
+          "source": "topics/23152228790b99ab21154bb1caf7baa3a1daa5/ai/2026/12/04/180339-5625f4cd.references.json",
+          "window": {
+            "finished_at": "2026-12-04T18:10:10+08:00",
+            "started_at": "2026-12-04T18:00:04+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T15:03:15+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "汽车博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1419,7 +1441,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372410543210701"
+      "mid": "5372410543210701",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:00+08:00",
+          "source": "topics/23152228790b99ab21154bb1caf7baa3a1daa5/post-index/2026/12/04/15.json",
+          "window": {
+            "finished_at": "2026-12-04T15:26:02+08:00",
+            "started_at": "2026-12-04T15:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1484,7 +1516,11 @@
       "mid": "5372433218404971"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T15:00:58+08:00",
+        "source": "search_avatar"
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -1495,7 +1531,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372404876708034"
+      "mid": "5372404876708034",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:56+08:00",
+          "source": "topics/23152228790b99ab21154bb1caf7baa3a1daa5/ai/2026/12/04/150056-75dc2e1f.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": null,
@@ -1575,5 +1621,5 @@
     }
   ],
   "reported_count": 51,
-  "resolved_count": 44
+  "resolved_count": 47
 }

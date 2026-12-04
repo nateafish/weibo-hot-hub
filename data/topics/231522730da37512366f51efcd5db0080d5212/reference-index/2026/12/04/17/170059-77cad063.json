@@ -1991,7 +1991,11 @@
       "mid": "5372406669248599"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T16:00:57+08:00",
+        "source": "search_avatar"
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -2002,9 +2006,19 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5359754667102514"
+      "mid": "5359754667102514",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T16:00:51+08:00",
+          "source": "topics/231522730da37512366f51efcd5db0080d5212/ai/2026/12/04/160051-1e73df57.references.json",
+          "window": {
+            "finished_at": "2026-12-04T16:01:53+08:00",
+            "started_at": "2026-12-04T16:00:04+08:00"
+          }
+        }
+      }
     }
   ],
   "reported_count": 91,
-  "resolved_count": 90
+  "resolved_count": 91
 }

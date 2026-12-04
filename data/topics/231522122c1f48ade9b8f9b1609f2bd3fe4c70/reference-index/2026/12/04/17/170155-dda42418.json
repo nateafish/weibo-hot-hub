@@ -351,7 +351,13 @@
       "mid": "5372435150933739"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T16:14:14+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -362,7 +368,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372420676389868"
+      "mid": "5372420676389868",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T16:00:00+08:00",
+          "source": "topics/231522122c1f48ade9b8f9b1609f2bd3fe4c70/post-index/2026/12/04/16.json",
+          "window": {
+            "finished_at": "2026-12-04T16:24:16+08:00",
+            "started_at": "2026-12-04T16:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1126,7 +1142,15 @@
       "mid": "5372408835869061"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T14:04:18+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "搞笑幽默博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -1137,7 +1161,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372403161241526"
+      "mid": "5372403161241526",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T14:00:00+08:00",
+          "source": "topics/231522122c1f48ade9b8f9b1609f2bd3fe4c70/post-index/2026/12/04/14.json",
+          "window": {
+            "finished_at": "2026-12-04T14:24:39+08:00",
+            "started_at": "2026-12-04T14:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1691,7 +1725,11 @@
       "mid": "5372434729404221"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T15:00:34+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1702,7 +1740,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372408748836593"
+      "mid": "5372408748836593",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:31+08:00",
+          "source": "topics/231522122c1f48ade9b8f9b1609f2bd3fe4c70/ai/2026/12/04/150031-d10dfc1d.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1880,7 +1928,11 @@
       "mid": "5372371855740858"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T15:00:36+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1891,7 +1943,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372385794197788"
+      "mid": "5372385794197788",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:31+08:00",
+          "source": "topics/231522122c1f48ade9b8f9b1609f2bd3fe4c70/ai/2026/12/04/150031-d10dfc1d.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2038,7 +2100,11 @@
       "mid": "5372154199934602"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T14:01:02+08:00",
+        "source": "search_avatar"
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -2049,7 +2115,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372020654867017"
+      "mid": "5372020654867017",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T14:00:58+08:00",
+          "source": "topics/231522122c1f48ade9b8f9b1609f2bd3fe4c70/ai/2026/12/04/140058-a10debf4.references.json",
+          "window": {
+            "finished_at": "2026-12-04T14:03:21+08:00",
+            "started_at": "2026-12-04T14:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2388,5 +2464,5 @@
     }
   ],
   "reported_count": 72,
-  "resolved_count": 65
+  "resolved_count": 70
 }
