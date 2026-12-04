@@ -1,0 +1,519 @@
+{
+  "captured_at": "2026-12-05T04:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "4e8750294bd84e379c85b58e8662d743",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T04:11:05+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 328,
+    "responses": {
+      "200": 328
+    }
+  },
+  "references": {
+    "attitudes_count": 2743,
+    "comments_count": 2360,
+    "posts": 3057,
+    "reposts_count": 1585,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3049
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T04:00:04+08:00",
+  "status": "degraded",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 50,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记高度重视全面依法治国工作#",
+      "rank": 1,
+      "title": "总书记高度重视全面依法治国工作",
+      "topic_id": "2315223e7fd19d0d736def908b1d43d400dbb0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小林制药毒保健品已致数百人死亡#",
+      "rank": 1,
+      "title": "小林制药毒保健品已致数百人死亡",
+      "topic_id": "231522360a9693a4fdc1f8cfab17fba3f3a2ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#网友找芒果tv退会员费#",
+      "rank": 2,
+      "title": "网友找芒果tv退会员费",
+      "topic_id": "2315220ea6e1aa5a31e49096f3e282b792e2bf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#智慧物流助力快递业驶上发展快车道#",
+      "rank": 3,
+      "title": "智慧物流助力快递业驶上发展快车道",
+      "topic_id": "2315220b9d46b7d11fe89ba01d70a82e09a513"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#唐嫣新剧一个月房贷还八万#",
+      "rank": 4,
+      "title": "唐嫣新剧一个月房贷还八万",
+      "topic_id": "231522a33bcfcd7bc35ef4bf7d0fbb8cf2a69e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD付费租赁体验",
+      "rank": 5,
+      "title": "特斯拉FSD付费租赁体验",
+      "topic_id": "231522597c6dfbff4e24f2124a82eecf0ddac5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张佳宁高龄产妇#",
+      "rank": 6,
+      "title": "张佳宁高龄产妇",
+      "topic_id": "231522e9f036583538c59156afeea80b987316"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战喜欢孙燕姿整整21年#",
+      "rank": 7,
+      "title": "肖战喜欢孙燕姿整整21年",
+      "topic_id": "2315229d60f17889e051fbb7bfaee7a4dc6e86"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉6.4万FSD开推",
+      "rank": 8,
+      "title": "特斯拉6.4万FSD开推",
+      "topic_id": "231522a0469bc40c53c6e135eaac0410c9ea80"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk回应直播#",
+      "rank": 9,
+      "title": "suk回应直播",
+      "topic_id": "23152258df23f6aa504529fdbe75c0c674131b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "非农 美联储",
+      "rank": 10,
+      "title": "非农 美联储",
+      "topic_id": "231522b1821b78fab3edc9953ff9f8a5607056"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "中国乘客遭美联航强行要求换座",
+      "rank": 11,
+      "title": "中国乘客遭美联航强行要求换座",
+      "topic_id": "2315221571c9bcaaba8a377aa78f31d5fff88d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝后会友期制片人被领导骂了#",
+      "rank": 12,
+      "title": "曝后会友期制片人被领导骂了",
+      "topic_id": "23152284c82ebbf4bdc70c2e2614f4f09a8d26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#麦琳在杭州租了一个公寓#",
+      "rank": 13,
+      "title": "麦琳在杭州租了一个公寓",
+      "topic_id": "231522c66a54d5c392d67274c23c4d31173b36"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨洋陈都灵以后咋剧宣#",
+      "rank": 14,
+      "title": "杨洋陈都灵以后咋剧宣",
+      "topic_id": "2315225580fcdd7171ee203a2ba2f9c29fb0e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#骑手凌晨引诱家猫靠近后将其摔死#",
+      "rank": 15,
+      "title": "骑手凌晨引诱家猫靠近后将其摔死",
+      "topic_id": "2315225af0033996dc82ab7c917855d98525fd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "李马克谈退出NCT原因",
+      "rank": 16,
+      "title": "李马克谈退出NCT原因",
+      "topic_id": "231522048e3a15984afa71af6b90a9f6d248ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫创办的贤合庄已成老赖#",
+      "rank": 17,
+      "title": "陈赫创办的贤合庄已成老赖",
+      "topic_id": "2315220e49b24be5a6512d4b688057330598b5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "短池游泳世锦赛",
+      "rank": 18,
+      "title": "短池游泳世锦赛",
+      "topic_id": "231522caa036ffdafef35a3c24889fd2adf30d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "妻子转卖亡夫4盒止痛药获刑6个月",
+      "rank": 19,
+      "title": "妻子转卖亡夫4盒止痛药获刑6个月",
+      "topic_id": "23152245a21c732829a2e7ce3af6162bb99e3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋听证会揭了国会山的老底#",
+      "rank": 20,
+      "title": "黄仁勋听证会揭了国会山的老底",
+      "topic_id": "231522dfcd76f3f2369cacef6af50c5e9aaea4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张萌文吉儿 不止吵了一次架",
+      "rank": 21,
+      "title": "张萌文吉儿 不止吵了一次架",
+      "topic_id": "231522eaa90e9be3bce98a758934ed93fe1e07"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "九点睡觉触及太多人的利益",
+      "rank": 22,
+      "title": "九点睡觉触及太多人的利益",
+      "topic_id": "231522ad3632aa670158145dd7ec9fb499ab78"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa圣诞造型再引争议#",
+      "rank": 23,
+      "title": "Lisa圣诞造型再引争议",
+      "topic_id": "23152278a2aa73550a857a8530d4e70cbb1395"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "第一批感统失调的孩子上不去中铺",
+      "rank": 24,
+      "title": "第一批感统失调的孩子上不去中铺",
+      "topic_id": "2315226577beb34f6867c7b6c7c967fadff6c9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#艾米评论区疑似翻车#",
+      "rank": 25,
+      "title": "艾米评论区疑似翻车",
+      "topic_id": "2315229ba1ec8292c4bc41fda367aaf6695a41"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#长期睡眠不足身体会发生什么变化#",
+      "rank": 26,
+      "title": "长期睡眠不足身体会发生什么变化",
+      "topic_id": "231522e5f10b05ad9ab3c7aa70a2de39e858f4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯被suk制裁了#",
+      "rank": 27,
+      "title": "白小纯被suk制裁了",
+      "topic_id": "231522ae466624d72cc9278bae9f7f1174f539"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云之羽丞磊还在给张凌赫当配角#",
+      "rank": 28,
+      "title": "云之羽丞磊还在给张凌赫当配角",
+      "topic_id": "2315220245e6c420fe9d3e57947c53b9d63204"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小林制药收到430件死亡相关通报",
+      "rank": 29,
+      "title": "小林制药收到430件死亡相关通报",
+      "topic_id": "2315229d343d811bc528c6a8f95cafd8244509"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#混团世界杯四强出炉#",
+      "rank": 30,
+      "title": "混团世界杯四强出炉",
+      "topic_id": "23152226149a71ffd3cc439360c1d853b5c662"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美议员称中国自己也能造芯片#",
+      "rank": 31,
+      "title": "美议员称中国自己也能造芯片",
+      "topic_id": "2315225be5a7eb9e200bfbd38c85ecd57d9d7a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "failed",
+      "metrics_error": "TopicIdentityMissing",
+      "posts": "windows",
+      "query": "黄仁勋国会听证会风波",
+      "rank": 32,
+      "title": "黄仁勋国会听证会风波",
+      "topic_id": "query-645396155dac242f2a37",
+      "topic_id_source": "query"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk说白小纯青稚让PEL吃上大蛋糕了#",
+      "rank": 33,
+      "title": "suk说白小纯青稚让PEL吃上大蛋糕了",
+      "topic_id": "231522968ed25cdf8dde2e0724b94462c09af1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#无畏作息都规律了#",
+      "rank": 34,
+      "title": "无畏作息都规律了",
+      "topic_id": "2315225b44f202fe12d1e2acc2966e75d40c5d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋听证会马斯克看不下去了#",
+      "rank": 35,
+      "title": "黄仁勋听证会马斯克看不下去了",
+      "topic_id": "23152240eb04fb95f994523a4b1794778b2dd6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk有一种老年人突然被临终关怀了#",
+      "rank": 36,
+      "title": "suk有一种老年人突然被临终关怀了",
+      "topic_id": "2315222e870a47c501417d41a17f0a59e26a6a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白鹿鞋穿反了",
+      "rank": 37,
+      "title": "白鹿鞋穿反了",
+      "topic_id": "231522f8d490215218c4e2c132d629264c3122"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "周末了但降温",
+      "rank": 38,
+      "title": "周末了但降温",
+      "topic_id": "2315226ba6e951a7cdb483e5ce79beb1944ad8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚安慰suk#",
+      "rank": 39,
+      "title": "青稚安慰suk",
+      "topic_id": "231522476947469b33c00cae8ed7519db7013e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "清融日记",
+      "rank": 40,
+      "title": "清融日记",
+      "topic_id": "2315224e19deba03cdf1f45dbe045d2d1b96a8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "原神瑞幸联动周边",
+      "rank": 41,
+      "title": "原神瑞幸联动周边",
+      "topic_id": "23152290e66816b34b9ac0c4cce4864771a4d0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Dior都柏林秀场#",
+      "rank": 42,
+      "title": "Dior都柏林秀场",
+      "topic_id": "23152250560527a38268f05efd495afde136ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#KPL钟意遭极端短信辱骂威胁#",
+      "rank": 43,
+      "title": "KPL钟意遭极端短信辱骂威胁",
+      "topic_id": "2315221022e7be07cecdac9d9579609142bdf6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "发明这样吃苹果的简直天才",
+      "rank": 44,
+      "title": "发明这样吃苹果的简直天才",
+      "topic_id": "231522a5ada138dc419ba1c455d26379a18b77"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#强烈建议大家不要放弃自媒体#",
+      "rank": 45,
+      "title": "强烈建议大家不要放弃自媒体",
+      "topic_id": "231522b403c5c7181ffe9becc6a5e15841b833"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#伞兵谈suk被开#",
+      "rank": 46,
+      "title": "伞兵谈suk被开",
+      "topic_id": "23152235efd376f1797e3a04164925b5d49aac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD 老车主",
+      "rank": 47,
+      "title": "特斯拉FSD 老车主",
+      "topic_id": "231522312a882de184d2e9aa5c0aa0ab0896e9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙膑天使之翼还我正太",
+      "rank": 48,
+      "title": "孙膑天使之翼还我正太",
+      "topic_id": "2315225784bbb1e7399b4279f952097b8c51cc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "suk直播",
+      "rank": 49,
+      "title": "suk直播",
+      "topic_id": "2315226fd71c06bcd421464fc15160340d974c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#香港13名公职人员涉集体偷懒被拘捕#",
+      "rank": 50,
+      "title": "香港13名公职人员涉集体偷懒被拘捕",
+      "topic_id": "231522771102ad9428aa5329e1da49e30e778e"
+    }
+  ],
+  "validation": {
+    "failed": [
+      "metrics=98%"
+    ],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 0.9803921568627451,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
