@@ -552,7 +552,11 @@
       "mid": "5372416354157438"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:26:34+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -563,7 +567,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372400061387725"
+      "mid": "5372400061387725",
+      "reference_observations": {
+        "account": {
+          "batch_hour": "2026/12/04/16",
+          "source": "reference-supplement.json/2315223a40a662fdef4b36a109a2642b07e925",
+          "window": {
+            "finished_at": "2026-12-04T16:27:37+08:00",
+            "started_at": "2026-12-04T16:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1705,7 +1719,11 @@
       "mid": "5372371663587143"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T16:26:26+08:00",
+        "source": "search_avatar"
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -1716,7 +1734,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372399629369805"
+      "mid": "5372399629369805",
+      "reference_observations": {
+        "account": {
+          "batch_hour": "2026/12/04/16",
+          "source": "reference-supplement.json/2315223a40a662fdef4b36a109a2642b07e925",
+          "window": {
+            "finished_at": "2026-12-04T16:27:37+08:00",
+            "started_at": "2026-12-04T16:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2052,5 +2080,5 @@
     }
   ],
   "reported_count": 64,
-  "resolved_count": 61
+  "resolved_count": 63
 }
