@@ -1,0 +1,519 @@
+{
+  "captured_at": "2026-12-04T21:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "c476a673c637481bb1823a37ba10ac59",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-04T21:11:11+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 331,
+    "responses": {
+      "200": 331
+    }
+  },
+  "references": {
+    "attitudes_count": 2765,
+    "comments_count": 2448,
+    "posts": 3100,
+    "reposts_count": 1753,
+    "snapshots": 48,
+    "views_count": 0,
+    "with_account": 3078
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-04T21:00:04+08:00",
+  "status": "degraded",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 48,
+    "ai_unchanged": 1,
+    "metrics_saved": 50,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记高度重视全面依法治国工作#",
+      "rank": 1,
+      "title": "总书记高度重视全面依法治国工作",
+      "topic_id": "2315223e7fd19d0d736def908b1d43d400dbb0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小林制药毒保健品已致数百人死亡#",
+      "rank": 1,
+      "title": "小林制药毒保健品已致数百人死亡",
+      "topic_id": "231522360a9693a4fdc1f8cfab17fba3f3a2ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#加油时不要让一次加满#",
+      "rank": 2,
+      "title": "加油时不要让一次加满",
+      "topic_id": "23152238d64ebd261c7f492293dd61b3403416"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一张用电表读出产业升级新空间#",
+      "rank": 3,
+      "title": "一张用电表读出产业升级新空间",
+      "topic_id": "2315229a4b5a52f8fb93806d7cc2e053e2ca09"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#加油加满和加200元有什么区别#",
+      "rank": 4,
+      "title": "加油加满和加200元有什么区别",
+      "topic_id": "2315224b732b63b61f28bc9cf486364e25d806"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一诺回应休息#",
+      "rank": 5,
+      "title": "一诺回应休息",
+      "topic_id": "2315225e74fc07b2e8ca8516f55eb3877527dd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯青稚已和好",
+      "rank": 6,
+      "title": "白小纯青稚已和好",
+      "topic_id": "23152276234727f046f0168e24249c13bfcd35"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#KRX官宣Viper加盟#",
+      "rank": 7,
+      "title": "KRX官宣Viper加盟",
+      "topic_id": "231522c1ac0a5e7949ea1f298213a095ae1d0d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九阳股份否认收购腾讯阿里#",
+      "rank": 8,
+      "title": "九阳股份否认收购腾讯阿里",
+      "topic_id": "23152267070552c27f2282373a3d4cdad65cd4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#两京十五日豆瓣分型#",
+      "rank": 9,
+      "title": "两京十五日豆瓣分型",
+      "topic_id": "231522b4b542af3588fb40654c9530921b48cf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#今年爱奇艺的五部破万剧豆瓣分数#",
+      "rank": 10,
+      "title": "今年爱奇艺的五部破万剧豆瓣分数",
+      "topic_id": "2315229d125ed3281b9427da5cae6a32b8bade"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝后会友期制片人被领导骂了#",
+      "rank": 11,
+      "title": "曝后会友期制片人被领导骂了",
+      "topic_id": "23152284c82ebbf4bdc70c2e2614f4f09a8d26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "发明这样吃苹果的简直天才",
+      "rank": 12,
+      "title": "发明这样吃苹果的简直天才",
+      "topic_id": "231522a5ada138dc419ba1c455d26379a18b77"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "电影院 消费降级",
+      "rank": 13,
+      "title": "电影院 消费降级",
+      "topic_id": "231522fb89cb30eb5cd66855161ebb3ed5779e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白鹿鞋穿反了",
+      "rank": 14,
+      "title": "白鹿鞋穿反了",
+      "topic_id": "231522f8d490215218c4e2c132d629264c3122"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "妻子转卖亡夫4盒止痛药获刑6个月",
+      "rank": 15,
+      "title": "妻子转卖亡夫4盒止痛药获刑6个月",
+      "topic_id": "23152245a21c732829a2e7ce3af6162bb99e3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "FSD 推送",
+      "rank": 16,
+      "title": "FSD 推送",
+      "topic_id": "2315227d39bd3ae10764dc62c97c1d5bb513b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美发夫妻月入一万供儿读二本",
+      "rank": 17,
+      "title": "美发夫妻月入一万供儿读二本",
+      "topic_id": "2315227d2c519453260375dbea9ce64bc441a4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "宁艺卓好大好闪的珠宝",
+      "rank": 18,
+      "title": "宁艺卓好大好闪的珠宝",
+      "topic_id": "231522f5008f9ad121c7056fd33a3659d70ae4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝青稚与前女友新合照#",
+      "rank": 19,
+      "title": "曝青稚与前女友新合照",
+      "topic_id": "231522730da37512366f51efcd5db0080d5212"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋听证会揭了国会山的老底#",
+      "rank": 20,
+      "title": "黄仁勋听证会揭了国会山的老底",
+      "topic_id": "231522dfcd76f3f2369cacef6af50c5e9aaea4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa圣诞节服装#",
+      "rank": 21,
+      "title": "Lisa圣诞节服装",
+      "topic_id": "2315223d7c331964428ef1f760784f73abb8fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "突然理解父母为什么催生",
+      "rank": 22,
+      "title": "突然理解父母为什么催生",
+      "topic_id": "2315220804c37a37a1686282bbc738730d72b4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杭州警方通报一警员处理事故时受伤#",
+      "rank": 23,
+      "title": "杭州警方通报一警员处理事故时受伤",
+      "topic_id": "231522c6a9205395fda3b608e114512d57760b"
+    },
+    {
+      "ai": "unchanged",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#都以为他第一天入职#",
+      "rank": 24,
+      "title": "都以为他第一天入职",
+      "topic_id": "231522ae4abc2093739dba6526d8fbd2319f2a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝艺人杂志分成比例这么高#",
+      "rank": 25,
+      "title": "曝艺人杂志分成比例这么高",
+      "topic_id": "231522912683ce04b2bc0800d4a93be0d12a19"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高迪因抑郁症住院#",
+      "rank": 26,
+      "title": "高迪因抑郁症住院",
+      "topic_id": "2315224613374781fb890b364f3ac8fafd3641"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "罗小黑战记",
+      "rank": 27,
+      "title": "罗小黑战记",
+      "topic_id": "2315221602c610a58c2bd3545101db2907ef87"
+    },
+    {
+      "ai": "pending",
+      "ai_error": "TopicFetchError",
+      "metrics": "failed",
+      "metrics_error": "TopicFetchError",
+      "posts": "windows",
+      "query": "黄仁勋听证会压力大",
+      "rank": 28,
+      "title": "黄仁勋听证会压力大"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁上买2元水要靠脸皮厚#",
+      "rank": 29,
+      "title": "高铁上买2元水要靠脸皮厚",
+      "topic_id": "2315227a2e1df405b0110f39fad27317353569"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#俄罗斯一核中心发生严重意外#",
+      "rank": 30,
+      "title": "俄罗斯一核中心发生严重意外",
+      "topic_id": "23152200de62db3bd607d6e655f4b7a2570793"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一诺上个月想过退役#",
+      "rank": 31,
+      "title": "一诺上个月想过退役",
+      "topic_id": "23152265ef54b0968a2164b98bf8d1944e85dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨颖的现状#",
+      "rank": 32,
+      "title": "杨颖的现状",
+      "topic_id": "231522753ed5a7888e5e566d5c76c4433fad3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#到底谁这么恨Angelababy#",
+      "rank": 33,
+      "title": "到底谁这么恨Angelababy",
+      "topic_id": "231522821ef35c759d43a4ef23d15fa50552ee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝无畏九尾一诺春季赛休息#",
+      "rank": 34,
+      "title": "曝无畏九尾一诺春季赛休息",
+      "topic_id": "2315229eb6916d0aeed5fa49e7ef7e2f78ac94"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华为超薄表首销半日破3万#",
+      "rank": 35,
+      "title": "华为超薄表首销半日破3万",
+      "topic_id": "231522239052133db918c9782857fa21514ca5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王一博换兰博基尼赛车#",
+      "rank": 36,
+      "title": "王一博换兰博基尼赛车",
+      "topic_id": "231522d0e9e1cef05b0c2a77dbed7a8b43a1e1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "众星赴澳门尖叫之夜",
+      "rank": 37,
+      "title": "众星赴澳门尖叫之夜",
+      "topic_id": "231522101e944d45446192eac1848d56eccd4f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "周杰伦演唱会",
+      "rank": 38,
+      "title": "周杰伦演唱会",
+      "topic_id": "231522391b69f298f3e0c54e293d29be88b218"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国被盗文物被索回#",
+      "rank": 39,
+      "title": "中国被盗文物被索回",
+      "topic_id": "231522bb1fe7401673dd6f6897626dcdde0104"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#创造营混得最好的是迪丽热巴#",
+      "rank": 40,
+      "title": "创造营混得最好的是迪丽热巴",
+      "topic_id": "231522603a99bca15887c7b0c1253d7ac0c0be"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九尾签对赌协议#",
+      "rank": 41,
+      "title": "九尾签对赌协议",
+      "topic_id": "231522185a67101f2f7e13664ca600bc89d64f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张艺凡腿长到用膝盖当枕头#",
+      "rank": 42,
+      "title": "张艺凡腿长到用膝盖当枕头",
+      "topic_id": "231522053850550f6457678297a0f71cee9681"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫丞磊合作女主全重复了#",
+      "rank": 43,
+      "title": "张凌赫丞磊合作女主全重复了",
+      "topic_id": "2315229cb1b4e1f02287138c69e7600881c5dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "曝张萌文吉儿去波密前吵过架",
+      "rank": 44,
+      "title": "曝张萌文吉儿去波密前吵过架",
+      "topic_id": "23152228790b99ab21154bb1caf7baa3a1daa5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#KRX官宣大名单#",
+      "rank": 45,
+      "title": "KRX官宣大名单",
+      "topic_id": "2315226976c0da5a3a99fedc2699276aaf5750"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝王一博本月会官宣两个顶级代言#",
+      "rank": 46,
+      "title": "曝王一博本月会官宣两个顶级代言",
+      "topic_id": "2315228033c9bed5cb308e41729782e9ec012f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "原神7.3版本直播",
+      "rank": 47,
+      "title": "原神7.3版本直播",
+      "topic_id": "231522308ed1ca6a2eb66a1a0873e1c70c6492"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "万项9岁被董路通报处分",
+      "rank": 48,
+      "title": "万项9岁被董路通报处分",
+      "topic_id": "231522e00c4dc828c8f94223d7c8fb1bdaa7ea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎翻肖战包找糖吃#",
+      "rank": 49,
+      "title": "孙颖莎翻肖战包找糖吃",
+      "topic_id": "2315220e9fe298bd976a38ff843a0f6a337dc2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特斯拉为HW3车主开放FSD转移方案#",
+      "rank": 50,
+      "title": "特斯拉为HW3车主开放FSD转移方案",
+      "topic_id": "23152225914d8d2b14aae50f80f7b5cf380523"
+    }
+  ],
+  "validation": {
+    "failed": [
+      "metrics=98%",
+      "ai=98%"
+    ],
+    "rates": {
+      "ai": 0.9803921568627451,
+      "metrics": 0.9803921568627451,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
