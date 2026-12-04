@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-04T23:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "18c4090b2d48480ba838e94d62d10c35",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-04T23:11:02+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 301,
+    "responses": {
+      "200": 296
+    }
+  },
+  "references": {
+    "attitudes_count": 2496,
+    "comments_count": 2154,
+    "posts": 2866,
+    "reposts_count": 1559,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2740
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-04T23:00:17+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记高度重视全面依法治国工作#",
+      "rank": 1,
+      "title": "总书记高度重视全面依法治国工作",
+      "topic_id": "2315223e7fd19d0d736def908b1d43d400dbb0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小林制药毒保健品已致数百人死亡#",
+      "rank": 1,
+      "title": "小林制药毒保健品已致数百人死亡",
+      "topic_id": "231522360a9693a4fdc1f8cfab17fba3f3a2ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk说白小纯青稚让PEL吃上大蛋糕了#",
+      "rank": 2,
+      "title": "suk说白小纯青稚让PEL吃上大蛋糕了",
+      "topic_id": "231522968ed25cdf8dde2e0724b94462c09af1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#探访海南热带雨林国家公园#",
+      "rank": 3,
+      "title": "探访海南热带雨林国家公园",
+      "topic_id": "231522fe3790850220cace7d939d99212f02c3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小林制药收到430件死亡相关通报",
+      "rank": 4,
+      "title": "小林制药收到430件死亡相关通报",
+      "topic_id": "2315229d343d811bc528c6a8f95cafd8244509"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "发明这样吃苹果的简直天才",
+      "rank": 5,
+      "title": "发明这样吃苹果的简直天才",
+      "topic_id": "231522a5ada138dc419ba1c455d26379a18b77"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张萌文吉儿 不止吵了一次架",
+      "rank": 6,
+      "title": "张萌文吉儿 不止吵了一次架",
+      "topic_id": "231522eaa90e9be3bce98a758934ed93fe1e07"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "非农",
+      "rank": 7,
+      "title": "非农",
+      "topic_id": "23152223878258b1e0cd4b1bc0eb6a636c5cea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#加油加满和加200元有什么区别#",
+      "rank": 8,
+      "title": "加油加满和加200元有什么区别",
+      "topic_id": "2315224b732b63b61f28bc9cf486364e25d806"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一诺回应休息#",
+      "rank": 9,
+      "title": "一诺回应休息",
+      "topic_id": "2315225e74fc07b2e8ca8516f55eb3877527dd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#5部破万剧豆瓣分差1.8#",
+      "rank": 10,
+      "title": "5部破万剧豆瓣分差1.8",
+      "topic_id": "231522e38f26edc067c6263c624285514a750f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚安慰suk#",
+      "rank": 11,
+      "title": "青稚安慰suk",
+      "topic_id": "231522476947469b33c00cae8ed7519db7013e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张佳宁高龄产妇#",
+      "rank": 12,
+      "title": "张佳宁高龄产妇",
+      "topic_id": "231522e9f036583538c59156afeea80b987316"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝后会友期制片人被领导骂了#",
+      "rank": 13,
+      "title": "曝后会友期制片人被领导骂了",
+      "topic_id": "23152284c82ebbf4bdc70c2e2614f4f09a8d26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "妻子转卖亡夫4盒止痛药获刑6个月",
+      "rank": 14,
+      "title": "妻子转卖亡夫4盒止痛药获刑6个月",
+      "topic_id": "23152245a21c732829a2e7ce3af6162bb99e3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜第一个出图的明星#",
+      "rank": 15,
+      "title": "尖叫之夜第一个出图的明星",
+      "topic_id": "231522a9fba86285b94360146ea1b383efef32"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD上线官网 车主刚卖车",
+      "rank": 16,
+      "title": "特斯拉FSD上线官网 车主刚卖车",
+      "topic_id": "231522a3e19b53a3cebdc794ef4a7e6fd88277"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白鹿鞋穿反了",
+      "rank": 17,
+      "title": "白鹿鞋穿反了",
+      "topic_id": "231522f8d490215218c4e2c132d629264c3122"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战给孙燕姿演唱会送花篮#",
+      "rank": 18,
+      "title": "肖战给孙燕姿演唱会送花篮",
+      "topic_id": "23152238f39668093890ba85f6be694139c81f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刺伤霸凌者少年曾担心再被抓#",
+      "rank": 19,
+      "title": "刺伤霸凌者少年曾担心再被抓",
+      "topic_id": "231522467e47d92a80416a8ec07d5d7e49e101"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2J车厘子批发价30元1斤#",
+      "rank": 20,
+      "title": "2J车厘子批发价30元1斤",
+      "topic_id": "2315220df2c07603d3dfe31b18fd77224d6e2d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋听证会两党罕见一致强硬#",
+      "rank": 21,
+      "title": "黄仁勋听证会两党罕见一致强硬",
+      "topic_id": "2315220d738270d8f0ce6efc3f4ca90ec84ae1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa圣诞造型再引争议#",
+      "rank": 22,
+      "title": "Lisa圣诞造型再引争议",
+      "topic_id": "23152278a2aa73550a857a8530d4e70cbb1395"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "九点睡觉触及太多人的利益",
+      "rank": 23,
+      "title": "九点睡觉触及太多人的利益",
+      "topic_id": "231522ad3632aa670158145dd7ec9fb499ab78"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "第一批感统失调的孩子上不去中铺",
+      "rank": 24,
+      "title": "第一批感统失调的孩子上不去中铺",
+      "topic_id": "2315226577beb34f6867c7b6c7c967fadff6c9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张艺凡腿长到用膝盖当枕头#",
+      "rank": 25,
+      "title": "张艺凡腿长到用膝盖当枕头",
+      "topic_id": "231522053850550f6457678297a0f71cee9681"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯青稚已和好",
+      "rank": 26,
+      "title": "白小纯青稚已和好",
+      "topic_id": "23152276234727f046f0168e24249c13bfcd35"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张馨予让老公何捷买消食片接着吃#",
+      "rank": 27,
+      "title": "张馨予让老公何捷买消食片接着吃",
+      "topic_id": "231522e821f4edd77588f0375b304f5bf58eb8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁上买2元水要靠脸皮厚#",
+      "rank": 28,
+      "title": "高铁上买2元水要靠脸皮厚",
+      "topic_id": "2315227a2e1df405b0110f39fad27317353569"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#长期睡眠不足身体会发生什么变化#",
+      "rank": 29,
+      "title": "长期睡眠不足身体会发生什么变化",
+      "topic_id": "231522e5f10b05ad9ab3c7aa70a2de39e858f4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋听证会揭了国会山的老底#",
+      "rank": 30,
+      "title": "黄仁勋听证会揭了国会山的老底",
+      "topic_id": "231522dfcd76f3f2369cacef6af50c5e9aaea4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小林制药红曲事件被定性为食物中毒#",
+      "rank": 31,
+      "title": "小林制药红曲事件被定性为食物中毒",
+      "topic_id": "2315224824f19c88f02682942fd45a7c79c32a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美议员威胁黄仁勋这只是开始#",
+      "rank": 32,
+      "title": "美议员威胁黄仁勋这只是开始",
+      "topic_id": "231522362409ed539ce7248477c707ca097d29"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#唐嫣新剧收视率破2.4#",
+      "rank": 33,
+      "title": "唐嫣新剧收视率破2.4",
+      "topic_id": "23152249529bc00c5de228b5fbd26a1ad3ba59"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "突然理解父母为什么催生",
+      "rank": 34,
+      "title": "突然理解父母为什么催生",
+      "topic_id": "2315220804c37a37a1686282bbc738730d72b4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫创办的贤合庄已成老赖#",
+      "rank": 35,
+      "title": "陈赫创办的贤合庄已成老赖",
+      "topic_id": "2315220e49b24be5a6512d4b688057330598b5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk直播间人数#",
+      "rank": 36,
+      "title": "suk直播间人数",
+      "topic_id": "23152270a69b44cf37f05e1db34339fdae5f72"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "周末了但降温",
+      "rank": 37,
+      "title": "周末了但降温",
+      "topic_id": "2315226ba6e951a7cdb483e5ce79beb1944ad8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "沃伦怒斥黄仁勋并威胁起诉",
+      "rank": 38,
+      "title": "沃伦怒斥黄仁勋并威胁起诉",
+      "topic_id": "2315221327cbdd7f26d5a13770b0488e6eb4e5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杭州四季青商家说今年冬装卖不动了#",
+      "rank": 39,
+      "title": "杭州四季青商家说今年冬装卖不动了",
+      "topic_id": "23152207496f75fd5e6c7d00cacd9cf5870aa0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#加油时不要让一次加满#",
+      "rank": 40,
+      "title": "加油时不要让一次加满",
+      "topic_id": "23152238d64ebd261c7f492293dd61b3403416"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "suk直播",
+      "rank": 41,
+      "title": "suk直播",
+      "topic_id": "2315226fd71c06bcd421464fc15160340d974c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "艾米代言被说人没品牌有名",
+      "rank": 42,
+      "title": "艾米代言被说人没品牌有名",
+      "topic_id": "2315220a3d9d6d9c49fc2db33e67260314a884"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "燕云十六声",
+      "rank": 43,
+      "title": "燕云十六声",
+      "topic_id": "231522a97fc01e009958e0c4223c42ccf08700"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "罗小黑战记",
+      "rank": 44,
+      "title": "罗小黑战记",
+      "topic_id": "2315221602c610a58c2bd3545101db2907ef87"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨颖的现状#",
+      "rank": 45,
+      "title": "杨颖的现状",
+      "topic_id": "231522753ed5a7888e5e566d5c76c4433fad3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#BLGbin和左手来看汪苏泷演唱会#",
+      "rank": 46,
+      "title": "BLGbin和左手来看汪苏泷演唱会",
+      "topic_id": "231522f846481e02f1326e84a4aec494939a89"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一个爱吃土豆的人天亮了",
+      "rank": 47,
+      "title": "一个爱吃土豆的人天亮了",
+      "topic_id": "23152210b4d05a9974fee38e4579c6ad87af29"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD推送车型",
+      "rank": 48,
+      "title": "特斯拉FSD推送车型",
+      "topic_id": "2315221bed8e4bb63fdc3468d1c91b0ad78688"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云旗郝熠然公司起诉红秀#",
+      "rank": 49,
+      "title": "云旗郝熠然公司起诉红秀",
+      "topic_id": "231522f354008d688c4e8e5611d839c9684ad7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026尖叫之夜金桃盛典荣誉发布#",
+      "rank": 50,
+      "title": "2026尖叫之夜金桃盛典荣誉发布",
+      "topic_id": "231522d2e312ea10b70d4a5e1d838c79eb148d"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
