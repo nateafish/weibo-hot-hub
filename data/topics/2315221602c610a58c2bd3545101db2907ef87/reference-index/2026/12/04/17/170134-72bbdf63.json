@@ -225,7 +225,15 @@
       "mid": "5372398090059899"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T19:37:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -236,10 +244,27 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372446321414014"
+      "mid": "5372446321414014",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:37:32+08:00",
+            "started_at": "2026-12-04T19:37:32+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T19:38:56+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -250,7 +275,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372445615720591"
+      "mid": "5372445615720591",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:38:56+08:00",
+            "started_at": "2026-12-04T19:38:56+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -3961,5 +3995,5 @@
     }
   ],
   "reported_count": 116,
-  "resolved_count": 114
+  "resolved_count": 116
 }

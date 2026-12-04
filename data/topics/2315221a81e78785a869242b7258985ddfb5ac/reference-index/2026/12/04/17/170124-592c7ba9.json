@@ -229,7 +229,13 @@
       "mid": "5372443751613320"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T19:37:36+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -240,7 +246,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372443688438780"
+      "mid": "5372443688438780",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:37:36+08:00",
+            "started_at": "2026-12-04T19:37:36+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1988,5 +2003,5 @@
     }
   ],
   "reported_count": 60,
-  "resolved_count": 59
+  "resolved_count": 60
 }

@@ -349,7 +349,13 @@
       "mid": "5372443562608470"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T19:48:38+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -360,7 +366,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372443356037961"
+      "mid": "5372443356037961",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:48:38+08:00",
+            "started_at": "2026-12-04T19:48:38+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1719,7 +1734,11 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T19:09:31+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1730,7 +1749,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372388671750515"
+      "mid": "5372388671750515",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T19:09:26+08:00",
+          "source": "topics/231522cecb33e03e98d1c3f61a1f7bf03df992/ai/2026/12/04/190926-594700b4.references.json",
+          "window": {
+            "finished_at": "2026-12-04T19:10:17+08:00",
+            "started_at": "2026-12-04T19:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2401,7 +2430,13 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T19:48:36+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -2412,10 +2447,27 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372438879938134"
+      "mid": "5372438879938134",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:48:36+08:00",
+            "started_at": "2026-12-04T19:48:36+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T19:48:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话粉丝钻咖（angelababy超话）",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -2426,9 +2478,18 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372432234056893"
+      "mid": "5372432234056893",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:48:34+08:00",
+            "started_at": "2026-12-04T19:48:34+08:00"
+          }
+        }
+      }
     }
   ],
   "reported_count": 79,
-  "resolved_count": 75
+  "resolved_count": 79
 }

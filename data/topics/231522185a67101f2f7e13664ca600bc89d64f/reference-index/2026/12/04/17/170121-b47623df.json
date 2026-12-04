@@ -381,7 +381,15 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-04T19:37:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "手机新浪网官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -392,7 +400,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372446154164129"
+      "mid": "5372446154164129",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:37:34+08:00",
+            "started_at": "2026-12-04T19:37:34+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1923,7 +1940,15 @@
       }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T19:38:58+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "动漫博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -1934,9 +1959,18 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372420032826513"
+      "mid": "5372420032826513",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:38:58+08:00",
+            "started_at": "2026-12-04T19:38:58+08:00"
+          }
+        }
+      }
     }
   ],
   "reported_count": 59,
-  "resolved_count": 57
+  "resolved_count": 59
 }

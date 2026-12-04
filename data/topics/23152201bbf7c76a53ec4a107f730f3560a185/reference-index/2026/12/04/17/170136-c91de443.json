@@ -161,7 +161,15 @@
       "mid": "5372433982819336"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-04T19:37:23+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新浪科技官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -172,7 +180,16 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372426147596323"
+      "mid": "5372426147596323",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-04T19:37:23+08:00",
+            "started_at": "2026-12-04T19:37:23+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -711,5 +728,5 @@
     }
   ],
   "reported_count": 20,
-  "resolved_count": 19
+  "resolved_count": 20
 }

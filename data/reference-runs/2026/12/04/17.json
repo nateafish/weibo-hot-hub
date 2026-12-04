@@ -18,7 +18,7 @@
     "reposts_count": 1301,
     "snapshots": 50,
     "views_count": 0,
-    "with_account": 2684
+    "with_account": 3037
   },
   "lookups": [
     {
@@ -59,6 +59,48 @@
       "finished_at": "2026-12-04T19:00:42+08:00",
       "method": "archive_mid_match",
       "started_at": "2026-12-04T19:00:39+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T19:11:47+08:00",
+      "method": "archive_mid_match",
+      "started_at": "2026-12-04T19:11:45+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T19:17:22+08:00",
+      "method": "current_reference_page_exact_mid",
+      "reference_http": {
+        "interval_seconds": 2.0,
+        "paused": 0,
+        "requests": 160,
+        "responses": {
+          "200": 160
+        }
+      },
+      "started_at": "2026-12-04T19:12:01+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T19:37:38+08:00",
+      "method": "original_post_detail_exact_mid",
+      "reference_http": {
+        "interval_seconds": 2.0,
+        "requests": 8,
+        "responses": {
+          "200": 8
+        }
+      },
+      "started_at": "2026-12-04T19:37:23+08:00"
+    },
+    {
+      "finished_at": "2026-12-04T19:49:32+08:00",
+      "method": "original_post_detail_exact_mid",
+      "reference_http": {
+        "interval_seconds": 2.0,
+        "requests": 331,
+        "responses": {
+          "200": 331
+        }
+      },
+      "started_at": "2026-12-04T19:38:10+08:00"
     }
   ],
   "original_capture": {
@@ -70,5 +112,26 @@
       "finished_at": "2026-12-04T17:24:29+08:00",
       "started_at": "2026-12-04T17:00:02+08:00"
     }
+  },
+  "unresolved_detail_check": {
+    "finished_at": "2026-12-04T19:51:16+08:00",
+    "results": {
+      "5372430671676860": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T19:51:12+08:00",
+        "reason": "deleted_or_missing"
+      },
+      "5372441683559335": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T19:51:14+08:00",
+        "reason": "deleted_or_missing"
+      },
+      "5372444638445829": {
+        "http_status": 200,
+        "observed_at": "2026-12-04T19:51:16+08:00",
+        "reason": "no_matching_post_in_response"
+      }
+    },
+    "started_at": "2026-12-04T19:51:12+08:00"
   }
 }
