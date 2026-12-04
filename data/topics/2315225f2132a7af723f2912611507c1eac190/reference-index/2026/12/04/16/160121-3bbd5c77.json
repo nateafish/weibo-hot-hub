@@ -225,7 +225,15 @@
       "mid": "5372395948872309"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T18:16:31+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -236,7 +244,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372407842081468"
+      "mid": "5372407842081468",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T18:00:00+08:00",
+          "source": "topics/231522fa160906269b6dbdca390964cd44cbbf/post-index/2026/12/04/18.json",
+          "window": {
+            "finished_at": "2026-12-04T18:24:48+08:00",
+            "started_at": "2026-12-04T18:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1334,7 +1352,11 @@
       "mid": "5372009535243998"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T15:00:41+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1345,7 +1367,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5371352345482592"
+      "mid": "5371352345482592",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:40+08:00",
+          "source": "topics/2315225f2132a7af723f2912611507c1eac190/ai/2026/12/04/150040-bf0011eb.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2227,7 +2259,11 @@
       "mid": "5371383586492349"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-04T15:00:46+08:00",
+        "source": "search_avatar"
+      },
       "category": "媒体",
       "engagement": {
         "attitudes_count": null,
@@ -2238,7 +2274,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5371355760690695"
+      "mid": "5371355760690695",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:40+08:00",
+          "source": "topics/2315225f2132a7af723f2912611507c1eac190/ai/2026/12/04/150040-bf0011eb.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": null,
@@ -2327,5 +2373,5 @@
     }
   ],
   "reported_count": 71,
-  "resolved_count": 62
+  "resolved_count": 65
 }

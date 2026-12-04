@@ -126,7 +126,15 @@
       "mid": "5372394409560665"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T14:22:16+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "半程马拉松运动员 军事博主 超话主持人（中国军人超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -137,7 +145,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372378502926410"
+      "mid": "5372378502926410",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T14:00:00+08:00",
+          "source": "topics/231522dfa6d24f09be15571fb0c000f65d1a01/post-index/2026/12/04/14.json",
+          "window": {
+            "finished_at": "2026-12-04T14:24:39+08:00",
+            "started_at": "2026-12-04T14:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -474,7 +492,13 @@
       "mid": "5372345294262895"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T12:10:59+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -485,7 +509,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372056436213745"
+      "mid": "5372056436213745",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T12:00:00+08:00",
+          "source": "topics/231522d2912da15a4ad129ca22c2aad3a0660b/post-index/2026/12/04/12.json",
+          "window": {
+            "finished_at": "2026-12-04T12:26:19+08:00",
+            "started_at": "2026-12-04T12:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": null,
@@ -817,5 +851,5 @@
     }
   ],
   "reported_count": 26,
-  "resolved_count": 20
+  "resolved_count": 22
 }

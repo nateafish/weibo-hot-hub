@@ -188,7 +188,11 @@
       "mid": "5372400880321072"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T15:02:50+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -199,7 +203,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372362707173476"
+      "mid": "5372362707173476",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:02:48+08:00",
+          "source": "topics/231522e43853e28e8a23471f00579ef9f8cf83/ai/2026/12/04/150248-16ddf7ed.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": null,
@@ -1063,7 +1077,15 @@
       "mid": "5372423849640155"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-04T15:20:22+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
         "attitudes_count": null,
@@ -1074,7 +1096,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372398039729216"
+      "mid": "5372398039729216",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:00:00+08:00",
+          "source": "topics/231522e43853e28e8a23471f00579ef9f8cf83/post-index/2026/12/04/15.json",
+          "window": {
+            "finished_at": "2026-12-04T15:26:02+08:00",
+            "started_at": "2026-12-04T15:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1253,7 +1285,15 @@
       "mid": "5372424441036894"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T17:19:24+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1264,7 +1304,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372428494569713"
+      "mid": "5372428494569713",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T17:00:00+08:00",
+          "source": "topics/23152208b9e09e9f6a694703b3ebb4203e453c/post-index/2026/12/04/17.json",
+          "window": {
+            "finished_at": "2026-12-04T17:24:29+08:00",
+            "started_at": "2026-12-04T17:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": null,
@@ -1390,5 +1440,5 @@
     }
   ],
   "reported_count": 48,
-  "resolved_count": 32
+  "resolved_count": 35
 }

@@ -45,7 +45,11 @@
       "mid": "5372346257113562"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-04T16:00:48+08:00",
+        "source": "search_avatar"
+      },
       "category": "媒体",
       "engagement": {
         "attitudes_count": null,
@@ -56,7 +60,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372430839448084"
+      "mid": "5372430839448084",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T16:00:47+08:00",
+          "source": "topics/23152205e1d19cf9679ac8cefe98c97117da84/ai/2026/12/04/160047-7b8ed3e4.references.json",
+          "window": {
+            "finished_at": "2026-12-04T16:01:53+08:00",
+            "started_at": "2026-12-04T16:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -160,7 +174,15 @@
       "mid": "5372347095716322"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T13:05:27+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "旅游博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -171,10 +193,28 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372355875703246"
+      "mid": "5372355875703246",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T13:00:00+08:00",
+          "source": "topics/23152294d89852cae5ab9172af66d2f1a00513/post-index/2026/12/04/13.json",
+          "window": {
+            "finished_at": "2026-12-04T13:26:33+08:00",
+            "started_at": "2026-12-04T13:00:02+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T16:01:00+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "海外新鲜事博主 成华区巨大涡流家政服务部 顾问 科技博主 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -185,7 +225,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372418539130231"
+      "mid": "5372418539130231",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T16:00:00+08:00",
+          "source": "topics/231522d476b7ea2c3b7f159d061951bd22256b/post-index/2026/12/04/16.json",
+          "window": {
+            "finished_at": "2026-12-04T16:24:16+08:00",
+            "started_at": "2026-12-04T16:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -229,5 +279,5 @@
     }
   ],
   "reported_count": 9,
-  "resolved_count": 6
+  "resolved_count": 9
 }

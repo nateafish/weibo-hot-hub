@@ -826,7 +826,11 @@
       "mid": "5372053567045926"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T00:01:17+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -837,7 +841,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5371587592457262"
+      "mid": "5371587592457262",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T00:01:09+08:00",
+          "source": "topics/2315225f1fcedb4c0ebc83245dcfc3450b47cd/ai/2026/12/04/000109-ff583f52.references.json",
+          "window": {
+            "finished_at": "2026-12-04T00:03:17+08:00",
+            "started_at": "2026-12-04T00:00:05+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2989,7 +3003,11 @@
       "mid": "5372120420846572"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T18:04:49+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -3000,7 +3018,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372146022879523"
+      "mid": "5372146022879523",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T18:04:25+08:00",
+          "source": "topics/23152201cb8c1a6717ec1b6e3fd2672d63cafb/ai/2026/12/04/180425-95e81fe9.references.json",
+          "window": {
+            "finished_at": "2026-12-04T18:10:10+08:00",
+            "started_at": "2026-12-04T18:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -3522,5 +3550,5 @@
     }
   ],
   "reported_count": 120,
-  "resolved_count": 101
+  "resolved_count": 103
 }

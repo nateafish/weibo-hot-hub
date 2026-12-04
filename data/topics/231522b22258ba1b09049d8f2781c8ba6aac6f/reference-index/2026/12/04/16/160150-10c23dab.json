@@ -108,7 +108,15 @@
       "mid": "5372417470107237"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:05:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "美食博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -119,7 +127,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372418969307283"
+      "mid": "5372418969307283",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T16:00:00+08:00",
+          "source": "topics/231522185a67101f2f7e13664ca600bc89d64f/post-index/2026/12/04/16.json",
+          "window": {
+            "finished_at": "2026-12-04T16:24:16+08:00",
+            "started_at": "2026-12-04T16:00:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2949,5 +2967,5 @@
     }
   ],
   "reported_count": 103,
-  "resolved_count": 89
+  "resolved_count": 90
 }

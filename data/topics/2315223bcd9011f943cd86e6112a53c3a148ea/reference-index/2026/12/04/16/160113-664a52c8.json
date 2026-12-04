@@ -1375,7 +1375,11 @@
       "mid": "5372365220612511"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-04T15:01:12+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -1386,7 +1390,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372356639851852"
+      "mid": "5372356639851852",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:01:10+08:00",
+          "source": "topics/231522b30330e88a4ea99f816999add52ce6bc/ai/2026/12/04/150110-2a2551fe.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2098,7 +2112,15 @@
       "mid": "5372376092246306"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T16:20:56+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "财经博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -2109,10 +2131,24 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372429787728336"
+      "mid": "5372429787728336",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T16:00:00+08:00",
+          "source": "topics/231522d3d0190a3961317029c9846cc86b6f80/post-index/2026/12/04/16.json",
+          "window": {
+            "finished_at": "2026-12-04T16:24:16+08:00",
+            "started_at": "2026-12-04T16:00:02+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-04T12:01:00+08:00",
+        "source": "search_avatar"
+      },
       "category": "金橙V",
       "engagement": {
         "attitudes_count": null,
@@ -2123,7 +2159,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372115244028610"
+      "mid": "5372115244028610",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T12:00:52+08:00",
+          "source": "topics/2315229ff55ef4a3e846e498a336fdeb06cbdb/ai/2026/12/04/120052-99328c9c.references.json",
+          "window": {
+            "finished_at": "2026-12-04T12:03:16+08:00",
+            "started_at": "2026-12-04T12:00:03+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2497,5 +2543,5 @@
     }
   ],
   "reported_count": 82,
-  "resolved_count": 70
+  "resolved_count": 73
 }

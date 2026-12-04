@@ -2145,7 +2145,11 @@
       "mid": "5371358855042278"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-04T15:02:15+08:00",
+        "source": "search_avatar"
+      },
       "category": "普通用户",
       "engagement": {
         "attitudes_count": null,
@@ -2156,7 +2160,17 @@
         "source": null,
         "views_count": null
       },
-      "mid": "5372074021359619"
+      "mid": "5372074021359619",
+      "reference_observations": {
+        "account": {
+          "recorded_at": "2026-12-04T15:02:10+08:00",
+          "source": "topics/2315221602c610a58c2bd3545101db2907ef87/ai/2026/12/04/150210-571b6fbd.references.json",
+          "window": {
+            "finished_at": "2026-12-04T15:03:18+08:00",
+            "started_at": "2026-12-04T15:00:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -4320,5 +4334,5 @@
     }
   ],
   "reported_count": 124,
-  "resolved_count": 123
+  "resolved_count": 124
 }
