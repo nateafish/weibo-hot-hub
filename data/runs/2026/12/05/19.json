@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-05T19:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "5cd0f02114b44cd7bf826369f3c189e1",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T19:12:00+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 355,
+    "responses": {
+      "200": 355
+    }
+  },
+  "references": {
+    "attitudes_count": 3050,
+    "comments_count": 2746,
+    "posts": 3333,
+    "reposts_count": 1974,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3313
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T19:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民的苹果映照为民初心#",
+      "rank": 1,
+      "title": "人民的苹果映照为民初心",
+      "topic_id": "2315225056f110f5a079331641694a47bb3669"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速隧道事故5人被控制#",
+      "rank": 1,
+      "title": "沈海高速隧道事故5人被控制",
+      "topic_id": "2315227ec87bb7f906721424fa80a661dc1baf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk说青稚白小纯不背后说坏话#",
+      "rank": 2,
+      "title": "suk说青稚白小纯不背后说坏话",
+      "topic_id": "231522df5d472272f8fbd2699057ecc1de95de"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#我国构建起时速400公里高速列车技术体系#",
+      "rank": 3,
+      "title": "我国构建起时速400公里高速列车技术体系",
+      "topic_id": "2315221bfe0a8ef47672b9a57612c64b27868d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海事故幸存者称想下车被司机拒绝#",
+      "rank": 4,
+      "title": "沈海事故幸存者称想下车被司机拒绝",
+      "topic_id": "231522c5c7f8790cd8c3993c4d71b07121a05c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜内场",
+      "rank": 5,
+      "title": "尖叫之夜内场",
+      "topic_id": "231522883e9953d995b206302cbce212907dac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫田曦薇没坐一起#",
+      "rank": 6,
+      "title": "张凌赫田曦薇没坐一起",
+      "topic_id": "2315222fb4cbb1f998224749e390964f6eb40f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#天霸首发应该不会变动#",
+      "rank": 7,
+      "title": "天霸首发应该不会变动",
+      "topic_id": "231522ba1a14e76d44eb30202450cfd0fcd41f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#爱奇艺尖叫之夜内场两个主桌#",
+      "rank": 8,
+      "title": "爱奇艺尖叫之夜内场两个主桌",
+      "topic_id": "231522e085cd10ad1ecf4946c7ca3f6e1bf654"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜红毯",
+      "rank": 9,
+      "title": "尖叫之夜红毯",
+      "topic_id": "23152255a10de6f1ec8e4e28c28aa61926f5d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "越南人想2500元玩深圳一周",
+      "rank": 10,
+      "title": "越南人想2500元玩深圳一周",
+      "topic_id": "2315223700194c6f68efa04d0a128b91d9c1da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国乒vs德国",
+      "rank": 11,
+      "title": "国乒vs德国",
+      "topic_id": "231522d7bb662b69a2436a7e6de8051e8a0174"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "马斯克回应中国厨师纽约地铁被打死",
+      "rank": 12,
+      "title": "马斯克回应中国厨师纽约地铁被打死",
+      "topic_id": "23152295aea7727a518091a1021382dd8d1e3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk怒怼绝交粉#",
+      "rank": 13,
+      "title": "Suk怒怼绝交粉",
+      "topic_id": "2315225b4169ce0aa18635317e9aa777e0dc21"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#辣堡离职#",
+      "rank": 14,
+      "title": "辣堡离职",
+      "topic_id": "2315229deac77d30c1657bf75498fc7108c649"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk说白小纯是并肩作战的战友#",
+      "rank": 15,
+      "title": "Suk说白小纯是并肩作战的战友",
+      "topic_id": "231522bf4d3360e55e3199cb73483a3aa90660"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#娜扎红毯被喊全名的反应#",
+      "rank": 16,
+      "title": "娜扎红毯被喊全名的反应",
+      "topic_id": "231522cde299a0bdd74d1e0d97fcee14aa5168"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿反戴皇冠#",
+      "rank": 17,
+      "title": "白鹿反戴皇冠",
+      "topic_id": "2315228281e5064b6a2cb0e824acd497454b45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙千 满屏都是大长腿",
+      "rank": 18,
+      "title": "孙千 满屏都是大长腿",
+      "topic_id": "2315226d7d68a663bda8b780a8503a468bb527"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#南京博物院院长王奇志被免职#",
+      "rank": 19,
+      "title": "南京博物院院长王奇志被免职",
+      "topic_id": "2315225624ef8c2712265cd4067762ec483e80"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节说蒸馏是最容易选择但不做#",
+      "rank": 20,
+      "title": "字节说蒸馏是最容易选择但不做",
+      "topic_id": "231522cb9dc68051fbe70ce3019de754fc0113"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#动画还原沈海高速隧道事故#",
+      "rank": 21,
+      "title": "动画还原沈海高速隧道事故",
+      "topic_id": "231522cf2e7bc27f94f8f42f02f2b95d414742"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿满钻高定#",
+      "rank": 22,
+      "title": "白鹿满钻高定",
+      "topic_id": "2315222fdb98201cb292d7fa669310524789c2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#网传尖叫之夜座位#",
+      "rank": 23,
+      "title": "网传尖叫之夜座位",
+      "topic_id": "23152250b8c0c15e7afb9aa7e7a47ac281c8ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫和家业剧组走红毯#",
+      "rank": 24,
+      "title": "杨紫和家业剧组走红毯",
+      "topic_id": "231522ae04f3af4733dee79c3f3b5b494609cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然黑裙盘发#",
+      "rank": 25,
+      "title": "王楚然黑裙盘发",
+      "topic_id": "23152299108c57acb7900aeb2adee8d4554f5d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "KPL抽签",
+      "rank": 26,
+      "title": "KPL抽签",
+      "topic_id": "23152244c2a8bc352072bdfdf6f4110cd12c57"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田曦薇李一桐同桌",
+      "rank": 27,
+      "title": "田曦薇李一桐同桌",
+      "topic_id": "23152271ef5712593995351365b8afb1373e19"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "老一辈吃尽时代红利的松弛感",
+      "rank": 28,
+      "title": "老一辈吃尽时代红利的松弛感",
+      "topic_id": "2315221f82f657db8c60cb0e53c79c1e551006"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "辣堡刘冲 宜修面前说庶女",
+      "rank": 29,
+      "title": "辣堡刘冲 宜修面前说庶女",
+      "topic_id": "23152224417f394eb43aae05895c57745c60e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美航逼华人女子降舱给白人让座",
+      "rank": 30,
+      "title": "美航逼华人女子降舱给白人让座",
+      "topic_id": "23152228321b1e6114832744b8fb1da12d216f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "茶园",
+      "rank": 31,
+      "title": "茶园",
+      "topic_id": "231522bc603d510e4dffdbb1a475f5d1c82cee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小城良方剧组尖叫之夜走红毯#",
+      "rank": 32,
+      "title": "小城良方剧组尖叫之夜走红毯",
+      "topic_id": "231522ad01cbe82d4f5b936efae6abe31bc7ec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速事故大巴车司机被控制#",
+      "rank": 33,
+      "title": "沈海高速事故大巴车司机被控制",
+      "topic_id": "231522b0a79c1ff2087a26d5e11c23b7b786f4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王子璇首个红毯状态#",
+      "rank": 34,
+      "title": "王子璇首个红毯状态",
+      "topic_id": "2315223efbd406022cf33e73e0cdfc85bcacf8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#甲亢哥上海街头跳狗熊哆嗦毛#",
+      "rank": 35,
+      "title": "甲亢哥上海街头跳狗熊哆嗦毛",
+      "topic_id": "231522c0387994dbeb3521d5afe62411d0108f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海隧道事故多位司机发声#",
+      "rank": 36,
+      "title": "沈海隧道事故多位司机发声",
+      "topic_id": "231522e88ecc5353049931bf3c4b15b320da30"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速隧道26人为何没能脱险#",
+      "rank": 37,
+      "title": "沈海高速隧道26人为何没能脱险",
+      "topic_id": "231522797bdc7d5551651b75417960ef3da321"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚训练赛淘汰榜第三#",
+      "rank": 38,
+      "title": "青稚训练赛淘汰榜第三",
+      "topic_id": "231522cc609bfa9c6cf36e708408e372a26bcd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "哥哥给妹妹70万买房嫂子不同意",
+      "rank": 39,
+      "title": "哥哥给妹妹70万买房嫂子不同意",
+      "topic_id": "231522661dffefd204c072e694db49513f3764"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#徐志胜喝了20多年的陈皮洗皮水#",
+      "rank": 40,
+      "title": "徐志胜喝了20多年的陈皮洗皮水",
+      "topic_id": "23152236b7687907f17762d2facea9e18f2e2a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿撞掉马天宇的包#",
+      "rank": 41,
+      "title": "文吉儿撞掉马天宇的包",
+      "topic_id": "2315229c59213d5a63111444e5ec8b8e2743ed"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谁来帮无畏找回视频#",
+      "rank": 42,
+      "title": "谁来帮无畏找回视频",
+      "topic_id": "2315225ca6a223b7860b742655150bcbd3d206"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "DYG抽签结果",
+      "rank": 43,
+      "title": "DYG抽签结果",
+      "topic_id": "231522c51ec2a775f822066ef1e179cc7f6440"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈丽君片场数次摇头拒加戏",
+      "rank": 44,
+      "title": "陈丽君片场数次摇头拒加戏",
+      "topic_id": "231522397578dfbb7d724b7eca3f714f1fed76"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "加班一周陪老婆旅游他提离婚",
+      "rank": 45,
+      "title": "加班一周陪老婆旅游他提离婚",
+      "topic_id": "231522985a65dd66b4872b7a818cda3ccb1bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿演都不演#",
+      "rank": 46,
+      "title": "文吉儿演都不演",
+      "topic_id": "2315222edeb5310e78422f87842384e775d094"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "KPL",
+      "rank": 47,
+      "title": "KPL",
+      "topic_id": "231522361877035a32f3073eb1259ee15286d8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#12岁少年踩断华人厨师气管#",
+      "rank": 48,
+      "title": "12岁少年踩断华人厨师气管",
+      "topic_id": "231522b59ade2ca6d30f651cbd5806f9a37033"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#KSG抽签运#",
+      "rank": 49,
+      "title": "KSG抽签运",
+      "topic_id": "231522e06f5989b0e356ca11bfe47847602dca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD中国推送实测",
+      "rank": 50,
+      "title": "特斯拉FSD中国推送实测",
+      "topic_id": "231522ca5c88b4671369af5631636156c3cc97"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
