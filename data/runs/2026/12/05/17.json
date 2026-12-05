@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-05T17:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "517c645e77f347fc88f4971b47494422",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T17:11:56+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 353,
+    "responses": {
+      "200": 353
+    }
+  },
+  "references": {
+    "attitudes_count": 3020,
+    "comments_count": 2726,
+    "posts": 3339,
+    "reposts_count": 2080,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3289
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T17:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民的苹果映照为民初心#",
+      "rank": 1,
+      "title": "人民的苹果映照为民初心",
+      "topic_id": "2315225056f110f5a079331641694a47bb3669"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜红毯",
+      "rank": 1,
+      "title": "尖叫之夜红毯",
+      "topic_id": "23152255a10de6f1ec8e4e28c28aa61926f5d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "VOGUE涉事编辑停职",
+      "rank": 2,
+      "title": "VOGUE涉事编辑停职",
+      "topic_id": "231522d4b9e703f210d98bb25abeb770514537"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国经济新动能加速汇聚#",
+      "rank": 3,
+      "title": "中国经济新动能加速汇聚",
+      "topic_id": "2315224c11ebd3d1cac2d0aaff1f0722d88e1a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝尖叫之夜很多人行程原因不走红毯#",
+      "rank": 4,
+      "title": "曝尖叫之夜很多人行程原因不走红毯",
+      "topic_id": "23152268f55cc218a4e915e23c09cbd18886e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速伤员多为吸入性损伤#",
+      "rank": 5,
+      "title": "沈海高速伤员多为吸入性损伤",
+      "topic_id": "2315223b52c61f3aa5353142bba0e95ece4e77"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "徐若晗公主礼",
+      "rank": 6,
+      "title": "徐若晗公主礼",
+      "topic_id": "231522db395cc29e2c9eb406f59254379b87e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#对沈海高速隧道起火事故挂牌督办#",
+      "rank": 7,
+      "title": "对沈海高速隧道起火事故挂牌督办",
+      "topic_id": "2315225adf2f1ae347003963cd123f6de70aae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "天霸",
+      "rank": 8,
+      "title": "天霸",
+      "topic_id": "23152270aa6176d7f3fa73a9e86aac9487ef5c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "成毅开毯",
+      "rank": 9,
+      "title": "成毅开毯",
+      "topic_id": "2315220458f14769e694a8d12c8b0c614152ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#比尔盖茨炮轰马斯克#",
+      "rank": 10,
+      "title": "比尔盖茨炮轰马斯克",
+      "topic_id": "231522cd8c3b85a7936f32fcda05198c340889"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#福建成立沈海高速事故调查组#",
+      "rank": 11,
+      "title": "福建成立沈海高速事故调查组",
+      "topic_id": "231522ced086e4c8d11eab514f2045bf26d840"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "马斯克回应中国厨师纽约地铁被打死",
+      "rank": 12,
+      "title": "马斯克回应中国厨师纽约地铁被打死",
+      "topic_id": "23152295aea7727a518091a1021382dd8d1e3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#福鼎隧道事故涉事司机或适用重刑#",
+      "rank": 13,
+      "title": "福鼎隧道事故涉事司机或适用重刑",
+      "topic_id": "2315229cbe8a77b36b1ccc617eff6f1a5bc8df"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "VOGUE编辑内涵杨幂",
+      "rank": 14,
+      "title": "VOGUE编辑内涵杨幂",
+      "topic_id": "2315223608e10553b8581a79fc99d168a1004a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿撞掉马天宇的包#",
+      "rank": 15,
+      "title": "文吉儿撞掉马天宇的包",
+      "topic_id": "2315229c59213d5a63111444e5ec8b8e2743ed"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "老一辈吃尽时代红利的松弛感",
+      "rank": 16,
+      "title": "老一辈吃尽时代红利的松弛感",
+      "topic_id": "2315221f82f657db8c60cb0e53c79c1e551006"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈丽君片场数次摇头拒加戏",
+      "rank": 17,
+      "title": "陈丽君片场数次摇头拒加戏",
+      "topic_id": "231522397578dfbb7d724b7eca3f714f1fed76"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#VOGUE编辑自曝黑女星五年#",
+      "rank": 18,
+      "title": "VOGUE编辑自曝黑女星五年",
+      "topic_id": "231522c372f5b1cb78e3c705389bfe29f2e76e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#12岁少年踩断华人厨师气管#",
+      "rank": 19,
+      "title": "12岁少年踩断华人厨师气管",
+      "topic_id": "231522b59ade2ca6d30f651cbd5806f9a37033"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈震实测特斯拉FSD疾驰模式",
+      "rank": 20,
+      "title": "陈震实测特斯拉FSD疾驰模式",
+      "topic_id": "2315221718ad6bbdad81b184b311bc02c99719"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约华人厨师遇害3人被控谋杀未遂#",
+      "rank": 21,
+      "title": "纽约华人厨师遇害3人被控谋杀未遂",
+      "topic_id": "2315222fdd43d980dd2963299663c318deb776"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫穿郭培博物馆展览级高定#",
+      "rank": 22,
+      "title": "杨紫穿郭培博物馆展览级高定",
+      "topic_id": "231522aaca946f086cb9f7d2ec993a6cbe69fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "哥哥给妹妹70万买房嫂子不同意",
+      "rank": 23,
+      "title": "哥哥给妹妹70万买房嫂子不同意",
+      "topic_id": "231522661dffefd204c072e694db49513f3764"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马思纯结婚张晚意只出200份子钱#",
+      "rank": 24,
+      "title": "马思纯结婚张晚意只出200份子钱",
+      "topic_id": "231522bd763762b9da6c429e7fb80251afdf32"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#目击者称隧道起火事故后回想十分自责#",
+      "rank": 25,
+      "title": "目击者称隧道起火事故后回想十分自责",
+      "topic_id": "2315227dd6cebe0010e31710aba1f0ad60ca73"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "VOGUE mean成这样",
+      "rank": 26,
+      "title": "VOGUE mean成这样",
+      "topic_id": "231522a9599650ecffbd732c48fd4661b6b5d4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜杨紫C位#",
+      "rank": 27,
+      "title": "尖叫之夜杨紫C位",
+      "topic_id": "231522f5d0e02e2f8dff425fea78100f7e1597"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一代人有一代人的存钱方式",
+      "rank": 28,
+      "title": "一代人有一代人的存钱方式",
+      "topic_id": "23152291e6921a9a992f2af87feef5a59133ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一张丑猫照被拍到1.7万元#",
+      "rank": 29,
+      "title": "一张丑猫照被拍到1.7万元",
+      "topic_id": "231522e318b55ccf375ed7d40bdd0e882e4e8d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚训练赛淘汰榜第三#",
+      "rank": 30,
+      "title": "青稚训练赛淘汰榜第三",
+      "topic_id": "231522cc609bfa9c6cf36e708408e372a26bcd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#娜扎都这么瘦了还被勒成这样#",
+      "rank": 31,
+      "title": "娜扎都这么瘦了还被勒成这样",
+      "topic_id": "231522ab8542a9c0b5775d80beaaeeb73ff7ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王子璇首个红毯状态#",
+      "rank": 32,
+      "title": "王子璇首个红毯状态",
+      "topic_id": "2315223efbd406022cf33e73e0cdfc85bcacf8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#爱奇艺尖叫之夜绿毯#",
+      "rank": 33,
+      "title": "爱奇艺尖叫之夜绿毯",
+      "topic_id": "231522b151b6670133f35cc22d8f34b523aa21"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然说和白敬亭撑一把伞淋了一路#",
+      "rank": 34,
+      "title": "王楚然说和白敬亭撑一把伞淋了一路",
+      "topic_id": "231522384d039f451a3831e28c6941eca69b58"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "体坛",
+      "rank": 35,
+      "title": "体坛",
+      "topic_id": "23152230455d8805869dd4ab45b10500897d81"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#TEC首局19杀吃鸡#",
+      "rank": 36,
+      "title": "TEC首局19杀吃鸡",
+      "topic_id": "23152296c8c2195814006091a3a4145f500a7c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫尖叫值#",
+      "rank": 37,
+      "title": "张凌赫尖叫值",
+      "topic_id": "231522ae73abb9b4b3ee891031f99b119d2b86"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "童家堡发的白小纯",
+      "rank": 38,
+      "title": "童家堡发的白小纯",
+      "topic_id": "231522add05e5ac91768d0a3a74720dc6769c0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#当年夸白鹿还是夸早了#",
+      "rank": 39,
+      "title": "当年夸白鹿还是夸早了",
+      "topic_id": "23152233c3c0826c9269f6b3ee0886d80531a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜",
+      "rank": 40,
+      "title": "尖叫之夜",
+      "topic_id": "231522faf42add98ecc879c97b675d26d1ff4b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#疑似VOGUE另一个编辑聊天记录#",
+      "rank": 41,
+      "title": "疑似VOGUE另一个编辑聊天记录",
+      "topic_id": "231522a30315e77b5ac96b4b74176e041ea7c4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚训练赛六万人看#",
+      "rank": 42,
+      "title": "青稚训练赛六万人看",
+      "topic_id": "2315228733bcf007edd10d68b5d5ca00bf3c0c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#头等舱第一排几乎全是iPhoneDuo#",
+      "rank": 43,
+      "title": "头等舱第一排几乎全是iPhoneDuo",
+      "topic_id": "2315220fd2fac3f43341be333647520ebf9430"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#辣堡经常瞧不起素人#",
+      "rank": 44,
+      "title": "辣堡经常瞧不起素人",
+      "topic_id": "2315227e5816c2774e0ce610e9e53da383d1e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#无畏尾少踏步来了#",
+      "rank": 45,
+      "title": "无畏尾少踏步来了",
+      "topic_id": "2315221d8ed5a884d216758d967124deae45db"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "辣堡 为什么要看河北IP聊时尚",
+      "rank": 46,
+      "title": "辣堡 为什么要看河北IP聊时尚",
+      "topic_id": "23152239978f03417bc73644ad47db43544261"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#霍启山娜然婚礼邀请函#",
+      "rank": 47,
+      "title": "霍启山娜然婚礼邀请函",
+      "topic_id": "231522f88bfbdf8ed1168df216d812ca5a4e7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "AAA",
+      "rank": 48,
+      "title": "AAA",
+      "topic_id": "23152247bce5c74f589f4867dbd57e9ca9f808"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华人女子被美航要求给白人让座#",
+      "rank": 49,
+      "title": "华人女子被美航要求给白人让座",
+      "topic_id": "23152251a4c96035ed9c359844f1a64c1fdcfc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节说蒸馏是最容易选择但不做#",
+      "rank": 50,
+      "title": "字节说蒸馏是最容易选择但不做",
+      "topic_id": "231522cb9dc68051fbe70ce3019de754fc0113"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
