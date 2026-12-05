@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-05T20:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "2b4c482560044632915577143e83cec9",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T20:11:34+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 342,
+    "responses": {
+      "200": 342
+    }
+  },
+  "references": {
+    "attitudes_count": 2900,
+    "comments_count": 2603,
+    "posts": 3183,
+    "reposts_count": 1861,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3170
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T20:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民的苹果映照为民初心#",
+      "rank": 1,
+      "title": "人民的苹果映照为民初心",
+      "topic_id": "2315225056f110f5a079331641694a47bb3669"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "越南人想2500元玩深圳一周",
+      "rank": 1,
+      "title": "越南人想2500元玩深圳一周",
+      "topic_id": "2315223700194c6f68efa04d0a128b91d9c1da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国乒vs德国",
+      "rank": 2,
+      "title": "国乒vs德国",
+      "topic_id": "231522d7bb662b69a2436a7e6de8051e8a0174"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#我国构建起时速400公里高速列车技术体系#",
+      "rank": 3,
+      "title": "我国构建起时速400公里高速列车技术体系",
+      "topic_id": "2315221bfe0a8ef47672b9a57612c64b27868d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#辣堡副业收入是主业的5倍#",
+      "rank": 4,
+      "title": "辣堡副业收入是主业的5倍",
+      "topic_id": "231522adba44f2c72208801201dae71403d17c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "遇难者家属讲述隧道事故细节",
+      "rank": 5,
+      "title": "遇难者家属讲述隧道事故细节",
+      "topic_id": "23152217028677bc57a4a79578f3f02e03ac26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜内场",
+      "rank": 6,
+      "title": "尖叫之夜内场",
+      "topic_id": "231522883e9953d995b206302cbce212907dac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜红毯",
+      "rank": 7,
+      "title": "尖叫之夜红毯",
+      "topic_id": "23152255a10de6f1ec8e4e28c28aa61926f5d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk第一章回国#",
+      "rank": 8,
+      "title": "suk第一章回国",
+      "topic_id": "231522021a02584f7be48a4865f87bff0a5c3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#爱奇艺尖叫之夜内场两个主桌#",
+      "rank": 9,
+      "title": "爱奇艺尖叫之夜内场两个主桌",
+      "topic_id": "231522e085cd10ad1ecf4946c7ca3f6e1bf654"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#南京博物院院长王奇志被免职#",
+      "rank": 10,
+      "title": "南京博物院院长王奇志被免职",
+      "topic_id": "2315225624ef8c2712265cd4067762ec483e80"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿反戴皇冠#",
+      "rank": 11,
+      "title": "白鹿反戴皇冠",
+      "topic_id": "2315228281e5064b6a2cb0e824acd497454b45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#娜扎红毯被喊全名的反应#",
+      "rank": 12,
+      "title": "娜扎红毯被喊全名的反应",
+      "topic_id": "231522cde299a0bdd74d1e0d97fcee14aa5168"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#辣堡离职#",
+      "rank": 13,
+      "title": "辣堡离职",
+      "topic_id": "2315229deac77d30c1657bf75498fc7108c649"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#天霸首发应该不会变动#",
+      "rank": 14,
+      "title": "天霸首发应该不会变动",
+      "topic_id": "231522ba1a14e76d44eb30202450cfd0fcd41f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk怒怼绝交粉#",
+      "rank": 15,
+      "title": "Suk怒怼绝交粉",
+      "topic_id": "2315225b4169ce0aa18635317e9aa777e0dc21"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "加班一周陪老婆旅游他提离婚",
+      "rank": 16,
+      "title": "加班一周陪老婆旅游他提离婚",
+      "topic_id": "231522985a65dd66b4872b7a818cda3ccb1bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk说白小纯是并肩作战的战友#",
+      "rank": 17,
+      "title": "Suk说白小纯是并肩作战的战友",
+      "topic_id": "231522bf4d3360e55e3199cb73483a3aa90660"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚钦2比1弗朗西斯卡#",
+      "rank": 18,
+      "title": "王楚钦2比1弗朗西斯卡",
+      "topic_id": "231522ba91318f950067a1ee0e10cb14b5b787"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美航逼华人女子降舱给白人让座",
+      "rank": 19,
+      "title": "美航逼华人女子降舱给白人让座",
+      "topic_id": "23152228321b1e6114832744b8fb1da12d216f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD中国推送实测",
+      "rank": 20,
+      "title": "特斯拉FSD中国推送实测",
+      "topic_id": "231522ca5c88b4671369af5631636156c3cc97"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫田曦薇没坐一起#",
+      "rank": 21,
+      "title": "张凌赫田曦薇没坐一起",
+      "topic_id": "2315222fb4cbb1f998224749e390964f6eb40f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#胡歌张哲华学杨紫摆pose#",
+      "rank": 22,
+      "title": "胡歌张哲华学杨紫摆pose",
+      "topic_id": "23152255e7427216b4950f97dfae05fc09d4ea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜",
+      "rank": 23,
+      "title": "尖叫之夜",
+      "topic_id": "231522faf42add98ecc879c97b675d26d1ff4b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk说青稚白小纯不背后说坏话#",
+      "rank": 24,
+      "title": "suk说青稚白小纯不背后说坏话",
+      "topic_id": "231522df5d472272f8fbd2699057ecc1de95de"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "茶园",
+      "rank": 25,
+      "title": "茶园",
+      "topic_id": "231522bc603d510e4dffdbb1a475f5d1c82cee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#26死隧道事故车司机疑曾尝试救火#",
+      "rank": 26,
+      "title": "26死隧道事故车司机疑曾尝试救火",
+      "topic_id": "231522dd7aed05f971f51c212c977fe275e258"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "辣堡刘冲 宜修面前说庶女",
+      "rank": 27,
+      "title": "辣堡刘冲 宜修面前说庶女",
+      "topic_id": "23152224417f394eb43aae05895c57745c60e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "老一辈吃尽时代红利的松弛感",
+      "rank": 28,
+      "title": "老一辈吃尽时代红利的松弛感",
+      "topic_id": "2315221f82f657db8c60cb0e53c79c1e551006"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#遇害华人厨师器官将被捐献#",
+      "rank": 29,
+      "title": "遇害华人厨师器官将被捐献",
+      "topic_id": "2315229f7bf6e3233a5720752a52f0bb3004f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#天问二号首次成功开展小行星采样#",
+      "rank": 30,
+      "title": "天问二号首次成功开展小行星采样",
+      "topic_id": "231522643403830fc6f7c0b70d795f997f0a7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黄景瑜关晓彤红毯好酷",
+      "rank": 31,
+      "title": "黄景瑜关晓彤红毯好酷",
+      "topic_id": "2315223d1fd38cd9200268be9a4def39a77a9a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "逐玉的红毯呢",
+      "rank": 32,
+      "title": "逐玉的红毯呢",
+      "topic_id": "2315223aee414e4d49eb61a20e6a8dce593512"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝辣堡ID是Angelababy黑称#",
+      "rank": 33,
+      "title": "曝辣堡ID是Angelababy黑称",
+      "topic_id": "231522b8981597f973152b0d7f1c77469bcea8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#比特币再闪崩#",
+      "rank": 34,
+      "title": "比特币再闪崩",
+      "topic_id": "231522e6cb01d64b22fb2ec85ac13e0e3c7930"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇扶高跟鞋这一下#",
+      "rank": 35,
+      "title": "田曦薇扶高跟鞋这一下",
+      "topic_id": "2315228edef0e05c69df86a4f4f23c26076329"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "同事颈椎病站着办公",
+      "rank": 36,
+      "title": "同事颈椎病站着办公",
+      "topic_id": "231522352588542159a7fc816ab274c9e13e3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿演都不演#",
+      "rank": 37,
+      "title": "文吉儿演都不演",
+      "topic_id": "2315222edeb5310e78422f87842384e775d094"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "DYG抽签结果",
+      "rank": 38,
+      "title": "DYG抽签结果",
+      "topic_id": "231522c51ec2a775f822066ef1e179cc7f6440"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#甲亢哥上海街头跳狗熊哆嗦毛#",
+      "rank": 39,
+      "title": "甲亢哥上海街头跳狗熊哆嗦毛",
+      "topic_id": "231522c0387994dbeb3521d5afe62411d0108f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "哥哥给妹妹70万买房嫂子不同意",
+      "rank": 40,
+      "title": "哥哥给妹妹70万买房嫂子不同意",
+      "topic_id": "231522661dffefd204c072e694db49513f3764"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜今年奶管够#",
+      "rank": 41,
+      "title": "尖叫之夜今年奶管够",
+      "topic_id": "23152255e50b7e7597ff26c78b8da37aa51fe4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "薛之谦 疲劳性失聪",
+      "rank": 42,
+      "title": "薛之谦 疲劳性失聪",
+      "topic_id": "2315226d77f12c6094bd65a6a2c30e74ad9294"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "鸿蒙星光盛典",
+      "rank": 43,
+      "title": "鸿蒙星光盛典",
+      "topic_id": "2315221afdb5eeafc8c34379d8a4be1ce663c8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#徐志胜喝了20多年的陈皮洗皮水#",
+      "rank": 44,
+      "title": "徐志胜喝了20多年的陈皮洗皮水",
+      "topic_id": "23152236b7687907f17762d2facea9e18f2e2a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "林诗栋蒯曼3比0杜达米特兰姆",
+      "rank": 45,
+      "title": "林诗栋蒯曼3比0杜达米特兰姆",
+      "topic_id": "231522ad039662360899e9b87e877eaf0537f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张萌看到文吉儿把马天宇包撞掉的表情#",
+      "rank": 46,
+      "title": "张萌看到文吉儿把马天宇包撞掉的表情",
+      "topic_id": "2315229d714d40428c8cd151deee42a670494c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "KPL抽签",
+      "rank": 47,
+      "title": "KPL抽签",
+      "topic_id": "23152244c2a8bc352072bdfdf6f4110cd12c57"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈丽君片场数次摇头拒加戏",
+      "rank": 48,
+      "title": "陈丽君片场数次摇头拒加戏",
+      "topic_id": "231522397578dfbb7d724b7eca3f714f1fed76"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#男童感染甲流死亡此前未接种疫苗#",
+      "rank": 49,
+      "title": "男童感染甲流死亡此前未接种疫苗",
+      "topic_id": "231522411353dc3455f37f679395b365be9a32"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚训练赛淘汰榜第三#",
+      "rank": 50,
+      "title": "青稚训练赛淘汰榜第三",
+      "topic_id": "231522cc609bfa9c6cf36e708408e372a26bcd"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
