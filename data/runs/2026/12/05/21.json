@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-05T21:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "9738a4acfe1742d2822cf1f77e3f34e0",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T21:12:07+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 358,
+    "responses": {
+      "200": 358
+    }
+  },
+  "references": {
+    "attitudes_count": 3095,
+    "comments_count": 2810,
+    "posts": 3393,
+    "reposts_count": 2058,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3369
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T21:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#从张居正法之必行看总书记用典考量#",
+      "rank": 1,
+      "title": "从张居正法之必行看总书记用典考量",
+      "topic_id": "231522b54b8fb3c5753a6ca54e9307bf77246c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜内场",
+      "rank": 1,
+      "title": "尖叫之夜内场",
+      "topic_id": "231522883e9953d995b206302cbce212907dac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#遇难者全部为鲁BC3986乘客#",
+      "rank": 2,
+      "title": "遇难者全部为鲁BC3986乘客",
+      "topic_id": "2315227ac7c5da7b4982b122a9f0ce3c53e7fd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁时速400公里时代要来了#",
+      "rank": 3,
+      "title": "高铁时速400公里时代要来了",
+      "topic_id": "23152293da19d18aff073f7f500821f1a1bba5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿反戴皇冠#",
+      "rank": 4,
+      "title": "白鹿反戴皇冠",
+      "topic_id": "2315228281e5064b6a2cb0e824acd497454b45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一诺不打春季赛是自己决定的",
+      "rank": 5,
+      "title": "一诺不打春季赛是自己决定的",
+      "topic_id": "2315226aee4f69386d17eb957c516b8cb55565"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫张凌赫内场热聊#",
+      "rank": 6,
+      "title": "杨紫张凌赫内场热聊",
+      "topic_id": "231522c480c0f890c0dd5a9555ea95bbbbcb59"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "越南人想2500元玩深圳一周",
+      "rank": 7,
+      "title": "越南人想2500元玩深圳一周",
+      "topic_id": "2315223700194c6f68efa04d0a128b91d9c1da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国乒vs德国",
+      "rank": 8,
+      "title": "国乒vs德国",
+      "topic_id": "231522d7bb662b69a2436a7e6de8051e8a0174"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜红毯",
+      "rank": 9,
+      "title": "尖叫之夜红毯",
+      "topic_id": "23152255a10de6f1ec8e4e28c28aa61926f5d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美航逼华人女子降舱给白人让座",
+      "rank": 10,
+      "title": "美航逼华人女子降舱给白人让座",
+      "topic_id": "23152228321b1e6114832744b8fb1da12d216f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯放话喊亲友团谴责青稚",
+      "rank": 11,
+      "title": "白小纯放话喊亲友团谴责青稚",
+      "topic_id": "231522b96cfb0328c694718e86293a538a4903"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈腾边吃边和白鹿聊天#",
+      "rank": 12,
+      "title": "沈腾边吃边和白鹿聊天",
+      "topic_id": "231522c0f7277f6d83a8d356db360dbd913c99"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然不让丞磊晃椅子#",
+      "rank": 13,
+      "title": "王楚然不让丞磊晃椅子",
+      "topic_id": "231522c5e4c707ff217c563a18cba52d77035c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "加班一周陪老婆旅游他提离婚",
+      "rank": 14,
+      "title": "加班一周陪老婆旅游他提离婚",
+      "topic_id": "231522985a65dd66b4872b7a818cda3ccb1bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#时代少年团亚太年度受欢迎舞台#",
+      "rank": 15,
+      "title": "时代少年团亚太年度受欢迎舞台",
+      "topic_id": "231522199279ccf5448a11af6b41e095d2dd07"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk怒怼绝交粉#",
+      "rank": 16,
+      "title": "Suk怒怼绝交粉",
+      "topic_id": "2315225b4169ce0aa18635317e9aa777e0dc21"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "鸿蒙星光盛典",
+      "rank": 17,
+      "title": "鸿蒙星光盛典",
+      "topic_id": "2315221afdb5eeafc8c34379d8a4be1ce663c8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然丞磊牵手上台#",
+      "rank": 18,
+      "title": "王楚然丞磊牵手上台",
+      "topic_id": "2315227c43caf3b0cd27cf8fd1c1273311f9af"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫胡歌内场忙着打招呼#",
+      "rank": 19,
+      "title": "杨紫胡歌内场忙着打招呼",
+      "topic_id": "231522a9f3641f08df05152c35af0be0f20ae0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#头等舱第一排几乎全是iPhoneDuo#",
+      "rank": 20,
+      "title": "头等舱第一排几乎全是iPhoneDuo",
+      "topic_id": "2315220fd2fac3f43341be333647520ebf9430"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黄景瑜关晓彤红毯好酷",
+      "rank": 21,
+      "title": "黄景瑜关晓彤红毯好酷",
+      "topic_id": "2315223d1fd38cd9200268be9a4def39a77a9a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#娜扎红毯被喊全名的反应#",
+      "rank": 22,
+      "title": "娜扎红毯被喊全名的反应",
+      "topic_id": "231522cde299a0bdd74d1e0d97fcee14aa5168"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鸿蒙星光盛典把排面留给伙伴#",
+      "rank": 23,
+      "title": "鸿蒙星光盛典把排面留给伙伴",
+      "topic_id": "231522c028acb2e43b6b799e562db4285c60b1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫田曦薇没坐一起#",
+      "rank": 24,
+      "title": "张凌赫田曦薇没坐一起",
+      "topic_id": "2315222fb4cbb1f998224749e390964f6eb40f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "亲戚连送四五箱甜饮料给孩子",
+      "rank": 25,
+      "title": "亲戚连送四五箱甜饮料给孩子",
+      "topic_id": "2315228d57b483829724927a521b83e46b5757"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk说青稚白小纯不背后说坏话#",
+      "rank": 26,
+      "title": "suk说青稚白小纯不背后说坏话",
+      "topic_id": "231522df5d472272f8fbd2699057ecc1de95de"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#遇害华人厨师器官将被捐献#",
+      "rank": 27,
+      "title": "遇害华人厨师器官将被捐献",
+      "topic_id": "2315229f7bf6e3233a5720752a52f0bb3004f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD中国推送实测",
+      "rank": 28,
+      "title": "特斯拉FSD中国推送实测",
+      "topic_id": "231522ca5c88b4671369af5631636156c3cc97"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚钦2比1弗朗西斯卡#",
+      "rank": 29,
+      "title": "王楚钦2比1弗朗西斯卡",
+      "topic_id": "231522ba91318f950067a1ee0e10cb14b5b787"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国乒战胜德国队闯入决赛#",
+      "rank": 30,
+      "title": "国乒战胜德国队闯入决赛",
+      "topic_id": "2315226136d417b6836e4495d8f5ab2ec2ed0c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜",
+      "rank": 31,
+      "title": "尖叫之夜",
+      "topic_id": "231522faf42add98ecc879c97b675d26d1ff4b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇一天换了5套造型#",
+      "rank": 32,
+      "title": "田曦薇一天换了5套造型",
+      "topic_id": "231522f4b6d9a11d301c41161ec2619adb2d90"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#南京博物院院长王奇志被免职#",
+      "rank": 33,
+      "title": "南京博物院院长王奇志被免职",
+      "topic_id": "2315225624ef8c2712265cd4067762ec483e80"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "同事颈椎病站着办公",
+      "rank": 34,
+      "title": "同事颈椎病站着办公",
+      "topic_id": "231522352588542159a7fc816ab274c9e13e3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "茶园",
+      "rank": 35,
+      "title": "茶园",
+      "topic_id": "231522bc603d510e4dffdbb1a475f5d1c82cee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "你好星期六",
+      "rank": 36,
+      "title": "你好星期六",
+      "topic_id": "23152227d8abae2f87b1d75c002888abfe2f62"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "女儿拒绝顺路探望术后外公",
+      "rank": 37,
+      "title": "女儿拒绝顺路探望术后外公",
+      "topic_id": "2315229107dd7df851bbaa4c9b77c5e0779b8c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#26死隧道事故车司机疑曾尝试救火#",
+      "rank": 38,
+      "title": "26死隧道事故车司机疑曾尝试救火",
+      "topic_id": "231522dd7aed05f971f51c212c977fe275e258"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "央视鸿蒙星光盛典节目单",
+      "rank": 39,
+      "title": "央视鸿蒙星光盛典节目单",
+      "topic_id": "231522fda5849d609457512636bb63f52c19a1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张雨霏100蝶破亚洲纪录#",
+      "rank": 40,
+      "title": "张雨霏100蝶破亚洲纪录",
+      "topic_id": "231522be8d9f46afa15449d30adbbdcc8664ab"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#徐志胜喝了20多年的陈皮洗皮水#",
+      "rank": 41,
+      "title": "徐志胜喝了20多年的陈皮洗皮水",
+      "topic_id": "23152236b7687907f17762d2facea9e18f2e2a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "遇难者家属讲述隧道事故细节",
+      "rank": 42,
+      "title": "遇难者家属讲述隧道事故细节",
+      "topic_id": "23152217028677bc57a4a79578f3f02e03ac26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "薛之谦 疲劳性失聪",
+      "rank": 43,
+      "title": "薛之谦 疲劳性失聪",
+      "topic_id": "2315226d77f12c6094bd65a6a2c30e74ad9294"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk第一章回国#",
+      "rank": 44,
+      "title": "suk第一章回国",
+      "topic_id": "231522021a02584f7be48a4865f87bff0a5c3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#甲亢哥上海街头跳狗熊哆嗦毛#",
+      "rank": 45,
+      "title": "甲亢哥上海街头跳狗熊哆嗦毛",
+      "topic_id": "231522c0387994dbeb3521d5afe62411d0108f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿演都不演#",
+      "rank": 46,
+      "title": "文吉儿演都不演",
+      "topic_id": "2315222edeb5310e78422f87842384e775d094"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鸿蒙生态成熟好用体验质变#",
+      "rank": 47,
+      "title": "鸿蒙生态成熟好用体验质变",
+      "topic_id": "23152258dcc4a3187ac031191d5c569556cecf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华为Mate90巨炮成新一代追星神器#",
+      "rank": 48,
+      "title": "华为Mate90巨炮成新一代追星神器",
+      "topic_id": "23152290ffa96aee14ea5f245625e912c7aff3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约地铁重罪袭击案涨88%",
+      "rank": 49,
+      "title": "纽约地铁重罪袭击案涨88%",
+      "topic_id": "23152273f096ab7ee905940e843820b94bf9ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节说蒸馏是最容易选择但不做#",
+      "rank": 50,
+      "title": "字节说蒸馏是最容易选择但不做",
+      "topic_id": "231522cb9dc68051fbe70ce3019de754fc0113"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
