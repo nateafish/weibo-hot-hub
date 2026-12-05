@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-05T23:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "874a294557df4b55bef7afc49dbace35",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T23:12:59+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 384,
+    "responses": {
+      "200": 384
+    }
+  },
+  "references": {
+    "attitudes_count": 3294,
+    "comments_count": 2903,
+    "posts": 3640,
+    "reposts_count": 2190,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3554
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T23:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#从张居正法之必行看总书记用典考量#",
+      "rank": 1,
+      "title": "从张居正法之必行看总书记用典考量",
+      "topic_id": "231522b54b8fb3c5753a6ca54e9307bf77246c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "逐玉年度剧王",
+      "rank": 1,
+      "title": "逐玉年度剧王",
+      "topic_id": "231522d7ae698942603e22f914df343927f169"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#隧道事故中伤亡严重的大巴约载40人#",
+      "rank": 2,
+      "title": "隧道事故中伤亡严重的大巴约载40人",
+      "topic_id": "2315221a6f9ea44d2cacb8e32f081e982ad846"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#稳供应保民生我国能源安全底气足#",
+      "rank": 3,
+      "title": "稳供应保民生我国能源安全底气足",
+      "topic_id": "2315223b519e849291cb40e2e49170c4089f4f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿反戴皇冠#",
+      "rank": 4,
+      "title": "白鹿反戴皇冠",
+      "topic_id": "2315228281e5064b6a2cb0e824acd497454b45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#抑郁症病人的大脑到底发生了什么#",
+      "rank": 5,
+      "title": "抑郁症病人的大脑到底发生了什么",
+      "topic_id": "23152284592fb01dfb98f5ff8df9932a2aae60"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫尖叫男演员#",
+      "rank": 6,
+      "title": "张凌赫尖叫男演员",
+      "topic_id": "23152201a56b02ea3bd810ed6e6c6ab841f0bc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "越南人想2500元玩深圳一周",
+      "rank": 7,
+      "title": "越南人想2500元玩深圳一周",
+      "topic_id": "2315223700194c6f68efa04d0a128b91d9c1da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "终于懂了亲人离世是一辈子的潮湿",
+      "rank": 8,
+      "title": "终于懂了亲人离世是一辈子的潮湿",
+      "topic_id": "23152265254e9ebb8ebf02d95e1882c44a5099"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#央视鸿蒙盛典Mate90全程竖屏直播#",
+      "rank": 9,
+      "title": "央视鸿蒙盛典Mate90全程竖屏直播",
+      "topic_id": "231522dc87083ed7901cebf8dfada26fcdeb92"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一诺不打春季赛是自己决定的",
+      "rank": 10,
+      "title": "一诺不打春季赛是自己决定的",
+      "topic_id": "2315226aee4f69386d17eb957c516b8cb55565"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曼联vs考文垂#",
+      "rank": 11,
+      "title": "曼联vs考文垂",
+      "topic_id": "2315224ab937471eefe952c303ce8dc540c885"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫年度演员",
+      "rank": 12,
+      "title": "杨紫年度演员",
+      "topic_id": "23152260836eda76f1066c9b4cf93e1189db32"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赵丽颖 浪琴",
+      "rank": 13,
+      "title": "赵丽颖 浪琴",
+      "topic_id": "2315223160552380ff13dc0144cb4d682de5e0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜vivoS70直出神图#",
+      "rank": 14,
+      "title": "尖叫之夜vivoS70直出神图",
+      "topic_id": "231522a70791e476a4b68dd79720c433ace49a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#隧道事故涉事司机为何不能免责#",
+      "rank": 15,
+      "title": "隧道事故涉事司机为何不能免责",
+      "topic_id": "231522f9ebb0bfa4e3e0a9d0067056b50bdf25"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "独居女性停电先看邻居WiFi",
+      "rank": 16,
+      "title": "独居女性停电先看邻居WiFi",
+      "topic_id": "231522e00748b62f2131b1a16d467974a3ff45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#最帅保洁大叔再就业#",
+      "rank": 17,
+      "title": "最帅保洁大叔再就业",
+      "topic_id": "2315225a29f5dc222eadd81f50e5a897f6e320"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华为Mate双旗舰鸿蒙盛典追星神器#",
+      "rank": 18,
+      "title": "华为Mate双旗舰鸿蒙盛典追星神器",
+      "topic_id": "2315220a8dd62c54ab83d592c814c28027f5ef"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美航逼华人女子降舱给白人让座",
+      "rank": 19,
+      "title": "美航逼华人女子降舱给白人让座",
+      "topic_id": "23152228321b1e6114832744b8fb1da12d216f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "加班一周陪老婆旅游他提离婚",
+      "rank": 20,
+      "title": "加班一周陪老婆旅游他提离婚",
+      "topic_id": "231522985a65dd66b4872b7a818cda3ccb1bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝江疏影结婚了#",
+      "rank": 21,
+      "title": "曝江疏影结婚了",
+      "topic_id": "231522d47c340704a9e6f17785f280bc7d003d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇尖叫女演员#",
+      "rank": 22,
+      "title": "田曦薇尖叫女演员",
+      "topic_id": "231522fc59f17f89c6d3faaa1e16b1d334e700"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然不让丞磊晃椅子#",
+      "rank": 23,
+      "title": "王楚然不让丞磊晃椅子",
+      "topic_id": "231522c5e4c707ff217c563a18cba52d77035c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节Seed将用国产卡训练更大模型#",
+      "rank": 24,
+      "title": "字节Seed将用国产卡训练更大模型",
+      "topic_id": "23152268b25f30301e39d0655395030bc2fc9a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#成毅尖叫年度剧星#",
+      "rank": 25,
+      "title": "成毅尖叫年度剧星",
+      "topic_id": "2315222dba13935dee79b62658dc62bb7b785e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "亲戚连送四五箱甜饮料给孩子",
+      "rank": 26,
+      "title": "亲戚连送四五箱甜饮料给孩子",
+      "topic_id": "2315228d57b483829724927a521b83e46b5757"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#万茜说自己也是鸿蒙的亿分之一#",
+      "rank": 27,
+      "title": "万茜说自己也是鸿蒙的亿分之一",
+      "topic_id": "231522283d53909ff7fd2d690f3669c6f866f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk怒怼绝交粉#",
+      "rank": 28,
+      "title": "Suk怒怼绝交粉",
+      "topic_id": "2315225b4169ce0aa18635317e9aa777e0dc21"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎说温特已是超一流",
+      "rank": 29,
+      "title": "孙颖莎说温特已是超一流",
+      "topic_id": "23152220c0fc9a2cf4441cbaf8e3db153d6acb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李小龙晒央视鸿蒙星光盛典直播设备#",
+      "rank": 30,
+      "title": "李小龙晒央视鸿蒙星光盛典直播设备",
+      "topic_id": "231522b64e81781c564ce8fcd668d79aa58733"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田作之赫",
+      "rank": 31,
+      "title": "田作之赫",
+      "topic_id": "23152258560f9c508556cd85a80d88871e895c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯放话喊亲友团谴责青稚",
+      "rank": 32,
+      "title": "白小纯放话喊亲友团谴责青稚",
+      "topic_id": "231522b96cfb0328c694718e86293a538a4903"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "湘超",
+      "rank": 33,
+      "title": "湘超",
+      "topic_id": "23152246c189ebb9ec06b4b902b2fc1db6bddb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘宇宁直播",
+      "rank": 34,
+      "title": "刘宇宁直播",
+      "topic_id": "23152246eb31e5bf80cd00854988030cc61242"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk回国开始整顿PEL风气#",
+      "rank": 35,
+      "title": "Suk回国开始整顿PEL风气",
+      "topic_id": "231522198948b68102b65aa8f34afb35b1a360"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华为Mate90巨炮成新一代追星神器#",
+      "rank": 36,
+      "title": "华为Mate90巨炮成新一代追星神器",
+      "topic_id": "23152290ffa96aee14ea5f245625e912c7aff3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚回归天霸训练赛断层第一#",
+      "rank": 37,
+      "title": "青稚回归天霸训练赛断层第一",
+      "topic_id": "2315229fc3fd3d16fc38c77ce2f93fe3415715"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "郭麒麟 爱奇艺五年没播我的剧",
+      "rank": 38,
+      "title": "郭麒麟 爱奇艺五年没播我的剧",
+      "topic_id": "2315228f05d16d8e2525df8da5ca671901429b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "你好星期六",
+      "rank": 39,
+      "title": "你好星期六",
+      "topic_id": "23152227d8abae2f87b1d75c002888abfe2f62"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "薛之谦 疲劳性失聪",
+      "rank": 40,
+      "title": "薛之谦 疲劳性失聪",
+      "topic_id": "2315226d77f12c6094bd65a6a2c30e74ad9294"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD6.4万买断或将取消",
+      "rank": 41,
+      "title": "特斯拉FSD6.4万买断或将取消",
+      "topic_id": "231522ee87a9cb5f67e3c6e6c02d11166a3a98"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#切尔西vs利物浦#",
+      "rank": 42,
+      "title": "切尔西vs利物浦",
+      "topic_id": "231522793c89266d030bf4198a52f45438a5b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "年入百万老公月给两万",
+      "rank": 43,
+      "title": "年入百万老公月给两万",
+      "topic_id": "231522d981fd57f2c19cc9175778ba71d64601"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约地铁重罪袭击案涨88%",
+      "rank": 44,
+      "title": "纽约地铁重罪袭击案涨88%",
+      "topic_id": "23152273f096ab7ee905940e843820b94bf9ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张展硕再破亚洲纪录#",
+      "rank": 45,
+      "title": "张展硕再破亚洲纪录",
+      "topic_id": "231522ffe80a25b83b4f934a546467476b98cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "同事颈椎病站着办公",
+      "rank": 46,
+      "title": "同事颈椎病站着办公",
+      "topic_id": "231522352588542159a7fc816ab274c9e13e3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎展望决赛对阵日本队#",
+      "rank": 47,
+      "title": "孙颖莎展望决赛对阵日本队",
+      "topic_id": "231522ec297ed6c3c1fe742e836229644f94c0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯试训直播高人气",
+      "rank": 48,
+      "title": "白小纯试训直播高人气",
+      "topic_id": "2315222c66467bfaf7f0f9239d53690c0b8c50"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普首次到访台积电美国工厂#",
+      "rank": 49,
+      "title": "特朗普首次到访台积电美国工厂",
+      "topic_id": "2315225a98061344e5322360ea7e086622747d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节不做蒸馏原因#",
+      "rank": 50,
+      "title": "字节不做蒸馏原因",
+      "topic_id": "231522d7bd2b879af4bc06eec606a3c87c8a8b"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
