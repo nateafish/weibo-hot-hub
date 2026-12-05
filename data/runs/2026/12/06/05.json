@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-06T05:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "27bfd87afc504d29bf688bff080c5bcf",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-06T05:13:55+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 412,
+    "responses": {
+      "200": 412
+    }
+  },
+  "references": {
+    "attitudes_count": 3569,
+    "comments_count": 3248,
+    "posts": 3890,
+    "reposts_count": 2531,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3870
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-06T05:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#从张居正法之必行看总书记用典考量#",
+      "rank": 1,
+      "title": "从张居正法之必行看总书记用典考量",
+      "topic_id": "231522b54b8fb3c5753a6ca54e9307bf77246c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "跟妈妈同住一个月听见衰老",
+      "rank": 1,
+      "title": "跟妈妈同住一个月听见衰老",
+      "topic_id": "231522167da5ba399981199d3210559d973575"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚粉丝质疑天霸假赛#",
+      "rank": 2,
+      "title": "青稚粉丝质疑天霸假赛",
+      "topic_id": "2315226a86b119c564807eaee49ff6e25af5a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁时速400公里时代要来了#",
+      "rank": 3,
+      "title": "高铁时速400公里时代要来了",
+      "topic_id": "23152293da19d18aff073f7f500821f1a1bba5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然尖叫之夜内场最忙的人#",
+      "rank": 4,
+      "title": "王楚然尖叫之夜内场最忙的人",
+      "topic_id": "23152240c89b764a56f705708c1ab740c0b502"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈腾站起来帮成毅解围#",
+      "rank": 5,
+      "title": "沈腾站起来帮成毅解围",
+      "topic_id": "23152263e59901c5b7e5bb88a8b0648512d6da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "逐玉年度剧王",
+      "rank": 6,
+      "title": "逐玉年度剧王",
+      "topic_id": "231522d7ae698942603e22f914df343927f169"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速隧道事故已致26人死亡#",
+      "rank": 7,
+      "title": "沈海高速隧道事故已致26人死亡",
+      "topic_id": "231522cb88339fe25b223ce41f5534db7e24ef"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速吉坑隧道火情处置最新通报#",
+      "rank": 8,
+      "title": "沈海高速吉坑隧道火情处置最新通报",
+      "topic_id": "231522faba0eae04067e6de6f77ae7d4cd0b3c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#又有3550枚BTC被激活#",
+      "rank": 9,
+      "title": "又有3550枚BTC被激活",
+      "topic_id": "2315221885eaac976db6cccf9af0154cca4a6b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#币圈继续崩盘#",
+      "rank": 10,
+      "title": "币圈继续崩盘",
+      "topic_id": "231522c0500913fa4197f3f25279164331bbea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝江疏影结婚了#",
+      "rank": 11,
+      "title": "曝江疏影结婚了",
+      "topic_id": "231522d47c340704a9e6f17785f280bc7d003d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陆毅女儿出道首秀#",
+      "rank": 12,
+      "title": "陆毅女儿出道首秀",
+      "topic_id": "2315228ba5d718c7b9f86bf68cadba21227f7f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇李一桐同桌零互动#",
+      "rank": 13,
+      "title": "田曦薇李一桐同桌零互动",
+      "topic_id": "23152290a8ad2ca4cf4fdfe5b5a3dad709adbf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战不参加单视频平台活动好几年了#",
+      "rank": 14,
+      "title": "肖战不参加单视频平台活动好几年了",
+      "topic_id": "2315228ce39bcbf6dfa27ff871439ecf61b694"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赵丽颖 浪琴",
+      "rank": 15,
+      "title": "赵丽颖 浪琴",
+      "topic_id": "2315223160552380ff13dc0144cb4d682de5e0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#家里恶臭瘦十几斤竟因楼上私改管道#",
+      "rank": 16,
+      "title": "家里恶臭瘦十几斤竟因楼上私改管道",
+      "topic_id": "231522ac098f1a1f04f227a664276a91068aa5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫内场",
+      "rank": 17,
+      "title": "杨紫内场",
+      "topic_id": "231522e5c32c58d2c49637438e9b0a43e238bd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "疑似港男怒吼内地酒店前台职员",
+      "rank": 18,
+      "title": "疑似港男怒吼内地酒店前台职员",
+      "topic_id": "23152259589b206e915530c553c6a05bbd6917"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "年入百万老公月给两万",
+      "rank": 19,
+      "title": "年入百万老公月给两万",
+      "topic_id": "231522d981fd57f2c19cc9175778ba71d64601"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#PEL白小纯被指背后说坏话#",
+      "rank": 20,
+      "title": "PEL白小纯被指背后说坏话",
+      "topic_id": "231522f04c927c0e3def63bd32aaddd5b9cbc7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿裙子被沈腾椅子压住了#",
+      "rank": 21,
+      "title": "白鹿裙子被沈腾椅子压住了",
+      "topic_id": "2315227dc7a3a23e31a5ead8ae621980749590"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "亲戚连送四五箱甜饮料给孩子",
+      "rank": 22,
+      "title": "亲戚连送四五箱甜饮料给孩子",
+      "topic_id": "2315228d57b483829724927a521b83e46b5757"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa新歌歌词被指性化圣诞#",
+      "rank": 23,
+      "title": "Lisa新歌歌词被指性化圣诞",
+      "topic_id": "23152238ff97defb82a0ca7bd1faaeb1678418"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫年度演员",
+      "rank": 24,
+      "title": "杨紫年度演员",
+      "topic_id": "23152260836eda76f1066c9b4cf93e1189db32"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯放话喊亲友团谴责青稚",
+      "rank": 25,
+      "title": "白小纯放话喊亲友团谴责青稚",
+      "topic_id": "231522b96cfb0328c694718e86293a538a4903"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿反戴皇冠#",
+      "rank": 26,
+      "title": "白鹿反戴皇冠",
+      "topic_id": "2315228281e5064b6a2cb0e824acd497454b45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "终于懂了亲人离世是一辈子的潮湿",
+      "rank": 27,
+      "title": "终于懂了亲人离世是一辈子的潮湿",
+      "topic_id": "23152265254e9ebb8ebf02d95e1882c44a5099"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李小龙晒央视鸿蒙星光盛典直播设备#",
+      "rank": 28,
+      "title": "李小龙晒央视鸿蒙星光盛典直播设备",
+      "topic_id": "231522b64e81781c564ce8fcd668d79aa58733"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#逐玉散场后拍合照#",
+      "rank": 29,
+      "title": "逐玉散场后拍合照",
+      "topic_id": "2315223312f2b2085224e094f4b7ea3e18f6ec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速隧道事故客车货车被拖离#",
+      "rank": 30,
+      "title": "沈海高速隧道事故客车货车被拖离",
+      "topic_id": "23152266ee9fb6cacdf51889f8989e6f7ec55a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苹果糖到底怎么火的#",
+      "rank": 31,
+      "title": "苹果糖到底怎么火的",
+      "topic_id": "23152299420e8bc12068774889efdace0dbc7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#吴奇隆拉着成毅的手热聊#",
+      "rank": 32,
+      "title": "吴奇隆拉着成毅的手热聊",
+      "topic_id": "2315221b45cdebe85dc89c8af05ba74c403d23"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一直以为抑郁症是心理问题#",
+      "rank": 33,
+      "title": "一直以为抑郁症是心理问题",
+      "topic_id": "231522ade03a572c112d1fc6979e8546fa5e4d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#知道为什么博物馆里不能开闪光灯了#",
+      "rank": 34,
+      "title": "知道为什么博物馆里不能开闪光灯了",
+      "topic_id": "2315223e5a2d357fba558907e5e27fde15d7aa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曼联vs考文垂#",
+      "rank": 35,
+      "title": "曼联vs考文垂",
+      "topic_id": "2315224ab937471eefe952c303ce8dc540c885"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#胡歌找侯明昊要to签#",
+      "rank": 36,
+      "title": "胡歌找侯明昊要to签",
+      "topic_id": "2315228c13c5b5cd00aaad0d06bd2cd87d2e1a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "F1",
+      "rank": 37,
+      "title": "F1",
+      "topic_id": "231522bd19836ddb62c11c55ab251ccaca5645"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纯稚",
+      "rank": 38,
+      "title": "纯稚",
+      "topic_id": "2315222a1ffa04e45b2a875640324b04f7ec03"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "妈假装手术要钱儿子说不能吃苦",
+      "rank": 39,
+      "title": "妈假装手术要钱儿子说不能吃苦",
+      "topic_id": "231522a54ef37180f3e3725b55a70b2afccf1e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "独居女性停电先看邻居WiFi",
+      "rank": 40,
+      "title": "独居女性停电先看邻居WiFi",
+      "topic_id": "231522e00748b62f2131b1a16d467974a3ff45"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk回国开始整顿PEL风气#",
+      "rank": 41,
+      "title": "Suk回国开始整顿PEL风气",
+      "topic_id": "231522198948b68102b65aa8f34afb35b1a360"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鸿蒙手势舞究竟藏了多少黑科技#",
+      "rank": 42,
+      "title": "鸿蒙手势舞究竟藏了多少黑科技",
+      "topic_id": "231522757378ba8e364745a484e783e0e98a66"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇尖叫女演员#",
+      "rank": 43,
+      "title": "田曦薇尖叫女演员",
+      "topic_id": "231522fc59f17f89c6d3faaa1e16b1d334e700"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘宇宁直播",
+      "rank": 44,
+      "title": "刘宇宁直播",
+      "topic_id": "23152246eb31e5bf80cd00854988030cc61242"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一诺称强行参赛会更加不适#",
+      "rank": 45,
+      "title": "一诺称强行参赛会更加不适",
+      "topic_id": "231522637853bb8d17f4ca1cab5fa2770af87b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曼联vs考文垂比赛推迟#",
+      "rank": 46,
+      "title": "曼联vs考文垂比赛推迟",
+      "topic_id": "231522e3b2871ae6a7e1ad20e3f7406b8e8053"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "OpenAI Anthropic",
+      "rank": 47,
+      "title": "OpenAI Anthropic",
+      "topic_id": "231522b5f8886a83d11aeaf3085b6441a9347c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "英超联赛",
+      "rank": 48,
+      "title": "英超联赛",
+      "topic_id": "231522b0929b9e5d5eb8d1154bd09d88a3c522"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曼联回应曼联考文垂比赛推迟#",
+      "rank": 49,
+      "title": "曼联回应曼联考文垂比赛推迟",
+      "topic_id": "231522ea867ce1b997f348cc3bc16798b9bc79"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝KRX组人顺序#",
+      "rank": 50,
+      "title": "曝KRX组人顺序",
+      "topic_id": "231522f9b8b3cf8ef822ba788a2053201fbba9"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
