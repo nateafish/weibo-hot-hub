@@ -1,0 +1,521 @@
+{
+  "captured_at": "2026-12-05T09:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "848b123b6d244e97aba91149d8ec8097",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T09:11:58+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 355,
+    "responses": {
+      "200": 355
+    }
+  },
+  "references": {
+    "attitudes_count": 2999,
+    "comments_count": 2704,
+    "posts": 3318,
+    "reposts_count": 1939,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3290
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T09:00:04+08:00",
+  "status": "degraded",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 49,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记高度重视全面依法治国工作#",
+      "rank": 1,
+      "title": "总书记高度重视全面依法治国工作",
+      "topic_id": "2315223e7fd19d0d736def908b1d43d400dbb0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小林制药毒保健品已致数百人死亡#",
+      "rank": 1,
+      "title": "小林制药毒保健品已致数百人死亡",
+      "topic_id": "231522360a9693a4fdc1f8cfab17fba3f3a2ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#4岁男孩被姐姐踢中腹部意外发现肿瘤#",
+      "rank": 2,
+      "title": "4岁男孩被姐姐踢中腹部意外发现肿瘤",
+      "topic_id": "2315227b977e255dec98b078bd2f1c66e4cdbe"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#探访海南热带雨林国家公园#",
+      "rank": 3,
+      "title": "探访海南热带雨林国家公园",
+      "topic_id": "231522fe3790850220cace7d939d99212f02c3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#唐嫣新剧一个月房贷还八万#",
+      "rank": 4,
+      "title": "唐嫣新剧一个月房贷还八万",
+      "topic_id": "231522a33bcfcd7bc35ef4bf7d0fbb8cf2a69e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#歼35A当着全场记者的镜头隐身消失#",
+      "rank": 5,
+      "title": "歼35A当着全场记者的镜头隐身消失",
+      "topic_id": "231522b57b8952aa6c811c4f4c982e0dc9a29f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战喜欢孙燕姿整整21年#",
+      "rank": 6,
+      "title": "肖战喜欢孙燕姿整整21年",
+      "topic_id": "2315229d60f17889e051fbb7bfaee7a4dc6e86"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "婚姻里的钱该谁说了算",
+      "rank": 7,
+      "title": "婚姻里的钱该谁说了算",
+      "topic_id": "2315220d2bca46321df842faee0748fb3befdb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纳斯达克23小时交易",
+      "rank": 8,
+      "title": "纳斯达克23小时交易",
+      "topic_id": "2315221b4115324c5993d56f70b73df2dd6534"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#C罗988球#",
+      "rank": 9,
+      "title": "C罗988球",
+      "topic_id": "231522b7491950b761acc5f2511d14de78533b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜获奖名单预测#",
+      "rank": 10,
+      "title": "尖叫之夜获奖名单预测",
+      "topic_id": "2315222690165be3e072741b8a76174d4f5700"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黄仁勋又危了",
+      "rank": 11,
+      "title": "黄仁勋又危了",
+      "topic_id": "2315220a441bffb1fad734a302d1734dac4e26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘冲就VOGUE编辑挂人事件道歉#",
+      "rank": 12,
+      "title": "刘冲就VOGUE编辑挂人事件道歉",
+      "topic_id": "2315225bd534e73eec1764ceff23f8437c0c33"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "麦琳杭州独居瘦身高精力",
+      "rank": 13,
+      "title": "麦琳杭州独居瘦身高精力",
+      "topic_id": "23152226d8f2a87a491a6535485860cf0fe436"
+    },
+    {
+      "ai": "saved",
+      "metrics": "failed",
+      "metrics_error": "TopicIdentityMissing",
+      "posts": "windows",
+      "query": "比特币",
+      "rank": 14,
+      "title": "比特币",
+      "topic_id": "query-0bed279a62469f618878",
+      "topic_id_source": "query"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨博文澄清数学43分",
+      "rank": 15,
+      "title": "杨博文澄清数学43分",
+      "topic_id": "231522ec746491786324796ee469e45be91899"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD多版本实测体验",
+      "rank": 16,
+      "title": "特斯拉FSD多版本实测体验",
+      "topic_id": "231522c7c03936160bac8dfd05f2048e1f4af5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李一桐澳门机场被挤倒#",
+      "rank": 17,
+      "title": "李一桐澳门机场被挤倒",
+      "topic_id": "231522d858113af09fb8dcf6d9c89b7ff94e55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "于东来近期行为引网友不解",
+      "rank": 18,
+      "title": "于东来近期行为引网友不解",
+      "topic_id": "231522599f91edfbd61264380ab9ab8722ece9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa圣诞服装原来不是P图是真造型#",
+      "rank": 19,
+      "title": "Lisa圣诞服装原来不是P图是真造型",
+      "topic_id": "2315224b40ef8ecc0946bdcd14fda70f82ff8d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "钟意",
+      "rank": 20,
+      "title": "钟意",
+      "topic_id": "2315222f5143628bce76b334bc196016705c33"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "日本女性等车紧贴墙不让站身后",
+      "rank": 21,
+      "title": "日本女性等车紧贴墙不让站身后",
+      "topic_id": "231522d2d9d14e59317810b99415f698e378ea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "九点睡觉触及太多人的利益",
+      "rank": 22,
+      "title": "九点睡觉触及太多人的利益",
+      "topic_id": "231522ad3632aa670158145dd7ec9fb499ab78"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Angelababy太可惜了#",
+      "rank": 23,
+      "title": "Angelababy太可惜了",
+      "topic_id": "23152243a91843d18e76a046fd7e7388ed5d60"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#VOGUE编辑回应#",
+      "rank": 24,
+      "title": "VOGUE编辑回应",
+      "topic_id": "2315228c61a6c0cdd1899532ff19381f2032ae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "failed",
+      "metrics_error": "TopicIdentityMissing",
+      "posts": "windows",
+      "query": "黄仁勋听证会荒诞提问",
+      "rank": 25,
+      "title": "黄仁勋听证会荒诞提问",
+      "topic_id": "query-ed809c69de2b9ab6b482",
+      "topic_id_source": "query"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田曦薇",
+      "rank": 26,
+      "title": "田曦薇",
+      "topic_id": "2315228dc006f82d4c80d9dff7d720cd0dc56e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#GTA6含有大量暴力不良内容#",
+      "rank": 27,
+      "title": "GTA6含有大量暴力不良内容",
+      "topic_id": "231522cb24b1103507d6e9c47e10ba38762314"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿中途就不想录了#",
+      "rank": 28,
+      "title": "文吉儿中途就不想录了",
+      "topic_id": "231522b38249de6be6e2891c87bbc996bd11e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#河南这轮雨雪到底有多大#",
+      "rank": 29,
+      "title": "河南这轮雨雪到底有多大",
+      "topic_id": "231522f25a629faa10cf01607a471b67bd6f05"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "教资面试",
+      "rank": 30,
+      "title": "教资面试",
+      "topic_id": "23152229951f4f4a98b782b292bddc61a243b0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "第一批感统失调的孩子上不去中铺",
+      "rank": 31,
+      "title": "第一批感统失调的孩子上不去中铺",
+      "topic_id": "2315226577beb34f6867c7b6c7c967fadff6c9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "和领导刮彩票中500万咋办",
+      "rank": 32,
+      "title": "和领导刮彩票中500万咋办",
+      "topic_id": "231522ce565df5b2b9448d772536f8cd1626cc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#业内认可杨紫咖位#",
+      "rank": 33,
+      "title": "业内认可杨紫咖位",
+      "topic_id": "231522aa84e0fe8f72c7d518d35c17d40f88c3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特斯拉FSD测试首撞#",
+      "rank": 34,
+      "title": "特斯拉FSD测试首撞",
+      "topic_id": "231522b3c2513a8bbf04ef98a98b386ebbf9ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#麦琳瘦下来完全变成高精力人#",
+      "rank": 35,
+      "title": "麦琳瘦下来完全变成高精力人",
+      "topic_id": "2315227f2b3320441e312cf717e7c38db1181d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#长期睡眠不足身体会发生什么变化#",
+      "rank": 36,
+      "title": "长期睡眠不足身体会发生什么变化",
+      "topic_id": "231522e5f10b05ad9ab3c7aa70a2de39e858f4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#雷军求伯君终止投票同意协议#",
+      "rank": 37,
+      "title": "雷军求伯君终止投票同意协议",
+      "topic_id": "23152247acf2971330ed9f622375f50dc41ac2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "无畏 JDG",
+      "rank": 38,
+      "title": "无畏 JDG",
+      "topic_id": "23152281a3e3cb1f67e925091ffae4a65991cd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "周末了但降温",
+      "rank": 39,
+      "title": "周末了但降温",
+      "topic_id": "2315226ba6e951a7cdb483e5ce79beb1944ad8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#科技新一谈FSD推送#",
+      "rank": 40,
+      "title": "科技新一谈FSD推送",
+      "topic_id": "23152243b35d4023806d4f4ce5e7f8dbc1a35f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云之羽丞磊还在给张凌赫当配角#",
+      "rank": 41,
+      "title": "云之羽丞磊还在给张凌赫当配角",
+      "topic_id": "2315220245e6c420fe9d3e57947c53b9d63204"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘诗诗和关晓彤也好有感觉#",
+      "rank": 42,
+      "title": "刘诗诗和关晓彤也好有感觉",
+      "topic_id": "23152287bbfffeef84febb092ce3f9414450d0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "长沙24岁女主播遇害案",
+      "rank": 43,
+      "title": "长沙24岁女主播遇害案",
+      "topic_id": "2315227961547b5bd5c346b4089d67ecca9fcf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张馨予何捷甘肃从早吃到晚",
+      "rank": 44,
+      "title": "张馨予何捷甘肃从早吃到晚",
+      "topic_id": "2315225e29891e4008531b5ac295564a06bd96"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张佳宁高龄产妇#",
+      "rank": 45,
+      "title": "张佳宁高龄产妇",
+      "topic_id": "231522e9f036583538c59156afeea80b987316"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美议员称中国自己也能造芯片#",
+      "rank": 46,
+      "title": "美议员称中国自己也能造芯片",
+      "topic_id": "2315225be5a7eb9e200bfbd38c85ecd57d9d7a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "VOGUE编辑 扶贫",
+      "rank": 47,
+      "title": "VOGUE编辑 扶贫",
+      "topic_id": "2315224b7d4c3b1843b5a2b58fcc3f3e30ab27"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "非农 美联储",
+      "rank": 48,
+      "title": "非农 美联储",
+      "topic_id": "231522b1821b78fab3edc9953ff9f8a5607056"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨洋陈都灵以后咋剧宣#",
+      "rank": 49,
+      "title": "杨洋陈都灵以后咋剧宣",
+      "topic_id": "2315225580fcdd7171ee203a2ba2f9c29fb0e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁乘客让前排调直椅背自己躺到底#",
+      "rank": 50,
+      "title": "高铁乘客让前排调直椅背自己躺到底",
+      "topic_id": "231522109c6a73c46215b658fda4a3dbe68946"
+    }
+  ],
+  "validation": {
+    "failed": [
+      "metrics=96%"
+    ],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 0.9607843137254902,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
