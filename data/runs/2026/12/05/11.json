@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-05T11:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "951fd18c5bb34e0784593f89b773df22",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-05T11:10:59+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 325,
+    "responses": {
+      "200": 325
+    }
+  },
+  "references": {
+    "attitudes_count": 2680,
+    "comments_count": 2437,
+    "posts": 3011,
+    "reposts_count": 1658,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2976
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-05T11:00:04+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#良法善治#",
+      "rank": 1,
+      "title": "良法善治",
+      "topic_id": "231522696d1bae63f5701f97fec066475e7b0a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#宁德福鼎隧道事故致26死#",
+      "rank": 1,
+      "title": "宁德福鼎隧道事故致26死",
+      "topic_id": "23152214bc7e29164e16b2b14cfc4ebbc3ae7c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华人厨师遭美未成年围殴身亡#",
+      "rank": 2,
+      "title": "华人厨师遭美未成年围殴身亡",
+      "topic_id": "231522528d292a2e7fccd69545bf7f37807ac2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国人好好吃饭被全世界看到了#",
+      "rank": 3,
+      "title": "中国人好好吃饭被全世界看到了",
+      "topic_id": "2315226012cd31c087f1e6e843fdf42e3f6542"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#宁德福鼎隧道火情已扑灭#",
+      "rank": 4,
+      "title": "宁德福鼎隧道火情已扑灭",
+      "topic_id": "231522026e05265f30f1e99633d89fcd33c814"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "父母去儿子家像客人",
+      "rank": 5,
+      "title": "父母去儿子家像客人",
+      "topic_id": "231522ff0d5d1a3579f911240df847f31b9391"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#致26死隧道事故逃生者在隧道内狂奔#",
+      "rank": 6,
+      "title": "致26死隧道事故逃生者在隧道内狂奔",
+      "topic_id": "231522b0ef7c63f65695caf003b33b9a0b7978"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#唐嫣新剧一个月房贷还八万#",
+      "rank": 7,
+      "title": "唐嫣新剧一个月房贷还八万",
+      "topic_id": "231522a33bcfcd7bc35ef4bf7d0fbb8cf2a69e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#歼35A当着全场记者的镜头隐身消失#",
+      "rank": 8,
+      "title": "歼35A当着全场记者的镜头隐身消失",
+      "topic_id": "231522b57b8952aa6c811c4f4c982e0dc9a29f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#遭围殴身亡华人厨师生前照片披露#",
+      "rank": 9,
+      "title": "遭围殴身亡华人厨师生前照片披露",
+      "topic_id": "231522898a8529467af7465767b7062df00f61"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马思纯戴浴帽吃火锅#",
+      "rank": 10,
+      "title": "马思纯戴浴帽吃火锅",
+      "topic_id": "231522c09f91bbbd1ebcf8f1ca16efec7d5e36"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#霍启山娜然婚礼邀请函#",
+      "rank": 11,
+      "title": "霍启山娜然婚礼邀请函",
+      "topic_id": "231522f88bfbdf8ed1168df216d812ca5a4e7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘冲就VOGUE编辑挂人事件道歉#",
+      "rank": 12,
+      "title": "刘冲就VOGUE编辑挂人事件道歉",
+      "topic_id": "2315225bd534e73eec1764ceff23f8437c0c33"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "麦琳杭州独居瘦身高精力",
+      "rank": 13,
+      "title": "麦琳杭州独居瘦身高精力",
+      "topic_id": "23152226d8f2a87a491a6535485860cf0fe436"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "于东来近期行为引网友不解",
+      "rank": 14,
+      "title": "于东来近期行为引网友不解",
+      "topic_id": "231522599f91edfbd61264380ab9ab8722ece9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速隧道事故亲历者发声#",
+      "rank": 15,
+      "title": "沈海高速隧道事故亲历者发声",
+      "topic_id": "231522d89a2e81390fa29db8ffa83282dddbfb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#VOGUE挂人编辑疑似曾内涵刘雨昕糊#",
+      "rank": 16,
+      "title": "VOGUE挂人编辑疑似曾内涵刘雨昕糊",
+      "topic_id": "2315228b78235d827d421bd908b77ff9cbbc58"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨博文澄清数学43分",
+      "rank": 17,
+      "title": "杨博文澄清数学43分",
+      "topic_id": "231522ec746491786324796ee469e45be91899"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "沈海高速",
+      "rank": 18,
+      "title": "沈海高速",
+      "topic_id": "231522ec3c55c055c56010ce838b86b7000062"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜出发图",
+      "rank": 19,
+      "title": "尖叫之夜出发图",
+      "topic_id": "2315227e2661700dd4bfd22e6cbc3e50189834"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD多版本实测体验",
+      "rank": 20,
+      "title": "特斯拉FSD多版本实测体验",
+      "topic_id": "231522c7c03936160bac8dfd05f2048e1f4af5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "VOGUE编辑 傲慢",
+      "rank": 21,
+      "title": "VOGUE编辑 傲慢",
+      "topic_id": "23152253f1b5c86d9023e45b3ffeff57682e4b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#4岁男孩被姐姐踢中腹部意外发现肿瘤#",
+      "rank": 22,
+      "title": "4岁男孩被姐姐踢中腹部意外发现肿瘤",
+      "topic_id": "2315227b977e255dec98b078bd2f1c66e4cdbe"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#福建宁德隧道火灾死者多为烟熏致死#",
+      "rank": 23,
+      "title": "福建宁德隧道火灾死者多为烟熏致死",
+      "topic_id": "2315224cb022b08c00b75fcb3965329d2e841f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "千万遗产每月1.5万生活费",
+      "rank": 24,
+      "title": "千万遗产每月1.5万生活费",
+      "topic_id": "231522ca51363674c22d12c160669aa545f377"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "比特币跌破5万美元",
+      "rank": 25,
+      "title": "比特币跌破5万美元",
+      "topic_id": "23152245d30480aff40aeaf786ed3eaf31b830"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#斗罗大陆3龙王传说#",
+      "rank": 26,
+      "title": "斗罗大陆3龙王传说",
+      "topic_id": "231522b50da64c4727b559f896b06c292fee9d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "给许飞把脉的丁晓说许飞一直硬撑",
+      "rank": 27,
+      "title": "给许飞把脉的丁晓说许飞一直硬撑",
+      "topic_id": "2315222442b79e247cb18c4ad00e3c3e354a0f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#成毅喊吴京大哥哥#",
+      "rank": 28,
+      "title": "成毅喊吴京大哥哥",
+      "topic_id": "2315220cdefbdeec59eee3e66fec29e5684d5f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Lisa圣诞服装原来不是P图是真造型#",
+      "rank": 29,
+      "title": "Lisa圣诞服装原来不是P图是真造型",
+      "topic_id": "2315224b40ef8ecc0946bdcd14fda70f82ff8d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "尖叫之夜 逐玉",
+      "rank": 30,
+      "title": "尖叫之夜 逐玉",
+      "topic_id": "2315229ab59e0d10ecdc4f27eec16f30c744b1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "和领导刮彩票中500万咋办",
+      "rank": 31,
+      "title": "和领导刮彩票中500万咋办",
+      "topic_id": "231522ce565df5b2b9448d772536f8cd1626cc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美国百万豪宅法拍发现一家三口白骨",
+      "rank": 32,
+      "title": "美国百万豪宅法拍发现一家三口白骨",
+      "topic_id": "231522ea1888fb5cc87a842b4c49fa94023191"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "斗罗大陆",
+      "rank": 33,
+      "title": "斗罗大陆",
+      "topic_id": "231522f396eff46624f381aaf7cdaf5d73314e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小林制药毒保健品已致数百人死亡#",
+      "rank": 34,
+      "title": "小林制药毒保健品已致数百人死亡",
+      "topic_id": "231522360a9693a4fdc1f8cfab17fba3f3a2ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "九点睡觉触及太多人的利益",
+      "rank": 35,
+      "title": "九点睡觉触及太多人的利益",
+      "topic_id": "231522ad3632aa670158145dd7ec9fb499ab78"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张馨予何捷甘肃从早吃到晚",
+      "rank": 36,
+      "title": "张馨予何捷甘肃从早吃到晚",
+      "topic_id": "2315225e29891e4008531b5ac295564a06bd96"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD入华 智驾对比升温",
+      "rank": 37,
+      "title": "特斯拉FSD入华 智驾对比升温",
+      "topic_id": "231522f644a77b2a14132caae49f13851ae81b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速隧道事故4人送医救治#",
+      "rank": 38,
+      "title": "沈海高速隧道事故4人送医救治",
+      "topic_id": "2315224369a2a4324cefd3ec3d9fb92dd7a064"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "詹姆斯状态",
+      "rank": 39,
+      "title": "詹姆斯状态",
+      "topic_id": "231522ec3c1e9248c1ea08e941c204b904f305"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#福鼎隧道事故路段暂未恢复通行#",
+      "rank": 40,
+      "title": "福鼎隧道事故路段暂未恢复通行",
+      "topic_id": "231522d83318c0b457d2757e1f7d41186aa40a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文班亚马超越东契奇升至MVP榜首#",
+      "rank": 41,
+      "title": "文班亚马超越东契奇升至MVP榜首",
+      "topic_id": "231522c4d3aed763a5131516aa7557c3210f2d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#撞B太肇事车主称当时开着智驾#",
+      "rank": 42,
+      "title": "撞B太肇事车主称当时开着智驾",
+      "topic_id": "2315227726a704cd08e30648156c5c670e263f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "婚姻里的钱该谁说了算",
+      "rank": 43,
+      "title": "婚姻里的钱该谁说了算",
+      "topic_id": "2315220d2bca46321df842faee0748fb3befdb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "钟意",
+      "rank": 44,
+      "title": "钟意",
+      "topic_id": "2315222f5143628bce76b334bc196016705c33"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李一桐澳门机场被挤倒#",
+      "rank": 45,
+      "title": "李一桐澳门机场被挤倒",
+      "topic_id": "231522d858113af09fb8dcf6d9c89b7ff94e55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋没说话却好像是说了所有#",
+      "rank": 46,
+      "title": "黄仁勋没说话却好像是说了所有",
+      "topic_id": "23152292e3ff6c98985be64c4e069a0ad1b8d1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁乘客让前排调直椅背自己躺到底#",
+      "rank": 47,
+      "title": "高铁乘客让前排调直椅背自己躺到底",
+      "topic_id": "231522109c6a73c46215b658fda4a3dbe68946"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "詹姆斯单节16分",
+      "rank": 48,
+      "title": "詹姆斯单节16分",
+      "topic_id": "231522181f4428586c3360c9df8ef3cd487728"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文吉儿中途就不想录了#",
+      "rank": 49,
+      "title": "文吉儿中途就不想录了",
+      "topic_id": "231522b38249de6be6e2891c87bbc996bd11e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云之羽丞磊还在给张凌赫当配角#",
+      "rank": 50,
+      "title": "云之羽丞磊还在给张凌赫当配角",
+      "topic_id": "2315220245e6c420fe9d3e57947c53b9d63204"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
