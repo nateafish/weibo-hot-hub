@@ -233,11 +233,17 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 121,
-        "comments_count": null,
+        "comments_count": 1,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-05T04:22:22+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-05T04:09:46+00:00",
         "raw": {
           "attitudes_count": "121",
-          "comments_count": "评论",
+          "comments_count": 1,
           "reposts_count": "37"
         },
         "reposts_count": 37,
@@ -1325,18 +1331,53 @@
       "mid": "5372706499592500"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-05T12:30:45+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "江油青莲诗社 诗人 电视剧博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 134,
+        "comments_count": 12,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-05T04:30:45+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-05T04:30:45+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-05T04:30:45+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-05T04:30:45+00:00",
+        "raw": {
+          "attitudes_count": 134,
+          "comments_count": 12,
+          "reposts_count": 2
+        },
+        "reposts_count": 2,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5372701648621874"
+      "mid": "5372701648621874",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-05T12:30:45+08:00",
+            "started_at": "2026-12-05T12:30:43+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2022,5 +2063,5 @@
     }
   ],
   "reported_count": 92,
-  "resolved_count": 91
+  "resolved_count": 92
 }
