@@ -146,13 +146,19 @@
       "engagement": {
         "attitudes_count": 55,
         "comments_count": 1,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-06T12:07:12+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-06T12:09:23+00:00",
         "raw": {
           "attitudes_count": "55",
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -190,13 +196,19 @@
       "engagement": {
         "attitudes_count": 1,
         "comments_count": 1,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-06T12:15:24+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-06T12:09:23+00:00",
         "raw": {
           "attitudes_count": "1",
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -740,13 +752,19 @@
       "engagement": {
         "attitudes_count": 72,
         "comments_count": 12,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-06T12:10:37+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-06T12:09:17+00:00",
         "raw": {
           "attitudes_count": "72",
           "comments_count": "12",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -1554,13 +1572,19 @@
       "engagement": {
         "attitudes_count": 17,
         "comments_count": 28,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-06T12:07:10+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-06T12:09:41+00:00",
         "raw": {
           "attitudes_count": "17",
           "comments_count": "28",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -2139,18 +2163,53 @@
       "mid": "5372886010298690"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-06T20:30:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "动漫博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 41,
+        "comments_count": 15,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-06T12:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-06T12:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-06T12:30:09+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-06T12:30:09+00:00",
+        "raw": {
+          "attitudes_count": 41,
+          "comments_count": 15,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5372538357029236"
+      "mid": "5372538357029236",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-06T20:30:09+08:00",
+            "started_at": "2026-12-06T20:30:07+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -2198,5 +2257,5 @@
     }
   ],
   "reported_count": 100,
-  "resolved_count": 99
+  "resolved_count": 100
 }
