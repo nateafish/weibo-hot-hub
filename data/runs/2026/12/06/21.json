@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-06T21:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "c02fe70e4d394fed9a93e0f1bfed6e83",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-06T21:11:19+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 333,
+    "responses": {
+      "200": 333
+    }
+  },
+  "references": {
+    "attitudes_count": 2799,
+    "comments_count": 2456,
+    "posts": 3125,
+    "reposts_count": 1617,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3112
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-06T21:00:08+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#做好新闻报道习近平强调深入实际#",
+      "rank": 1,
+      "title": "做好新闻报道习近平强调深入实际",
+      "topic_id": "231522750713dc546aeaceec60a97ad93869bd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约华人社区已为梁杰才募集300万元#",
+      "rank": 1,
+      "title": "纽约华人社区已为梁杰才募集300万元",
+      "topic_id": "231522b66fd03e7673777a55216ce6a1d9905e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "唐山震感",
+      "rank": 2,
+      "title": "唐山震感",
+      "topic_id": "231522113ba6ec76e538b7ef98a78545397729"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国展示月壤全家福#",
+      "rank": 3,
+      "title": "中国展示月壤全家福",
+      "topic_id": "2315226c40a98b2b49ffa5b982fb4c4b330446"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "被理发师贴嘴唇卡里还有九百块",
+      "rank": 4,
+      "title": "被理发师贴嘴唇卡里还有九百块",
+      "topic_id": "231522da64ad6f25a1ad97ae75aa15d9408589"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫白鹿好浓的be宿命感#",
+      "rank": 5,
+      "title": "张凌赫白鹿好浓的be宿命感",
+      "topic_id": "231522b6872adff6663a5b8e0066ed39a845d9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎决赛对阵张本美和#",
+      "rank": 6,
+      "title": "孙颖莎决赛对阵张本美和",
+      "topic_id": "231522fe182dfeed9b93c09f40f02bb00bbc97"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "雪中的霍格沃茨",
+      "rank": 7,
+      "title": "雪中的霍格沃茨",
+      "topic_id": "2315225a26d69250c1eaf428d800a0ef263330"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#法拉第未来被纳斯达克通知退市#",
+      "rank": 8,
+      "title": "法拉第未来被纳斯达克通知退市",
+      "topic_id": "23152284341fc9b25f3d24ee0d0af0e0379326"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "河北秦皇岛地震",
+      "rank": 9,
+      "title": "河北秦皇岛地震",
+      "topic_id": "231522a9310b313c00ca4ed0f5f966a2afbbd4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "惠英红 黑白魔女库伊拉",
+      "rank": 10,
+      "title": "惠英红 黑白魔女库伊拉",
+      "topic_id": "2315222339b9ba84eb8e707cd42aaf72f976e4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴致歉#",
+      "rank": 11,
+      "title": "浪琴致歉",
+      "topic_id": "231522b7aa45e4a0ba738738a0bc47bac4a85d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "曝yuha给jayjay写的信",
+      "rank": 12,
+      "title": "曝yuha给jayjay写的信",
+      "topic_id": "231522f9f005605e33bc7f4daace29ec2279fe"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "中国vs日本",
+      "rank": 13,
+      "title": "中国vs日本",
+      "topic_id": "2315226636d3e74738ed5ebf12d8813610e196"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#徐冬冬称明年退出演员行业#",
+      "rank": 14,
+      "title": "徐冬冬称明年退出演员行业",
+      "topic_id": "23152210669bae217cfe3e1048b0387e5a102b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚回复粉丝引争议",
+      "rank": 15,
+      "title": "青稚回复粉丝引争议",
+      "topic_id": "231522a988a372c93df595c6a91c7cdb52f947"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女孩退婚未退20万彩礼反诉男方强奸#",
+      "rank": 16,
+      "title": "女孩退婚未退20万彩礼反诉男方强奸",
+      "topic_id": "23152255537a2f943f2eca881e5c7d62b051d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴多人大使矩阵",
+      "rank": 17,
+      "title": "浪琴多人大使矩阵",
+      "topic_id": "231522111b56949a07dc1aa0176b940a2c8f65"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖方发布声明#",
+      "rank": 18,
+      "title": "赵丽颖方发布声明",
+      "topic_id": "231522098496f4f1fb85cb46892378421e7acf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#多方就纽约华人厨师遇害发声#",
+      "rank": 19,
+      "title": "多方就纽约华人厨师遇害发声",
+      "topic_id": "231522f2fec402a26f949242ed64462451df7c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#猪肉价格反转#",
+      "rank": 20,
+      "title": "猪肉价格反转",
+      "topic_id": "2315225783c0d3f00819a5dec0ecd83ba730f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然叫金晨姐#",
+      "rank": 21,
+      "title": "王楚然叫金晨姐",
+      "topic_id": "231522e4cc622bac4bc2b8f651e296c35835ea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#北京的雪都下白了#",
+      "rank": 22,
+      "title": "北京的雪都下白了",
+      "topic_id": "23152275eb4dcd330f10edaab79b7cc3833f3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "穆祉丞初雪cha初雪",
+      "rank": 23,
+      "title": "穆祉丞初雪cha初雪",
+      "topic_id": "231522e52acb1c0ba93d3558bf685a3dc262d3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张元英池昌旭AAA红毯同框#",
+      "rank": 24,
+      "title": "张元英池昌旭AAA红毯同框",
+      "topic_id": "231522d623a6e749a5b3ffdd4e042ea26d941c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "李河民郑慧潾手写信",
+      "rank": 25,
+      "title": "李河民郑慧潾手写信",
+      "topic_id": "2315220fd0a9c49f4fd6fe942f42f5d4de6757"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "时代峰峻高会 违约退款处罚",
+      "rank": 26,
+      "title": "时代峰峻高会 违约退款处罚",
+      "topic_id": "23152295bd81e880b25880e5eb9b33dcc06424"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "仙逆",
+      "rank": 27,
+      "title": "仙逆",
+      "topic_id": "2315226591c0fe39f614e349123bc77d25e9aa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "央视跨年晚会",
+      "rank": 28,
+      "title": "央视跨年晚会",
+      "topic_id": "2315223a8f65778592722aeeddc66ca8e12d82"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鹿晗没有幽门螺旋杆菌#",
+      "rank": 29,
+      "title": "鹿晗没有幽门螺旋杆菌",
+      "topic_id": "2315225c15a46472e7d3af3d0eeb75b939f9fd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇又断层了#",
+      "rank": 30,
+      "title": "田曦薇又断层了",
+      "topic_id": "231522ee184ca3ec85f4d595601a3fd97c87a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#林诗栋蒯曼vs松岛辉空大藤沙月#",
+      "rank": 31,
+      "title": "林诗栋蒯曼vs松岛辉空大藤沙月",
+      "topic_id": "2315228574ba65284d989c289c03b5ff0b7f1e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫给内场工作人员打码#",
+      "rank": 32,
+      "title": "杨紫给内场工作人员打码",
+      "topic_id": "2315221e37b2684dd58a6d89930cae56db3609"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#大帅发AG合照#",
+      "rank": 33,
+      "title": "大帅发AG合照",
+      "topic_id": "231522ea1a2a86051ac69e7758579912df8457"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#时代峰峻如果有异议可以不升级会员#",
+      "rank": 34,
+      "title": "时代峰峻如果有异议可以不升级会员",
+      "topic_id": "231522148d160486ddcee10a23afcc72112831"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张黎郑晓龙对成毅又争又抢#",
+      "rank": 35,
+      "title": "张黎郑晓龙对成毅又争又抢",
+      "topic_id": "2315222fee85c38368c401ba9dbbc14918885f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马航MH370搜寻公司签4.7亿对赌协议#",
+      "rank": 36,
+      "title": "马航MH370搜寻公司签4.7亿对赌协议",
+      "topic_id": "2315224df28953f7b890f84edaff93445d764d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美联储将公布利率决议",
+      "rank": 37,
+      "title": "美联储将公布利率决议",
+      "topic_id": "231522dd474c86f2ba7f041c556754a2304e12"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一个人去KTV怒唱3小时",
+      "rank": 38,
+      "title": "一个人去KTV怒唱3小时",
+      "topic_id": "23152291c6062f7457f68332dfa7abefef2e31"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然给范丞丞滑跪#",
+      "rank": 39,
+      "title": "王楚然给范丞丞滑跪",
+      "topic_id": "2315223aaa0af5abaf9a542dbd60efef49e4ae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "祝姑娘 程浩",
+      "rank": 40,
+      "title": "祝姑娘 程浩",
+      "topic_id": "231522717a00c60512c9a64f12a3d6c31d4fa0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#给袁姗姗接个古装剧本子#",
+      "rank": 41,
+      "title": "给袁姗姗接个古装剧本子",
+      "topic_id": "231522dd8bbd103bd3be107bad7b220e96a0f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "混团决赛国乒阵容悬念",
+      "rank": 42,
+      "title": "混团决赛国乒阵容悬念",
+      "topic_id": "231522548715a9fcb11dd966e46be87fd4e51d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黑MOMO怎么搞到的手写信#",
+      "rank": 43,
+      "title": "黑MOMO怎么搞到的手写信",
+      "topic_id": "231522fc6a96a15fd0a1b35d23e32e8f49d1a6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Selina带儿子公开现身#",
+      "rank": 44,
+      "title": "Selina带儿子公开现身",
+      "topic_id": "231522094862545a6cc252a37e848fc6c8447b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#欧阳靖声援遇袭华人厨师#",
+      "rank": 45,
+      "title": "欧阳靖声援遇袭华人厨师",
+      "topic_id": "231522fb2c70da591114acfbc6a0fc013ccec4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小酒窝在阿那亚上台表演#",
+      "rank": 46,
+      "title": "小酒窝在阿那亚上台表演",
+      "topic_id": "231522fdca94d92a9425c3118ced561dbba6db"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#高铁一等座女子脱鞋翘餐桌板#",
+      "rank": 47,
+      "title": "高铁一等座女子脱鞋翘餐桌板",
+      "topic_id": "23152288904644e9e6e29022171e37a24498d5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#海力士明年将暂停生产24GB内存#",
+      "rank": 48,
+      "title": "海力士明年将暂停生产24GB内存",
+      "topic_id": "231522df72c305aa61337e29c8207b3186dafe"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#科技新一吐槽特斯拉智驾#",
+      "rank": 49,
+      "title": "科技新一吐槽特斯拉智驾",
+      "topic_id": "231522319b106e879e69223bb111fe8264c037"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#北京西北部暴雪#",
+      "rank": 50,
+      "title": "北京西北部暴雪",
+      "topic_id": "231522944afcfd8d35a7a37af8fb686d7f2048"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
