@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-06T18:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "10ecd4ceb9fe419f8d88e5baa3a16316",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-06T18:11:29+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 339,
+    "responses": {
+      "200": 339
+    }
+  },
+  "references": {
+    "attitudes_count": 2908,
+    "comments_count": 2536,
+    "posts": 3167,
+    "reposts_count": 1882,
+    "snapshots": 47,
+    "views_count": 0,
+    "with_account": 3134
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-06T18:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 2,
+    "ai_saved": 47,
+    "ai_unchanged": 2,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#做好新闻报道习近平强调深入实际#",
+      "rank": 1,
+      "title": "做好新闻报道习近平强调深入实际",
+      "topic_id": "231522750713dc546aeaceec60a97ad93869bd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约市长就华人厨师遇袭身亡表态#",
+      "rank": 1,
+      "title": "纽约市长就华人厨师遇袭身亡表态",
+      "topic_id": "2315225c8b234345a71fdfbf582762b0623388"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马航MH370搜寻公司签4.7亿对赌协议#",
+      "rank": 2,
+      "title": "马航MH370搜寻公司签4.7亿对赌协议",
+      "topic_id": "2315224df28953f7b890f84edaff93445d764d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#城市更新迈入全面推进新阶段#",
+      "rank": 3,
+      "title": "城市更新迈入全面推进新阶段",
+      "topic_id": "2315223bbdd1078f897339b5ca416054d2421c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然叫金晨姐#",
+      "rank": 4,
+      "title": "王楚然叫金晨姐",
+      "topic_id": "231522e4cc622bac4bc2b8f651e296c35835ea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝BLG四等一#",
+      "rank": 5,
+      "title": "曝BLG四等一",
+      "topic_id": "231522f960a18f5eff9e551baa870f3f2e327a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫尖叫之夜换了三块浪琴表#",
+      "rank": 6,
+      "title": "杨紫尖叫之夜换了三块浪琴表",
+      "topic_id": "231522e661001cca206c817e9f765b51ea9c32"
+    },
+    {
+      "ai": "unchanged",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约万人上街抗议高喊马姆达尼在哪里#",
+      "rank": 7,
+      "title": "纽约万人上街抗议高喊马姆达尼在哪里",
+      "topic_id": "2315222f69bd860e7642861c3b709f2412fa84"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "北京下雪",
+      "rank": 8,
+      "title": "北京下雪",
+      "topic_id": "2315228a6cb0d4350daddd66d2b6a5d2b3b514"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#官方通报2游客投喂大熊猫#",
+      "rank": 9,
+      "title": "官方通报2游客投喂大熊猫",
+      "topic_id": "231522fb45ba21c79066d0a81898d677452aba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#吉坑隧道起火时另一大巴全员撤离#",
+      "rank": 10,
+      "title": "吉坑隧道起火时另一大巴全员撤离",
+      "topic_id": "231522677441e5eddc85169e1397dc30813de3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖方发布声明#",
+      "rank": 11,
+      "title": "赵丽颖方发布声明",
+      "topic_id": "231522098496f4f1fb85cb46892378421e7acf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "时代峰峻高会 违约退款处罚",
+      "rank": 12,
+      "title": "时代峰峻高会 违约退款处罚",
+      "topic_id": "23152295bd81e880b25880e5eb9b33dcc06424"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇又断层了#",
+      "rank": 13,
+      "title": "田曦薇又断层了",
+      "topic_id": "231522ee184ca3ec85f4d595601a3fd97c87a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女孩退婚未退20万彩礼反诉男方强奸#",
+      "rank": 14,
+      "title": "女孩退婚未退20万彩礼反诉男方强奸",
+      "topic_id": "23152255537a2f943f2eca881e5c7d62b051d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#殴杀华人厨师主犯最高或拘18个月#",
+      "rank": 15,
+      "title": "殴杀华人厨师主犯最高或拘18个月",
+      "topic_id": "231522848e59d4fbb2903dde444f1bc0fff09f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "Lisa怀孕 谣言",
+      "rank": 16,
+      "title": "Lisa怀孕 谣言",
+      "topic_id": "231522fa8e41a75f812a56793e8315d10d71ab"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "短道速滑",
+      "rank": 17,
+      "title": "短道速滑",
+      "topic_id": "231522ce33fa7909f97c3854afab472eebec9b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈妍希晒陈星星首秀#",
+      "rank": 18,
+      "title": "陈妍希晒陈星星首秀",
+      "topic_id": "231522b1801a69fd030b83154c123c0d99ce44"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#海军陆战队帅出屏幕#",
+      "rank": 19,
+      "title": "海军陆战队帅出屏幕",
+      "topic_id": "23152224e17d79d00a760e2529f4c5eb97114b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "2026上海马拉松赛事",
+      "rank": 20,
+      "title": "2026上海马拉松赛事",
+      "topic_id": "23152210d48033b39e87fe697d99cfec90e632"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚回复粉丝#",
+      "rank": 21,
+      "title": "青稚回复粉丝",
+      "topic_id": "23152241e811d240cefdf95857cf09835f6cb1"
+    },
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#公安部原副部长孟庆丰被查#",
+      "rank": 22,
+      "title": "公安部原副部长孟庆丰被查",
+      "topic_id": "23152236969e571c9b6f32e861c48918288304"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈妍希儿子颜值",
+      "rank": 23,
+      "title": "陈妍希儿子颜值",
+      "topic_id": "231522fc9baac3dc8832702a73262814ef35d3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "都说了Excel不要直接拉",
+      "rank": 24,
+      "title": "都说了Excel不要直接拉",
+      "topic_id": "23152247a85c72140d23d981069425615984ec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "你敢信这是AI生成的吗",
+      "rank": 25,
+      "title": "你敢信这是AI生成的吗",
+      "topic_id": "2315229d30c8f01fe94aac3f7ee274581d7ba7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王橹杰点赞朱志鑫",
+      "rank": 26,
+      "title": "王橹杰点赞朱志鑫",
+      "topic_id": "2315228f7cba6e2ecc4657b376c5b3e2096b8c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#许飞才是最大的受害者#",
+      "rank": 27,
+      "title": "许飞才是最大的受害者",
+      "topic_id": "231522a6f67e3a2b9d787d0b4c8e9c0dc7a073"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "自助餐超时顾客请看VCR",
+      "rank": 28,
+      "title": "自助餐超时顾客请看VCR",
+      "topic_id": "2315227f6b433b5f65996b9a4b2c80392bab37"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#惠英红9分42秒金蝉脱壳#",
+      "rank": 29,
+      "title": "惠英红9分42秒金蝉脱壳",
+      "topic_id": "23152287cfdcc761ddd9ea572816cd7671c954"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然你怎么也脱衣服#",
+      "rank": 30,
+      "title": "王楚然你怎么也脱衣服",
+      "topic_id": "231522be939707fca0b2a1f2054563da5f4684"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "BLG运营",
+      "rank": 31,
+      "title": "BLG运营",
+      "topic_id": "231522061fce9ebde42d18700e5633d844769c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚 Wonderland",
+      "rank": 32,
+      "title": "青稚 Wonderland",
+      "topic_id": "231522c7d7081b82bba496ee0773cc3aade415"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#巴旦木公主回应奉子成婚#",
+      "rank": 33,
+      "title": "巴旦木公主回应奉子成婚",
+      "topic_id": "231522b5a4c85e7f1b3e4b295de1a7b0006c3c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#那块墓碑成了她来过的唯一证据#",
+      "rank": 34,
+      "title": "那块墓碑成了她来过的唯一证据",
+      "topic_id": "231522f2daae8075ce664af0a468263fc14080"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浙江省考",
+      "rank": 35,
+      "title": "浙江省考",
+      "topic_id": "231522ac86a44889f65c27b2a8e602f82b3b80"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "香港男子广州酒店怒斥前台",
+      "rank": 36,
+      "title": "香港男子广州酒店怒斥前台",
+      "topic_id": "231522834034bf8927426fb6381a8081971c25"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约市长回应华人厨师被殴身亡#",
+      "rank": 37,
+      "title": "纽约市长回应华人厨师被殴身亡",
+      "topic_id": "231522c9035cb09bdc5598c097387a4eb65a05"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "江苏申论",
+      "rank": 38,
+      "title": "江苏申论",
+      "topic_id": "23152269427a9d437d07311342506e33e87ce9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "四川省考申论",
+      "rank": 39,
+      "title": "四川省考申论",
+      "topic_id": "231522993ef00004577d3632f9ffd1b5db446e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一个人去KTV怒唱3小时",
+      "rank": 40,
+      "title": "一个人去KTV怒唱3小时",
+      "topic_id": "23152291c6062f7457f68332dfa7abefef2e31"
+    },
+    {
+      "ai": "unchanged",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#欧阳靖声援遇袭华人厨师#",
+      "rank": 41,
+      "title": "欧阳靖声援遇袭华人厨师",
+      "topic_id": "231522fb2c70da591114acfbc6a0fc013ccec4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#北京西北部暴雪#",
+      "rank": 42,
+      "title": "北京西北部暴雪",
+      "topic_id": "231522944afcfd8d35a7a37af8fb686d7f2048"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浙江申论",
+      "rank": 43,
+      "title": "浙江申论",
+      "topic_id": "2315227080573d50aad1262d62f3dd7833d68b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马斯克表态支持华人的命也是命#",
+      "rank": 44,
+      "title": "马斯克表态支持华人的命也是命",
+      "topic_id": "23152231fb9e2db2421cdb9c52e72a15be21ce"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜数据#",
+      "rank": 45,
+      "title": "尖叫之夜数据",
+      "topic_id": "231522344642ad42f7419d2164c084e0325b4e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "留学生寄来和去世狗狗超像的礼物",
+      "rank": 46,
+      "title": "留学生寄来和去世狗狗超像的礼物",
+      "topic_id": "231522d374af966920a90f14e28968baf91d46"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#年轻人开店取名没轻没重的#",
+      "rank": 47,
+      "title": "年轻人开店取名没轻没重的",
+      "topic_id": "23152253ead20aa6ef7d746295eeb18cf0926a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王安宇王一博张凌赫微指前三#",
+      "rank": 48,
+      "title": "王安宇王一博张凌赫微指前三",
+      "topic_id": "2315226a5f7e91b7a68e401f80ed40ee8bb081"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "AAA",
+      "rank": 49,
+      "title": "AAA",
+      "topic_id": "23152247bce5c74f589f4867dbd57e9ca9f808"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "发现手机的开发真的没有瓶颈期",
+      "rank": 50,
+      "title": "发现手机的开发真的没有瓶颈期",
+      "topic_id": "23152262aeeaa261010df0635256c8d09509fe"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
