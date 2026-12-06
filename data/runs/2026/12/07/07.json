@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-07T07:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "0b42aaf7847c401faeb5f33a16899c48",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-07T07:12:13+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 360,
+    "responses": {
+      "200": 360
+    }
+  },
+  "references": {
+    "attitudes_count": 3073,
+    "comments_count": 2697,
+    "posts": 3357,
+    "reposts_count": 2056,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3340
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-07T07:00:07+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民文艺为人民#",
+      "rank": 1,
+      "title": "人民文艺为人民",
+      "topic_id": "231522e7f315cb3222785c2b61af6091121d06"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赘婿出冠名权娶上亿千金",
+      "rank": 1,
+      "title": "赘婿出冠名权娶上亿千金",
+      "topic_id": "23152203947c9017b460f0602e1b0a71edcd55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎把张本美和打到快哭了",
+      "rank": 2,
+      "title": "孙颖莎把张本美和打到快哭了",
+      "topic_id": "231522760e6928c0fb4067868feb4bbbced5b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#探访海南热带雨林国家公园#",
+      "rank": 3,
+      "title": "探访海南热带雨林国家公园",
+      "topic_id": "231522fe3790850220cace7d939d99212f02c3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇李一桐真的回不去了吗#",
+      "rank": 4,
+      "title": "田曦薇李一桐真的回不去了吗",
+      "topic_id": "231522a01094625749a65909d532aa2bcb9f99"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#12岁男孩踩死华人厨师最多只关18个月#",
+      "rank": 5,
+      "title": "12岁男孩踩死华人厨师最多只关18个月",
+      "topic_id": "23152222d52957493c72eb4ea810a60b36f5c5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴致歉#",
+      "rank": 6,
+      "title": "浪琴致歉",
+      "topic_id": "231522b7aa45e4a0ba738738a0bc47bac4a85d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝吃播邓炫疯假吃#",
+      "rank": 7,
+      "title": "曝吃播邓炫疯假吃",
+      "topic_id": "231522ebc4cbea6dc10c41d4244039271ed0e9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴未官宣杨紫代言",
+      "rank": 8,
+      "title": "浪琴未官宣杨紫代言",
+      "topic_id": "231522383d4ec4c0682e92461c5b707a6c9966"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#北京积雪厚到盖住实拍相机#",
+      "rank": 9,
+      "title": "北京积雪厚到盖住实拍相机",
+      "topic_id": "231522bc3e0d83fd243c6a5397d979978d35d0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国乒混团夺冠与五星红旗合影#",
+      "rank": 10,
+      "title": "国乒混团夺冠与五星红旗合影",
+      "topic_id": "23152233d7c8db212d102f12843ecbbd44f77d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陆毅女儿长相酷似张家齐#",
+      "rank": 11,
+      "title": "陆毅女儿长相酷似张家齐",
+      "topic_id": "2315221c5fa983cb2af577457cbd8bba36e687"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#米粒影业宣布倒闭#",
+      "rank": 12,
+      "title": "米粒影业宣布倒闭",
+      "topic_id": "231522b63e173776b08ea5b6e72a43323e6b1e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王楚钦赛后感谢混双队友",
+      "rank": 13,
+      "title": "王楚钦赛后感谢混双队友",
+      "topic_id": "2315224092be7259c8a7376153e88a854b5d17"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王楚钦vs张本智和",
+      "rank": 14,
+      "title": "王楚钦vs张本智和",
+      "topic_id": "23152299609efc5a0a6fa47adedba3febe8763"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国产旗舰总和不及iPhone18",
+      "rank": 15,
+      "title": "国产旗舰总和不及iPhone18",
+      "topic_id": "2315229782da422f3ffdad5d42f9fa8b147fc4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国乒8比1日本夺冠",
+      "rank": 16,
+      "title": "国乒8比1日本夺冠",
+      "topic_id": "2315222ec2fcc0573f63d3049d86db67203ff4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎挨个和陪练击掌#",
+      "rank": 17,
+      "title": "孙颖莎挨个和陪练击掌",
+      "topic_id": "231522f7c862106b05aa471f2c68b6e0e58e62"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎说没想到能这样赢日本#",
+      "rank": 18,
+      "title": "孙颖莎说没想到能这样赢日本",
+      "topic_id": "23152299e63b5055c0033dc3e4c2edca382d84"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国乒混团颁奖仪式",
+      "rank": 19,
+      "title": "国乒混团颁奖仪式",
+      "topic_id": "231522efa43b4bcce9f2361fee0f88124995fe"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国家电网考试",
+      "rank": 20,
+      "title": "国家电网考试",
+      "topic_id": "231522250e2a05a60dea84bbf855070af4022d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "男的不是不爱吃是没吃过",
+      "rank": 21,
+      "title": "男的不是不爱吃是没吃过",
+      "topic_id": "23152241f610f1f43b00f4e6941766bdeabc02"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小猫脚受伤看病被大狗插队",
+      "rank": 22,
+      "title": "小猫脚受伤看病被大狗插队",
+      "topic_id": "2315220531f612f7a4e3c0b627ac62474d950c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎 混团世界杯",
+      "rank": 23,
+      "title": "孙颖莎 混团世界杯",
+      "topic_id": "2315225514868cfaf907d8b52cfec3ba6c11d6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "吴宜泽vs特鲁姆普",
+      "rank": 24,
+      "title": "吴宜泽vs特鲁姆普",
+      "topic_id": "2315225495f88c5e0b5f3dd4ea7da91ea7f0cf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "闺蜜八年不吃辣新男友做到了",
+      "rank": 25,
+      "title": "闺蜜八年不吃辣新男友做到了",
+      "topic_id": "231522b9ef9499686ecb162c62f9688a76c4df"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚一个人都能进#",
+      "rank": 26,
+      "title": "青稚一个人都能进",
+      "topic_id": "23152291a3c2002869c49e792c88aaa5edff5b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "韩媒批张本智和呐喊干扰申裕斌",
+      "rank": 27,
+      "title": "韩媒批张本智和呐喊干扰申裕斌",
+      "topic_id": "231522924101699ac6d4403332bfda4fa864d0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "女方父亲称彩礼已花完",
+      "rank": 28,
+      "title": "女方父亲称彩礼已花完",
+      "topic_id": "23152226a59236b410ffc59fb2fd16f5ece183"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国乒混团世界杯决赛#",
+      "rank": 29,
+      "title": "国乒混团世界杯决赛",
+      "topic_id": "2315221f183d5eeac0a60a957f9d9e5455721e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘宇宁任贤齐合唱花太香#",
+      "rank": 30,
+      "title": "刘宇宁任贤齐合唱花太香",
+      "topic_id": "231522b2fcade4d814c029674fafee0eebadcb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk点赞粉丝#",
+      "rank": 31,
+      "title": "Suk点赞粉丝",
+      "topic_id": "23152228c4274d5c79e75c3b76d52110d9f4b8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普嘲笑伊朗总统穿棉衣办公#",
+      "rank": 32,
+      "title": "特朗普嘲笑伊朗总统穿棉衣办公",
+      "topic_id": "231522b76aa41102f0a91dbbba75331f1fade0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝柳河岚jayjay通话记录#",
+      "rank": 33,
+      "title": "曝柳河岚jayjay通话记录",
+      "topic_id": "231522cf5cd30f3999f328e2769d9407bac46a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝Homme好像要来LPL#",
+      "rank": 34,
+      "title": "曝Homme好像要来LPL",
+      "topic_id": "231522b06ba4e3162ebc59d5cfaffb937f835d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#徐冬冬现状#",
+      "rank": 35,
+      "title": "徐冬冬现状",
+      "topic_id": "23152211fbe9c34111249ab30d2d30f48ab1b0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "舍友以为椰子就是椰奶味",
+      "rank": 36,
+      "title": "舍友以为椰子就是椰奶味",
+      "topic_id": "2315226cded31871460d81bc1ad60593cf3b4c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "被理发师贴嘴唇卡里还有九百块",
+      "rank": 37,
+      "title": "被理发师贴嘴唇卡里还有九百块",
+      "topic_id": "231522da64ad6f25a1ad97ae75aa15d9408589"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#热刺vs阿森纳#",
+      "rank": 38,
+      "title": "热刺vs阿森纳",
+      "topic_id": "231522ec5773aa23115f30c0d49518be9a9dd7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "高迪 大美",
+      "rank": 39,
+      "title": "高迪 大美",
+      "topic_id": "231522ffe883a38946ab147f6afefb0887ecf5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "手机外放把情侣逼分房睡",
+      "rank": 40,
+      "title": "手机外放把情侣逼分房睡",
+      "topic_id": "23152249f21c1972e80e9bebfa7aaf0790046f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "成都混合团体世界杯",
+      "rank": 41,
+      "title": "成都混合团体世界杯",
+      "topic_id": "23152224944ee3a2d2d8cde140e3dad139331f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战去交通茶馆拓印#",
+      "rank": 42,
+      "title": "肖战去交通茶馆拓印",
+      "topic_id": "2315228d64e8bfbdb1f7c8f8bb9f7c29918f0a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴致歉不能只停留在口头安抚#",
+      "rank": 43,
+      "title": "浪琴致歉不能只停留在口头安抚",
+      "topic_id": "23152239007723c7d8eee2796401a983af3df0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约华人集会声援遇害厨师",
+      "rank": 44,
+      "title": "纽约华人集会声援遇害厨师",
+      "topic_id": "231522ba41b03f93e2c97a33c6bb5a18cd8b54"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎对张本美和三连零封",
+      "rank": 45,
+      "title": "孙颖莎对张本美和三连零封",
+      "topic_id": "231522be8e8a257a52963d4b0c795184273077"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赵丽颖粉丝不买账浪琴道歉",
+      "rank": 46,
+      "title": "赵丽颖粉丝不买账浪琴道歉",
+      "topic_id": "231522e759248ca98cb0a991e05834159e0595"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张极瘦得能看见肋骨了#",
+      "rank": 47,
+      "title": "张极瘦得能看见肋骨了",
+      "topic_id": "2315221da03e364af01873fc030c763d6cac55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "PEL",
+      "rank": 48,
+      "title": "PEL",
+      "topic_id": "231522d8e971e22ddbcbc5c7f08dbec5b0ce0d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "F1",
+      "rank": 49,
+      "title": "F1",
+      "topic_id": "231522bd19836ddb62c11c55ab251ccaca5645"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#吴宣仪的脸肿么了#",
+      "rank": 50,
+      "title": "吴宣仪的脸肿么了",
+      "topic_id": "23152234209660181f7a82df8fbe2ae263c6dd"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
