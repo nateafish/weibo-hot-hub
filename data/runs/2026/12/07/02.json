@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-07T02:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "7c70bc98a8224444875c4db0365accc2",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-07T02:12:14+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 361,
+    "responses": {
+      "200": 361
+    }
+  },
+  "references": {
+    "attitudes_count": 3053,
+    "comments_count": 2748,
+    "posts": 3428,
+    "reposts_count": 1811,
+    "snapshots": 49,
+    "views_count": 0,
+    "with_account": 3398
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-07T02:00:07+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民文艺为人民#",
+      "rank": 1,
+      "title": "人民文艺为人民",
+      "topic_id": "231522e7f315cb3222785c2b61af6091121d06"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赘婿出冠名权娶上亿千金",
+      "rank": 1,
+      "title": "赘婿出冠名权娶上亿千金",
+      "topic_id": "23152203947c9017b460f0602e1b0a71edcd55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#12岁男孩踩死华人厨师最多只关18个月#",
+      "rank": 2,
+      "title": "12岁男孩踩死华人厨师最多只关18个月",
+      "topic_id": "23152222d52957493c72eb4ea810a60b36f5c5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#我国为重复使用火箭设立标准体系#",
+      "rank": 3,
+      "title": "我国为重复使用火箭设立标准体系",
+      "topic_id": "2315225e746065c9cdfb98909a8dc92e93db28"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇李一桐真的回不去了吗#",
+      "rank": 4,
+      "title": "田曦薇李一桐真的回不去了吗",
+      "topic_id": "231522a01094625749a65909d532aa2bcb9f99"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk涨粉#",
+      "rank": 5,
+      "title": "suk涨粉",
+      "topic_id": "2315228830b3d533df8f1d331b742eb501cf88"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴致歉#",
+      "rank": 6,
+      "title": "浪琴致歉",
+      "topic_id": "231522b7aa45e4a0ba738738a0bc47bac4a85d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝吃播邓炫疯假吃#",
+      "rank": 7,
+      "title": "曝吃播邓炫疯假吃",
+      "topic_id": "231522ebc4cbea6dc10c41d4244039271ed0e9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陆毅女儿长相酷似张家齐#",
+      "rank": 8,
+      "title": "陆毅女儿长相酷似张家齐",
+      "topic_id": "2315221c5fa983cb2af577457cbd8bba36e687"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎把张本美和打到快哭了",
+      "rank": 9,
+      "title": "孙颖莎把张本美和打到快哭了",
+      "topic_id": "231522760e6928c0fb4067868feb4bbbced5b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赵丽颖粉丝不买账浪琴道歉",
+      "rank": 10,
+      "title": "赵丽颖粉丝不买账浪琴道歉",
+      "topic_id": "231522e759248ca98cb0a991e05834159e0595"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚回复粉丝引争议",
+      "rank": 11,
+      "title": "青稚回复粉丝引争议",
+      "topic_id": "231522a988a372c93df595c6a91c7cdb52f947"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "高迪 大美",
+      "rank": 12,
+      "title": "高迪 大美",
+      "topic_id": "231522ffe883a38946ab147f6afefb0887ecf5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝柳河岚jayjay通话记录#",
+      "rank": 13,
+      "title": "曝柳河岚jayjay通话记录",
+      "topic_id": "231522cf5cd30f3999f328e2769d9407bac46a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国家电网考试",
+      "rank": 14,
+      "title": "国家电网考试",
+      "topic_id": "231522250e2a05a60dea84bbf855070af4022d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#英超公布曼城违规完整裁决#",
+      "rank": 15,
+      "title": "英超公布曼城违规完整裁决",
+      "topic_id": "231522d37905fa4d3956bc8e99bfe83de75d0b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "被理发师贴嘴唇卡里还有九百块",
+      "rank": 16,
+      "title": "被理发师贴嘴唇卡里还有九百块",
+      "topic_id": "231522da64ad6f25a1ad97ae75aa15d9408589"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯原话被层层加码#",
+      "rank": 17,
+      "title": "白小纯原话被层层加码",
+      "topic_id": "2315222c098b3f3305673060b0001ae859e37c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#jayjay李河民粉丝现状#",
+      "rank": 18,
+      "title": "jayjay李河民粉丝现状",
+      "topic_id": "231522091fce64249490c60d28ef0abd9dd7a4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国乒混团夺冠与五星红旗合影#",
+      "rank": 19,
+      "title": "国乒混团夺冠与五星红旗合影",
+      "topic_id": "23152233d7c8db212d102f12843ecbbd44f77d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王楚钦vs张本智和",
+      "rank": 20,
+      "title": "王楚钦vs张本智和",
+      "topic_id": "23152299609efc5a0a6fa47adedba3febe8763"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "男的不是不爱吃是没吃过",
+      "rank": 21,
+      "title": "男的不是不爱吃是没吃过",
+      "topic_id": "23152241f610f1f43b00f4e6941766bdeabc02"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫白鹿好浓的be宿命感#",
+      "rank": 22,
+      "title": "张凌赫白鹿好浓的be宿命感",
+      "topic_id": "231522b6872adff6663a5b8e0066ed39a845d9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现在就出发4热度新高#",
+      "rank": 23,
+      "title": "现在就出发4热度新高",
+      "topic_id": "231522163d40a7f77d6fb9b879193ee0a9e8bc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴未官宣杨紫代言",
+      "rank": 24,
+      "title": "浪琴未官宣杨紫代言",
+      "topic_id": "231522383d4ec4c0682e92461c5b707a6c9966"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王楚钦赛后感谢混双队友",
+      "rank": 25,
+      "title": "王楚钦赛后感谢混双队友",
+      "topic_id": "2315224092be7259c8a7376153e88a854b5d17"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#郭京飞下沉口碑#",
+      "rank": 26,
+      "title": "郭京飞下沉口碑",
+      "topic_id": "2315227992999dbadbaca2d1e3f3cb27aa5543"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "女方父亲称彩礼已花完",
+      "rank": 27,
+      "title": "女方父亲称彩礼已花完",
+      "topic_id": "23152226a59236b410ffc59fb2fd16f5ece183"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "手机外放把情侣逼分房睡",
+      "rank": 28,
+      "title": "手机外放把情侣逼分房睡",
+      "topic_id": "23152249f21c1972e80e9bebfa7aaf0790046f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎挨个和陪练击掌#",
+      "rank": 29,
+      "title": "孙颖莎挨个和陪练击掌",
+      "topic_id": "231522f7c862106b05aa471f2c68b6e0e58e62"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战去交通茶馆拓印#",
+      "rank": 30,
+      "title": "肖战去交通茶馆拓印",
+      "topic_id": "2315228d64e8bfbdb1f7c8f8bb9f7c29918f0a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk点赞粉丝#",
+      "rank": 31,
+      "title": "Suk点赞粉丝",
+      "topic_id": "23152228c4274d5c79e75c3b76d52110d9f4b8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张极瘦得能看见肋骨了#",
+      "rank": 32,
+      "title": "张极瘦得能看见肋骨了",
+      "topic_id": "2315221da03e364af01873fc030c763d6cac55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约华人集会声援遇害厨师",
+      "rank": 33,
+      "title": "纽约华人集会声援遇害厨师",
+      "topic_id": "231522ba41b03f93e2c97a33c6bb5a18cd8b54"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "闺蜜八年不吃辣新男友做到了",
+      "rank": 34,
+      "title": "闺蜜八年不吃辣新男友做到了",
+      "topic_id": "231522b9ef9499686ecb162c62f9688a76c4df"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙燕姿收官站唱遇见哭了#",
+      "rank": 35,
+      "title": "孙燕姿收官站唱遇见哭了",
+      "topic_id": "231522c3627c18bb23e49c866ca8f3b2bc9a9b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#伞兵杯总冠军#",
+      "rank": 36,
+      "title": "伞兵杯总冠军",
+      "topic_id": "231522f4a8ac2fca66bd5da0354b59434c6db5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "WBG躺进胜者组",
+      "rank": 37,
+      "title": "WBG躺进胜者组",
+      "topic_id": "2315221eac1e09d3881265cc2ada4a0fe8874c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "吴宜泽vs特鲁姆普",
+      "rank": 38,
+      "title": "吴宜泽vs特鲁姆普",
+      "topic_id": "2315225495f88c5e0b5f3dd4ea7da91ea7f0cf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "无限暖暖",
+      "rank": 39,
+      "title": "无限暖暖",
+      "topic_id": "231522810ce5bc984ddc1f971c5ecbe9e77399"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#徐冬冬称明年退出演员行业#",
+      "rank": 40,
+      "title": "徐冬冬称明年退出演员行业",
+      "topic_id": "23152210669bae217cfe3e1048b0387e5a102b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#毕尔巴鄂竞技vs皇马#",
+      "rank": 41,
+      "title": "毕尔巴鄂竞技vs皇马",
+      "topic_id": "2315227ea9a1521928edb6f1d84e0dea6d19e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小猫脚受伤看病被大狗插队",
+      "rank": 42,
+      "title": "小猫脚受伤看病被大狗插队",
+      "topic_id": "2315220531f612f7a4e3c0b627ac62474d950c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "PEL",
+      "rank": 43,
+      "title": "PEL",
+      "topic_id": "231522d8e971e22ddbcbc5c7f08dbec5b0ce0d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝LGD四等一#",
+      "rank": 44,
+      "title": "曝LGD四等一",
+      "topic_id": "231522ad14bd561aa921fd810d4e7da97bae89"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "足协杯决赛",
+      "rank": 45,
+      "title": "足协杯决赛",
+      "topic_id": "231522f285789d9d3a7bd9b0a2f83f547715c8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎 混团世界杯",
+      "rank": 46,
+      "title": "孙颖莎 混团世界杯",
+      "topic_id": "2315225514868cfaf907d8b52cfec3ba6c11d6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张元英反应好快#",
+      "rank": 47,
+      "title": "张元英反应好快",
+      "topic_id": "231522a69f2be6c88a34f55420e78056fa4bdf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#120斤女生挂号减重被医生劝返#",
+      "rank": 48,
+      "title": "120斤女生挂号减重被医生劝返",
+      "topic_id": "2315229bb6de93e7357c99cd0680339db429f6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚一个人都能进#",
+      "rank": 49,
+      "title": "青稚一个人都能进",
+      "topic_id": "23152291a3c2002869c49e792c88aaa5edff5b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#狼队全员化身福瑞跳舞#",
+      "rank": 50,
+      "title": "狼队全员化身福瑞跳舞",
+      "topic_id": "23152226119632ac0c967e4bca42e8fada06bf"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
