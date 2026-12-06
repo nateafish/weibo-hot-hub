@@ -1,0 +1,519 @@
+{
+  "captured_at": "2026-12-06T12:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "32a1c877f4e54361a23618847ba46e85",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-06T12:11:03+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 326,
+    "responses": {
+      "200": 326
+    }
+  },
+  "references": {
+    "attitudes_count": 2732,
+    "comments_count": 2376,
+    "posts": 3030,
+    "reposts_count": 1525,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3024
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-06T12:00:06+08:00",
+  "status": "degraded",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 50,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#良法善治#",
+      "rank": 1,
+      "title": "良法善治",
+      "topic_id": "231522696d1bae63f5701f97fec066475e7b0a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "省考",
+      "rank": 1,
+      "title": "省考",
+      "topic_id": "231522800ccd6032bd1c8b482f8281b74bef24"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "山东省考",
+      "rank": 2,
+      "title": "山东省考",
+      "topic_id": "231522ca18df878e4491036eb48f8808847a1d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国深空探测新突破#",
+      "rank": 3,
+      "title": "中国深空探测新突破",
+      "topic_id": "2315228d41a2231f4501d27c6cb72d41cc5fa5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫跑过去和田曦薇合影#",
+      "rank": 4,
+      "title": "张凌赫跑过去和田曦薇合影",
+      "topic_id": "23152211dd25c05c22a91c6d508316873d5ac3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马航MH370今日重启搜寻#",
+      "rank": 5,
+      "title": "马航MH370今日重启搜寻",
+      "topic_id": "2315225b2f46486be26aa3cc1d27915d029b6a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "江苏省考 写不完",
+      "rank": 6,
+      "title": "江苏省考 写不完",
+      "topic_id": "23152229627d405a156a96d83bb60d08ce93d4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浙江省考图推 难",
+      "rank": 7,
+      "title": "浙江省考图推 难",
+      "topic_id": "231522595de6d322247008488506e99680e17f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#检察官称遭袭身亡华人厨师是自卫#",
+      "rank": 8,
+      "title": "检察官称遭袭身亡华人厨师是自卫",
+      "topic_id": "23152251f7488e2ee03d8f4c24fac2900ec520"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白鹿张凌赫内场擦身而过#",
+      "rank": 9,
+      "title": "白鹿张凌赫内场擦身而过",
+      "topic_id": "231522aec235051eded6628144011130eef0ef"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "花6.4万买FSD至今用不了",
+      "rank": 10,
+      "title": "花6.4万买FSD至今用不了",
+      "topic_id": "23152294cb3773c757cd330cf3239eaf24e135"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "郑州姑娘捐髓请假谎称生理期",
+      "rank": 11,
+      "title": "郑州姑娘捐髓请假谎称生理期",
+      "topic_id": "231522907380ef3a5e0ef546c4c03105d49163"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝江疏影结婚了#",
+      "rank": 12,
+      "title": "曝江疏影结婚了",
+      "topic_id": "231522d47c340704a9e6f17785f280bc7d003d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴柜姐回复前代言人言论#",
+      "rank": 13,
+      "title": "浪琴柜姐回复前代言人言论",
+      "topic_id": "231522ebbfe24857ad149f49e54478067cc3a9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王橹杰点赞朱志鑫",
+      "rank": 14,
+      "title": "王橹杰点赞朱志鑫",
+      "topic_id": "2315228f7cba6e2ecc4657b376c5b3e2096b8c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "failed",
+      "metrics_error": "TopicIdentityMissing",
+      "posts": "windows",
+      "query": "纽约声援梁杰才游行现场对峙",
+      "rank": 15,
+      "title": "纽约声援梁杰才游行现场对峙",
+      "topic_id": "query-573fd927b20a8c76665c",
+      "topic_id_source": "query"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特朗普顺走台积电金铲",
+      "rank": 16,
+      "title": "特朗普顺走台积电金铲",
+      "topic_id": "23152203273f811680bf4e520f2313e124f780"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田曦薇李一桐 女推踢李一桐",
+      "rank": 17,
+      "title": "田曦薇李一桐 女推踢李一桐",
+      "topic_id": "2315222dbf465a1cd30062c2537a78d11069fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "周文强被刑拘",
+      "rank": 18,
+      "title": "周文强被刑拘",
+      "topic_id": "2315221bb6b46425c5d76f196cdd59f60871c7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#花羊绒的钱买了聚酯纤维#",
+      "rank": 19,
+      "title": "花羊绒的钱买了聚酯纤维",
+      "topic_id": "231522904a0c9ce9a75f3aa31aef41e5a4f21f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#阿Sa提议拉黑阿娇上后会友期#",
+      "rank": 20,
+      "title": "阿Sa提议拉黑阿娇上后会友期",
+      "topic_id": "2315229d3a9609b0d02341113ec23ca64a70ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk回应白小纯青稚关系争议#",
+      "rank": 21,
+      "title": "Suk回应白小纯青稚关系争议",
+      "topic_id": "2315224e95b9fab9fc6b801f94120b7e01cab0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜提到虞书欣台下表情#",
+      "rank": 22,
+      "title": "尖叫之夜提到虞书欣台下表情",
+      "topic_id": "231522cec22eb1d8aafd4b3291b313f77772f9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "唐嫣 梦想中的43岁",
+      "rank": 23,
+      "title": "唐嫣 梦想中的43岁",
+      "topic_id": "231522ea64d6171b42f390acc4b1b2e016fb82"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然一对视沈腾就失去表情管理#",
+      "rank": 24,
+      "title": "王楚然一对视沈腾就失去表情管理",
+      "topic_id": "2315223767df6331ca5fde8d69fb288bcd9a6e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "60万房贷钱炒币全爆仓",
+      "rank": 25,
+      "title": "60万房贷钱炒币全爆仓",
+      "topic_id": "231522c93b801f5e51408dc60c5b96c520b5dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚眼泪拌饭#",
+      "rank": 26,
+      "title": "青稚眼泪拌饭",
+      "topic_id": "23152263a07025f5ddb0b75a95611611e60ebb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "厉娜称许飞上台前说攻击性的话",
+      "rank": 27,
+      "title": "厉娜称许飞上台前说攻击性的话",
+      "topic_id": "231522e9f49307abc000cce5de98a92d7a296a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫看胡歌眼神#",
+      "rank": 28,
+      "title": "杨紫看胡歌眼神",
+      "topic_id": "231522dbf9a3c6d1f09c904dcb521610f365fa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "上海马拉松",
+      "rank": 29,
+      "title": "上海马拉松",
+      "topic_id": "23152299bc8dc348c6db1b0573ce61d0608b7a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈腾站起来帮成毅解围#",
+      "rank": 30,
+      "title": "沈腾站起来帮成毅解围",
+      "topic_id": "23152263e59901c5b7e5bb88a8b0648512d6da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苹果糖到底怎么火的#",
+      "rank": 31,
+      "title": "苹果糖到底怎么火的",
+      "topic_id": "23152299420e8bc12068774889efdace0dbc7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "跟妈妈同住一个月听见衰老",
+      "rank": 32,
+      "title": "跟妈妈同住一个月听见衰老",
+      "topic_id": "231522167da5ba399981199d3210559d973575"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "一个苹果糖拯救了薛记",
+      "rank": 33,
+      "title": "一个苹果糖拯救了薛记",
+      "topic_id": "231522cc5d118950a91122c13ab0cc6cdb3e5b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫听到年度演员的反应",
+      "rank": 34,
+      "title": "杨紫听到年度演员的反应",
+      "topic_id": "23152276f9a4ee464df166f086db5b3bb25fec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陆毅女儿出道首秀#",
+      "rank": 35,
+      "title": "陆毅女儿出道首秀",
+      "topic_id": "2315228ba5d718c7b9f86bf68cadba21227f7f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "北京菜价都进入几毛时代了",
+      "rank": 36,
+      "title": "北京菜价都进入几毛时代了",
+      "topic_id": "2315220304a838b7c49d6df1eecaff1cf64c0f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#近期多位成功学大师集体坍塌#",
+      "rank": 37,
+      "title": "近期多位成功学大师集体坍塌",
+      "topic_id": "231522ba32672c4d06ca9e36a0726a7c75511d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美国华人枪友会持枪和平游行",
+      "rank": 38,
+      "title": "美国华人枪友会持枪和平游行",
+      "topic_id": "2315223870fba318bef0fe85ebac0a86fc61c7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战不参加单视频平台活动好几年了#",
+      "rank": 39,
+      "title": "肖战不参加单视频平台活动好几年了",
+      "topic_id": "2315228ce39bcbf6dfa27ff871439ecf61b694"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈阳最帅保洁大叔入职4A级景区#",
+      "rank": 40,
+      "title": "沈阳最帅保洁大叔入职4A级景区",
+      "topic_id": "2315222ecca21959f65f96fa26d82d53bf155b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#性商教母被封财商教父被抓#",
+      "rank": 41,
+      "title": "性商教母被封财商教父被抓",
+      "topic_id": "2315220e410574ae3e100649eac8bd74bba0c2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#安东尼奥出任U21国足主帅#",
+      "rank": 42,
+      "title": "安东尼奥出任U21国足主帅",
+      "topic_id": "231522786e75011539aaf4264548c11adb694a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "OpenAI Anthropic",
+      "rank": 43,
+      "title": "OpenAI Anthropic",
+      "topic_id": "231522b5f8886a83d11aeaf3085b6441a9347c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "薛之谦左耳几乎听不到声音",
+      "rank": 44,
+      "title": "薛之谦左耳几乎听不到声音",
+      "topic_id": "2315227a1dcd4d65cf184ab8cc38a8b425e7b1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝iPhoneDuo销量约49.91万#",
+      "rank": 45,
+      "title": "曝iPhoneDuo销量约49.91万",
+      "topic_id": "2315227bade1c725dcb613ad9a54d246bd607c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赵丽颖浪琴大使九年",
+      "rank": 46,
+      "title": "赵丽颖浪琴大使九年",
+      "topic_id": "231522a7159ec07aad8b35906c97e3122345ea"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#江疏影唯一公开承认过的恋情#",
+      "rank": 47,
+      "title": "江疏影唯一公开承认过的恋情",
+      "topic_id": "231522f2b65b1c2f6586f0f4eca846f0ba3f9f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "天津市考 比国考难",
+      "rank": 48,
+      "title": "天津市考 比国考难",
+      "topic_id": "231522224b8b729f834515048e0a68777b2df6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "hi6 至上励合",
+      "rank": 49,
+      "title": "hi6 至上励合",
+      "topic_id": "2315223c1847bd875fbae6805fffb2675f212e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#蒙淇淇谈爱奇艺把年度剧王颁给逐玉#",
+      "rank": 50,
+      "title": "蒙淇淇谈爱奇艺把年度剧王颁给逐玉",
+      "topic_id": "231522997e28ca426e34665ad22d48ebf2165d"
+    }
+  ],
+  "validation": {
+    "failed": [
+      "metrics=98%"
+    ],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 0.9803921568627451,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
