@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-06T09:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "670b3f4aebff492eb083c8564aadc678",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-06T09:10:08+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 299,
+    "responses": {
+      "200": 299
+    }
+  },
+  "references": {
+    "attitudes_count": 2446,
+    "comments_count": 2098,
+    "posts": 2786,
+    "reposts_count": 1442,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2767
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-06T09:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#从张居正法之必行看总书记用典考量#",
+      "rank": 1,
+      "title": "从张居正法之必行看总书记用典考量",
+      "topic_id": "231522b54b8fb3c5753a6ca54e9307bf77246c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Anthropic和OpenAI罕见联合声明#",
+      "rank": 1,
+      "title": "Anthropic和OpenAI罕见联合声明",
+      "topic_id": "23152249612805da9e999f941bb409e419b4cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#近期多位成功学大师集体坍塌#",
+      "rank": 2,
+      "title": "近期多位成功学大师集体坍塌",
+      "topic_id": "231522ba32672c4d06ca9e36a0726a7c75511d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#天问二号首次成功开展小行星采样#",
+      "rank": 3,
+      "title": "天问二号首次成功开展小行星采样",
+      "topic_id": "231522643403830fc6f7c0b70d795f997f0a7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张凌赫点头回应田曦薇公主礼#",
+      "rank": 4,
+      "title": "张凌赫点头回应田曦薇公主礼",
+      "topic_id": "231522fb9d3bda2e07e8e2c5a16cef1437e325"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "跟妈妈同住一个月听见衰老",
+      "rank": 5,
+      "title": "跟妈妈同住一个月听见衰老",
+      "topic_id": "231522167da5ba399981199d3210559d973575"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈腾站起来帮成毅解围#",
+      "rank": 6,
+      "title": "沈腾站起来帮成毅解围",
+      "topic_id": "23152263e59901c5b7e5bb88a8b0648512d6da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#又有3550枚BTC被激活#",
+      "rank": 7,
+      "title": "又有3550枚BTC被激活",
+      "topic_id": "2315221885eaac976db6cccf9af0154cca4a6b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#南天门计划一战机原地垂直起飞#",
+      "rank": 8,
+      "title": "南天门计划一战机原地垂直起飞",
+      "topic_id": "23152240583533651ae4778ff82e3934296df1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#家里恶臭瘦十几斤竟因楼上私改管道#",
+      "rank": 9,
+      "title": "家里恶臭瘦十几斤竟因楼上私改管道",
+      "topic_id": "231522ac098f1a1f04f227a664276a91068aa5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#吴宜泽6比4张安达#",
+      "rank": 10,
+      "title": "吴宜泽6比4张安达",
+      "topic_id": "231522403a2653a6bad7eba15f47a7caa5fa15"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴柜姐回复前代言人言论#",
+      "rank": 11,
+      "title": "浪琴柜姐回复前代言人言论",
+      "topic_id": "231522ebbfe24857ad149f49e54478067cc3a9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "乘客砸窗自救反被批评教育",
+      "rank": 12,
+      "title": "乘客砸窗自救反被批评教育",
+      "topic_id": "231522bbf62c0342d78ec1a324eb15eb6af965"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝江疏影结婚了#",
+      "rank": 13,
+      "title": "曝江疏影结婚了",
+      "topic_id": "231522d47c340704a9e6f17785f280bc7d003d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陆毅女儿出道首秀#",
+      "rank": 14,
+      "title": "陆毅女儿出道首秀",
+      "topic_id": "2315228ba5d718c7b9f86bf68cadba21227f7f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特朗普顺走台积电金铲",
+      "rank": 15,
+      "title": "特朗普顺走台积电金铲",
+      "topic_id": "23152203273f811680bf4e520f2313e124f780"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田曦薇李一桐怎么了",
+      "rank": 16,
+      "title": "田曦薇李一桐怎么了",
+      "topic_id": "23152260a4fff17d3c9abee630637a550853da"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫听到年度演员的反应",
+      "rank": 17,
+      "title": "杨紫听到年度演员的反应",
+      "topic_id": "23152276f9a4ee464df166f086db5b3bb25fec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "60万房贷钱炒币全爆仓",
+      "rank": 18,
+      "title": "60万房贷钱炒币全爆仓",
+      "topic_id": "231522c93b801f5e51408dc60c5b96c520b5dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "北京菜价都进入几毛时代了",
+      "rank": 19,
+      "title": "北京菜价都进入几毛时代了",
+      "topic_id": "2315220304a838b7c49d6df1eecaff1cf64c0f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战不参加单视频平台活动好几年了#",
+      "rank": 20,
+      "title": "肖战不参加单视频平台活动好几年了",
+      "topic_id": "2315228ce39bcbf6dfa27ff871439ecf61b694"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "疑似港男怒吼内地酒店前台职员",
+      "rank": 21,
+      "title": "疑似港男怒吼内地酒店前台职员",
+      "topic_id": "23152259589b206e915530c553c6a05bbd6917"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#尖叫之夜提到虞书欣台下表情#",
+      "rank": 22,
+      "title": "尖叫之夜提到虞书欣台下表情",
+      "topic_id": "231522cec22eb1d8aafd4b3291b313f77772f9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然尖叫之夜内场最忙的人#",
+      "rank": 23,
+      "title": "王楚然尖叫之夜内场最忙的人",
+      "topic_id": "23152240c89b764a56f705708c1ab740c0b502"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "年入百万老公月给两万",
+      "rank": 24,
+      "title": "年入百万老公月给两万",
+      "topic_id": "231522d981fd57f2c19cc9175778ba71d64601"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华人厨师遭殴打去世检察官发声#",
+      "rank": 25,
+      "title": "华人厨师遭殴打去世检察官发声",
+      "topic_id": "2315220debbc0a78aefbadc4680c944723146a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#江疏影唯一公开承认过的恋情#",
+      "rank": 26,
+      "title": "江疏影唯一公开承认过的恋情",
+      "topic_id": "231522f2b65b1c2f6586f0f4eca846f0ba3f9f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张雨轩母亲被全网审判父亲隐身",
+      "rank": 27,
+      "title": "张雨轩母亲被全网审判父亲隐身",
+      "topic_id": "231522787f8a16f67fc4d616405f18f0c05f53"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "第一次听说大学可以降转",
+      "rank": 28,
+      "title": "第一次听说大学可以降转",
+      "topic_id": "2315228121325b4ca86a36a9829e431e915d9e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然一对视沈腾就失去表情管理#",
+      "rank": 29,
+      "title": "王楚然一对视沈腾就失去表情管理",
+      "topic_id": "2315223767df6331ca5fde8d69fb288bcd9a6e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#全红婵又去新疆滑雪了#",
+      "rank": 30,
+      "title": "全红婵又去新疆滑雪了",
+      "topic_id": "231522675403489ee8ea9c487a8b715bb93c3c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "薛之谦左耳几乎听不到声音",
+      "rank": 31,
+      "title": "薛之谦左耳几乎听不到声音",
+      "topic_id": "2315227a1dcd4d65cf184ab8cc38a8b425e7b1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#成毅张凌赫白鹿爆灯次数前三#",
+      "rank": 32,
+      "title": "成毅张凌赫白鹿爆灯次数前三",
+      "topic_id": "2315225435be64b09196635d78fd05e5b95ec5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#阿勒泰鹅毛大雪竟不是天上下的#",
+      "rank": 33,
+      "title": "阿勒泰鹅毛大雪竟不是天上下的",
+      "topic_id": "231522954938cb057a3b5a7537c1aa374afe7a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫手握四部待播作品#",
+      "rank": 34,
+      "title": "杨紫手握四部待播作品",
+      "topic_id": "2315228cb5fa4190d979f489b954c62a205308"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王励勤 孙颖莎",
+      "rank": 35,
+      "title": "王励勤 孙颖莎",
+      "topic_id": "231522940e8946671021b7537a4dace8cc8e58"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴营销鬼才 想官宣的心",
+      "rank": 36,
+      "title": "浪琴营销鬼才 想官宣的心",
+      "topic_id": "2315229795c3e02b34d370e819ed3b48247a69"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "猫告状揪妙脆角要五个罐头",
+      "rank": 37,
+      "title": "猫告状揪妙脆角要五个罐头",
+      "topic_id": "23152261f0ec84d3485b44dabd52c00c40dfaa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "妈假装手术要钱儿子说不能吃苦",
+      "rank": 38,
+      "title": "妈假装手术要钱儿子说不能吃苦",
+      "topic_id": "231522a54ef37180f3e3725b55a70b2afccf1e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚粉丝质疑天霸假赛#",
+      "rank": 39,
+      "title": "青稚粉丝质疑天霸假赛",
+      "topic_id": "2315226a86b119c564807eaee49ff6e25af5a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李小龙晒央视鸿蒙星光盛典直播设备#",
+      "rank": 40,
+      "title": "李小龙晒央视鸿蒙星光盛典直播设备",
+      "topic_id": "231522b64e81781c564ce8fcd668d79aa58733"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "深圳27天女婴送医候诊两小时夭折",
+      "rank": 41,
+      "title": "深圳27天女婴送医候诊两小时夭折",
+      "topic_id": "231522186405ece3a2222b3755ba4c7576581f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#袁弘看张歆艺穿秋衣秋裤的表情#",
+      "rank": 42,
+      "title": "袁弘看张歆艺穿秋衣秋裤的表情",
+      "topic_id": "23152242c9059a74fdb26d9b963216256cb7f6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一直以为抑郁症是心理问题#",
+      "rank": 43,
+      "title": "一直以为抑郁症是心理问题",
+      "topic_id": "231522ade03a572c112d1fc6979e8546fa5e4d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴评论区代言人不是继承人",
+      "rank": 44,
+      "title": "浪琴评论区代言人不是继承人",
+      "topic_id": "2315227ca62125affe820bb4f5ade767f06f8c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎还是对成都吉祥物下手了#",
+      "rank": 45,
+      "title": "孙颖莎还是对成都吉祥物下手了",
+      "topic_id": "231522572272748329b0a1ee86a594a351f0b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "亲戚连送四五箱甜饮料给孩子",
+      "rank": 46,
+      "title": "亲戚连送四五箱甜饮料给孩子",
+      "topic_id": "2315228d57b483829724927a521b83e46b5757"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苹果糖到底怎么火的#",
+      "rank": 47,
+      "title": "苹果糖到底怎么火的",
+      "topic_id": "23152299420e8bc12068774889efdace0dbc7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "特斯拉FSD 撞车视频频出",
+      "rank": 48,
+      "title": "特斯拉FSD 撞车视频频出",
+      "topic_id": "231522b386f2a2c7c56c8e4046fbf52fa3d793"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "上海网友看深圳破防了",
+      "rank": 49,
+      "title": "上海网友看深圳破防了",
+      "topic_id": "231522fb5fb1acfe4afc46e63be1fdedaa91e3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯拿周冠被采访时手一直在抖#",
+      "rank": 50,
+      "title": "白小纯拿周冠被采访时手一直在抖",
+      "topic_id": "23152276f1711d40e8744d9085a9040b351f11"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
