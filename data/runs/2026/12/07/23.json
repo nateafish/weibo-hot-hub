@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-07T23:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "2bc06aec2c9646eeab09438288605f7e",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-07T23:11:51+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 340,
+    "responses": {
+      "200": 340
+    }
+  },
+  "references": {
+    "attitudes_count": 2876,
+    "comments_count": 2529,
+    "posts": 3186,
+    "reposts_count": 1726,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3176
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-07T23:00:23+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中共中央政治局召开会议#",
+      "rank": 1,
+      "title": "中共中央政治局召开会议",
+      "topic_id": "231522029f147065aeb4a0cbb1b33524f51396"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#178厘米儿子不满14岁还得挂儿科#",
+      "rank": 1,
+      "title": "178厘米儿子不满14岁还得挂儿科",
+      "topic_id": "231522ebac235eb0370086d893645703152faa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "社保基金股票投资上限40%",
+      "rank": 2,
+      "title": "社保基金股票投资上限40%",
+      "topic_id": "231522acc9d47cc1d87ad89f1aede0fef4a471"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文化中国行大雪节气#",
+      "rank": 3,
+      "title": "文化中国行大雪节气",
+      "topic_id": "231522b8247d1f1c8a1972b6cc2ce215345179"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#网传秦岚辛芷蕾胡先煦赵昭仪新综艺#",
+      "rank": 4,
+      "title": "网传秦岚辛芷蕾胡先煦赵昭仪新综艺",
+      "topic_id": "2315220b63ed9f8c46580272f93934d6757acf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "两名试飞员牺牲前说再做一遍一二三",
+      "rank": 5,
+      "title": "两名试飞员牺牲前说再做一遍一二三",
+      "topic_id": "2315225d1ee3ba990d87a3cccbcf63452176c1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约地铁又发生一起命案#",
+      "rank": 6,
+      "title": "纽约地铁又发生一起命案",
+      "topic_id": "231522ca2ecbc0735476de58ab26f35e546a25"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘涛飞奔迎接王子文#",
+      "rank": 7,
+      "title": "刘涛飞奔迎接王子文",
+      "topic_id": "23152291d4c5f2ba382e9932b1b734f57d9622"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#A股定心丸来了#",
+      "rank": 8,
+      "title": "A股定心丸来了",
+      "topic_id": "231522763a6f47c6a5dc64761324e9a019e8e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "信号2",
+      "rank": 9,
+      "title": "信号2",
+      "topic_id": "2315226b17d2bc90df942b69cfa91c5a5e8e64"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#殴打梁杰财的12岁少年今年已被捕六次#",
+      "rank": 10,
+      "title": "殴打梁杰财的12岁少年今年已被捕六次",
+      "topic_id": "231522bd51c653765332e098cb4f031b2986b8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女童抑郁住院期间遭患者家属猥亵#",
+      "rank": 11,
+      "title": "女童抑郁住院期间遭患者家属猥亵",
+      "topic_id": "2315224338f59a920a85d4b951783c9965c6ae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘念被公司告了#",
+      "rank": 12,
+      "title": "刘念被公司告了",
+      "topic_id": "231522bde1033bd58f16d4f6772a3b885ad47e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#袁姗姗两次借钱帮孙坚渡难关#",
+      "rank": 13,
+      "title": "袁姗姗两次借钱帮孙坚渡难关",
+      "topic_id": "231522afda7002a45265c9b9a3b4aff299bb07"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫展示自己在上海的豪宅#",
+      "rank": 14,
+      "title": "陈赫展示自己在上海的豪宅",
+      "topic_id": "2315225d237022b426f7916f22593c3f25d221"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黑momo九点爆料是假的",
+      "rank": 15,
+      "title": "黑momo九点爆料是假的",
+      "topic_id": "23152207d3579314189205da4b23d286b930a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "艺考 剪睫毛",
+      "rank": 16,
+      "title": "艺考 剪睫毛",
+      "topic_id": "2315224a0da341c773c850da5f0af5dc162280"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "网友称suk直播吓人",
+      "rank": 17,
+      "title": "网友称suk直播吓人",
+      "topic_id": "231522df1b9d35666c843222e89a5173d63786"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "印度网红拍干净列车被垃圾抢镜",
+      "rank": 18,
+      "title": "印度网红拍干净列车被垃圾抢镜",
+      "topic_id": "2315229b3b6ba5076b1fd46e55d43debb409d8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普批准为遇害华人厨师家属发签证#",
+      "rank": 19,
+      "title": "特朗普批准为遇害华人厨师家属发签证",
+      "topic_id": "231522cea591551413eb997ae3dcde6e0082e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "奥迪 长春工厂",
+      "rank": 20,
+      "title": "奥迪 长春工厂",
+      "topic_id": "2315227d30601ddb66d2069f3c65577058c725"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国天眼付费参观事件15人被处理#",
+      "rank": 21,
+      "title": "中国天眼付费参观事件15人被处理",
+      "topic_id": "2315220fd619a2e59b4e97d3219c77ecd6f434"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#月经出现6个变化要格外警惕#",
+      "rank": 22,
+      "title": "月经出现6个变化要格外警惕",
+      "topic_id": "231522fd707dc18c81f0d7c09dac2ce5b34f5e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "新聊斋",
+      "rank": 23,
+      "title": "新聊斋",
+      "topic_id": "23152207ccd0be3b6feee7c2f182c4a8c7ed29"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现发4第九期封神#",
+      "rank": 24,
+      "title": "现发4第九期封神",
+      "topic_id": "231522b8468a96c2d084ad9f8fa0060d5ef138"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖说这波热度送姐妹#",
+      "rank": 25,
+      "title": "赵丽颖说这波热度送姐妹",
+      "topic_id": "231522bde3dd77662555c3048b98c6abbe447c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#汪峰跟每一任女朋友都这么和谐#",
+      "rank": 26,
+      "title": "汪峰跟每一任女朋友都这么和谐",
+      "topic_id": "23152247732935c7ca868f34b482c275b7f337"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约地铁黑人男子用木棍打韩国人#",
+      "rank": 27,
+      "title": "纽约地铁黑人男子用木棍打韩国人",
+      "topic_id": "231522bbf84ec2cb1d7f48503934b11f1c2f68"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "偶遇杨幂买黄金",
+      "rank": 28,
+      "title": "偶遇杨幂买黄金",
+      "topic_id": "231522251011deb25b59b8db7ca7e4c0dace05"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#坐飞机偶遇王安宇#",
+      "rank": 29,
+      "title": "坐飞机偶遇王安宇",
+      "topic_id": "231522a95639fb888b8a2dd8e1e0efe21126a0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#外媒称英伟达考虑向中国台湾出货#",
+      "rank": 30,
+      "title": "外媒称英伟达考虑向中国台湾出货",
+      "topic_id": "2315222d2ae9e13cab99adb507373edcf02572"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯商务",
+      "rank": 31,
+      "title": "白小纯商务",
+      "topic_id": "2315224a27c56f55559413561a56f59393d338"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#新聊斋定档预热#",
+      "rank": 32,
+      "title": "新聊斋定档预热",
+      "topic_id": "231522968bb4609d7a80232a72642f1f2d3fde"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#虞书欣云初令云包场好会整活#",
+      "rank": 33,
+      "title": "虞书欣云初令云包场好会整活",
+      "topic_id": "23152211abf9e98521ac3702a58788d8f5a2fd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "体坛",
+      "rank": 34,
+      "title": "体坛",
+      "topic_id": "23152230455d8805869dd4ab45b10500897d81"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现在的小孩子身高是个谜#",
+      "rank": 35,
+      "title": "现在的小孩子身高是个谜",
+      "topic_id": "23152298c6cb757e3434ee42abd0cd8fd216c9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝高迪背着大美送工作人员手机#",
+      "rank": 36,
+      "title": "曝高迪背着大美送工作人员手机",
+      "topic_id": "231522f24caec647e83c4a3d3ccbf519e8b8c2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#霉霉被传怀孕后首亮相#",
+      "rank": 37,
+      "title": "霉霉被传怀孕后首亮相",
+      "topic_id": "23152282acac10f48a5f92f03d293140de83b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "SM回应jayjay和yuha恋情",
+      "rank": 38,
+      "title": "SM回应jayjay和yuha恋情",
+      "topic_id": "23152202dd2665d99fc00abf52fcbd0f117ec4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "2026国剧盛典艺人阵容",
+      "rank": 39,
+      "title": "2026国剧盛典艺人阵容",
+      "topic_id": "23152251ce38119366ece9bd20b40a9e05761e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚的资源#",
+      "rank": 40,
+      "title": "青稚的资源",
+      "topic_id": "231522ac635d0956964ec6559b30054c0c9bae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华人对纽约时报等美媒很失望#",
+      "rank": 41,
+      "title": "华人对纽约时报等美媒很失望",
+      "topic_id": "23152231339afa958034e419dd6a6c121eb541"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄金又有重磅信号#",
+      "rank": 42,
+      "title": "黄金又有重磅信号",
+      "topic_id": "23152255281d67c873e67569c0e79eb1be98cd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "苏新皓高会第一",
+      "rank": 43,
+      "title": "苏新皓高会第一",
+      "topic_id": "23152277325a239c8092483dad8f838e4ede14"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#许飞闻路边摊引争议#",
+      "rank": 44,
+      "title": "许飞闻路边摊引争议",
+      "topic_id": "23152267a9f23b3b0eaef82fd13b2ae9caa4e0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫商务资源",
+      "rank": 45,
+      "title": "杨紫商务资源",
+      "topic_id": "2315227230eda0dc14bd52e318a570bbb50981"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财家属称不想要仇恨或报复#",
+      "rank": 46,
+      "title": "梁杰财家属称不想要仇恨或报复",
+      "topic_id": "2315229c0961d50b8bfa2d6b902df9e622d379"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#ON说不是BLG人干的#",
+      "rank": 47,
+      "title": "ON说不是BLG人干的",
+      "topic_id": "231522372917c95b7795d82d37944e7fd3885a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "大连公交雪天打滑全车人一起蹦",
+      "rank": 48,
+      "title": "大连公交雪天打滑全车人一起蹦",
+      "topic_id": "231522a0afd86dfbdffb218f08bc41cdb6cb7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#汪峰森林北三里屯牵手逛街#",
+      "rank": 49,
+      "title": "汪峰森林北三里屯牵手逛街",
+      "topic_id": "231522fb50f4a6912d8f29aef7f37722ecef3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特斯拉终止与SpaceX合并讨论#",
+      "rank": 50,
+      "title": "特斯拉终止与SpaceX合并讨论",
+      "topic_id": "2315223f1797b9c51ddc2e4fb6caed46af575f"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
