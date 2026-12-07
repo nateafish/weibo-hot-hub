@@ -1,0 +1,519 @@
+{
+  "captured_at": "2026-12-07T15:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "59abcdaf47bf451aa8cb7cc11d8f1aed",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-07T15:10:42+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 315,
+    "responses": {
+      "200": 315
+    }
+  },
+  "references": {
+    "attitudes_count": 2597,
+    "comments_count": 2300,
+    "posts": 2914,
+    "reposts_count": 1646,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2903
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-07T15:00:07+08:00",
+  "status": "degraded",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 50,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "failed",
+      "metrics_error": "TopicIdentityMissing",
+      "posts": "windows",
+      "query": "#那年冬天总书记送了他一件棉大衣#",
+      "rank": 1,
+      "title": "那年冬天总书记送了他一件棉大衣",
+      "topic_id": "query-0f2a83a00965eadc274f",
+      "topic_id_source": "query"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普批准为遇害华人厨师家属发签证#",
+      "rank": 1,
+      "title": "特朗普批准为遇害华人厨师家属发签证",
+      "topic_id": "231522cea591551413eb997ae3dcde6e0082e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普回应华人厨师被殴打后身亡#",
+      "rank": 2,
+      "title": "特朗普回应华人厨师被殴打后身亡",
+      "topic_id": "23152243262459e1df905cb6f5347b4859f8a5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026中国航展开幕#",
+      "rank": 3,
+      "title": "2026中国航展开幕",
+      "topic_id": "23152260f83b9e65b4ce2cc70f56c61e84c117"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#丞磊只发和王楚然合照引粉丝不满#",
+      "rank": 4,
+      "title": "丞磊只发和王楚然合照引粉丝不满",
+      "topic_id": "2315226fa958223d3a4c750d453a25a48eca19"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#优衣库回应VOGUE穿搭挑战争议#",
+      "rank": 5,
+      "title": "优衣库回应VOGUE穿搭挑战争议",
+      "topic_id": "2315220eae9473cf57a646fd56b85558f1777e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女子被捂死扔下楼男友从无罪改判死缓#",
+      "rank": 6,
+      "title": "女子被捂死扔下楼男友从无罪改判死缓",
+      "topic_id": "231522c6c7a6176544fda3dca3504276340bbd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "年前出考研成绩",
+      "rank": 7,
+      "title": "年前出考研成绩",
+      "topic_id": "231522b4233f374bb4451dfe91fc39f8d3c503"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫录制五哈第七次受伤#",
+      "rank": 8,
+      "title": "陈赫录制五哈第七次受伤",
+      "topic_id": "231522d710c038cb56df859d53a0561389d11c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王牌10阵容#",
+      "rank": 9,
+      "title": "王牌10阵容",
+      "topic_id": "231522a362185c258b272ded57100b4f3560ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#分析研究2027年经济工作#",
+      "rank": 10,
+      "title": "分析研究2027年经济工作",
+      "topic_id": "231522f38d07cc1d78610f9b8b8d10d3730e7f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖试岗经纪人私自加问题#",
+      "rank": 11,
+      "title": "赵丽颖试岗经纪人私自加问题",
+      "topic_id": "231522537d7a57678326f0e208be8646292193"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#众星为纽约遇害华人厨师发声#",
+      "rank": 12,
+      "title": "众星为纽约遇害华人厨师发声",
+      "topic_id": "2315226d34aeb0413e26f8d567ed5686704ba0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#退婚未退20万彩礼女方称订婚时17岁#",
+      "rank": 13,
+      "title": "退婚未退20万彩礼女方称订婚时17岁",
+      "topic_id": "231522de62d7f6358ca3d7f09068ba2f582d9a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一名中国公民在纽约遇袭身亡#",
+      "rank": 14,
+      "title": "一名中国公民在纽约遇袭身亡",
+      "topic_id": "231522c37f82d7d5a4a06b944e420be35b1fa9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "微信最后七分钱换支付宝一毛",
+      "rank": 15,
+      "title": "微信最后七分钱换支付宝一毛",
+      "topic_id": "231522e9b2bea9b0560b995b3373dd4beecd16"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖现在的经纪人是闺蜜刘珂#",
+      "rank": 16,
+      "title": "赵丽颖现在的经纪人是闺蜜刘珂",
+      "topic_id": "231522931a10e06c9b17a1114693e4e74ec866"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "遇害厨师75岁母亲11岁儿子仍在中国",
+      "rank": 17,
+      "title": "遇害厨师75岁母亲11岁儿子仍在中国",
+      "topic_id": "2315220b0c349dda6c794a635b3b4796f933b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "北京大雪隧道连环事故",
+      "rank": 18,
+      "title": "北京大雪隧道连环事故",
+      "topic_id": "2315227a0bd59b29833107a52e058b92d71291"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#退婚未退彩礼女孩称抑郁症加重#",
+      "rank": 19,
+      "title": "退婚未退彩礼女孩称抑郁症加重",
+      "topic_id": "2315228f0b031e9f94e6904f7ac308022f0703"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "大G一年跌5到80万",
+      "rank": 20,
+      "title": "大G一年跌5到80万",
+      "topic_id": "231522c957a59bdb8db84b3bb1f89124a94619"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国产剧最想让小三上位的一集#",
+      "rank": 21,
+      "title": "国产剧最想让小三上位的一集",
+      "topic_id": "23152236f61e6268e378cc470f03b6ca6f3dc9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#萍乡花炮企业负责人爆炸中受伤#",
+      "rank": 22,
+      "title": "萍乡花炮企业负责人爆炸中受伤",
+      "topic_id": "231522e45135921cc5efcbd9828728bc74d9f7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "吃播 假吃",
+      "rank": 23,
+      "title": "吃播 假吃",
+      "topic_id": "23152210aea1e2ce4f707fb19a294b9f82cbe7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#律师解读女方不退彩礼反诉男方强奸#",
+      "rank": 24,
+      "title": "律师解读女方不退彩礼反诉男方强奸",
+      "topic_id": "231522fa528924cf0ad296315643ce33564a12"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女子辞职后发现怀孕仲裁复职被驳#",
+      "rank": 25,
+      "title": "女子辞职后发现怀孕仲裁复职被驳",
+      "topic_id": "231522349689ef89134b879de3d0a118add6be"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沙特球员一脚踢飞老鼠染红#",
+      "rank": 26,
+      "title": "沙特球员一脚踢飞老鼠染红",
+      "topic_id": "231522c22fd77179c1e4cbebb4b1ed00a63bd7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "韩真真直播疑内涵许飞",
+      "rank": 27,
+      "title": "韩真真直播疑内涵许飞",
+      "topic_id": "2315222a6dc30efa5c49a1f4cc1081896f23db"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#爱情公寓的拍摄花絮居然这么压抑#",
+      "rank": 28,
+      "title": "爱情公寓的拍摄花絮居然这么压抑",
+      "topic_id": "231522e2d6f98f6fcb14f15fa143f1c217474f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "长鑫HBM3e良率被曝40%",
+      "rank": 29,
+      "title": "长鑫HBM3e良率被曝40%",
+      "topic_id": "23152200903731d8ed5ab0b7a22337cb858c26"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#那英公开带状疱疹心路历程#",
+      "rank": 30,
+      "title": "那英公开带状疱疹心路历程",
+      "topic_id": "2315222defa98471d634ed7213b76aa4428761"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#吴宣仪回应脸肿么了#",
+      "rank": 31,
+      "title": "吴宣仪回应脸肿么了",
+      "topic_id": "231522ba5a0d86e5dc86032540386846dc8d52"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#薛记炒货19.8元苹果糖日销数百杯#",
+      "rank": 32,
+      "title": "薛记炒货19.8元苹果糖日销数百杯",
+      "topic_id": "231522c9cfaf7b399931549268fc5b1612a9be"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "梁杰才案后美国网络流传冲突视频",
+      "rank": 33,
+      "title": "梁杰才案后美国网络流传冲突视频",
+      "topic_id": "2315227e2f1c6fa875fdda02c5c92874c8fbdc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫瘦成刀郎了#",
+      "rank": 34,
+      "title": "陈赫瘦成刀郎了",
+      "topic_id": "2315224977e5c5d0642d62f7044234a9febb75"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "34岁炒币爆仓200万归零",
+      "rank": 35,
+      "title": "34岁炒币爆仓200万归零",
+      "topic_id": "231522fd152f990ecde625fe9f5011e7e4ffb4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国乒新增2位世界冠军#",
+      "rank": 36,
+      "title": "国乒新增2位世界冠军",
+      "topic_id": "2315223bdd876b7217e20ac3d3326794f33190"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#A股股民能炒美股夜盘了#",
+      "rank": 37,
+      "title": "A股股民能炒美股夜盘了",
+      "topic_id": "2315222caec8cebbfd042e8bd3799205e808bf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "教育部发布2027届毕业生就业通知",
+      "rank": 38,
+      "title": "教育部发布2027届毕业生就业通知",
+      "topic_id": "23152205d07d9469f4bba25a414cce48b29e59"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "转念花开",
+      "rank": 39,
+      "title": "转念花开",
+      "topic_id": "231522c0d39cfe94fdd828d5a5b089890c1393"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "魏哲鸣 加戏",
+      "rank": 40,
+      "title": "魏哲鸣 加戏",
+      "topic_id": "231522e7bed04fa3a0f5e2078914d7d0bebc66"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "A股",
+      "rank": 41,
+      "title": "A股",
+      "topic_id": "2315229ff55ef4a3e846e498a336fdeb06cbdb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#带娃迎接第一场雪#",
+      "rank": 42,
+      "title": "带娃迎接第一场雪",
+      "topic_id": "231522ba1c1475ceedee4a28dea4921c6ba27f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨超越的羊年杨语#",
+      "rank": 43,
+      "title": "杨超越的羊年杨语",
+      "topic_id": "2315223e86da6ec150c951fa87b099865b0192"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华人厨师遇害案12岁嫌犯",
+      "rank": 44,
+      "title": "华人厨师遇害案12岁嫌犯",
+      "topic_id": "23152287ba521f83c4ed4cd5d1f057cc7fa974"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#许飞上boss给自己找英语老师#",
+      "rank": 45,
+      "title": "许飞上boss给自己找英语老师",
+      "topic_id": "231522039958c09f90a401236b2412087adfc5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵奕欢恋综黑脸#",
+      "rank": 46,
+      "title": "赵奕欢恋综黑脸",
+      "topic_id": "2315229c7d8a446f4639f7d7d3f1e908980be5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "公司发小狗离职要上交",
+      "rank": 47,
+      "title": "公司发小狗离职要上交",
+      "topic_id": "231522eada0b49a6ad51ecccaf8288b19ce8bb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#内娱哪个演员经历过三连爆#",
+      "rank": 48,
+      "title": "内娱哪个演员经历过三连爆",
+      "topic_id": "23152246ca44af1e60e7d325fbfe84582eae41"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王俊凯演唱会电影100家全场次放映#",
+      "rank": 49,
+      "title": "王俊凯演唱会电影100家全场次放映",
+      "topic_id": "23152210d0a24d0271558a8fcc8007f7432fbd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#AI强大到无法想象#",
+      "rank": 50,
+      "title": "AI强大到无法想象",
+      "topic_id": "231522995160df4963068b658b8456876f2b35"
+    }
+  ],
+  "validation": {
+    "failed": [
+      "metrics=98%"
+    ],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 0.9803921568627451,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
