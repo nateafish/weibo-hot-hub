@@ -17,7 +17,7 @@ concurrency:
 jobs:
   ensure-current-hour:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 45
     steps:
       - name: Dispatch a missing hourly archive
         env:
@@ -25,37 +25,57 @@ jobs:
           ARCHIVE_MODE: ${{ vars.WEIBO_ARCHIVE_MODE }}
           LOCAL_ENRICHMENT_FROM: ${{ vars.WEIBO_LOCAL_ENRICHMENT_FROM }}
         run: |
-          suffix="$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')"
+          read -r suffix local_hour minute second <<< "$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json %Y%m%d%H %M %S')"
           hotlist="data/hotlists/$suffix"
           run_record="data/runs/$suffix"
-          if gh api "repos/$GITHUB_REPOSITORY/contents/$hotlist?ref=$GITHUB_REF_NAME" >/dev/null 2>&1 \
-            && gh api "repos/$GITHUB_REPOSITORY/contents/$run_record?ref=$GITHUB_REF_NAME" >/dev/null 2>&1; then
+
+          archive_ready() {
+            gh api "repos/$GITHUB_REPOSITORY/contents/$hotlist?ref=$GITHUB_REF_NAME" >/dev/null 2>&1 \
+              && gh api "repos/$GITHUB_REPOSITORY/contents/$run_record?ref=$GITHUB_REF_NAME" >/dev/null 2>&1
+          }
+
+          if archive_ready; then
             echo "Current hour is already complete: $hotlist"
             exit 0
           fi
 
-          local_hour=$(TZ=Asia/Shanghai date +'%Y%m%d%H')
-          if [[ "$LOCAL_ENRICHMENT_FROM" =~ ^[0-9]{10}$ ]]             && [[ ! "$local_hour" < "$LOCAL_ENRICHMENT_FROM" ]]             && [ "$FORCE" != "true" ] && [ "$DRY_RUN" != "true" ]; then
-            minute=$(TZ=Asia/Shanghai date +%M)
+          local_enrichment=false
+          if [[ "$LOCAL_ENRICHMENT_FROM" =~ ^[0-9]{10}$ ]] \
+            && [[ ! "$local_hour" < "$LOCAL_ENRICHMENT_FROM" ]] \
+            && [ "$FORCE" != "true" ] && [ "$DRY_RUN" != "true" ]; then
+            local_enrichment=true
+          fi
+
+          if [[ "$local_enrichment" == true || "$ARCHIVE_MODE" == "windows-primary" ]]; then
             if (( 10#$minute < 40 )); then
-              echo "Local enrichment has priority until minute 40"
-              exit 0
+              echo "Waiting for Windows to archive the current hour until minute 40"
+              while (( 10#$minute < 40 )); do
+                remaining=$(( (40 - 10#$minute) * 60 - 10#$second ))
+                sleep "$(( remaining < 120 ? remaining : 120 ))"
+                read -r current_suffix minute second <<< "$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json %M %S')"
+                if [[ "$current_suffix" != "$suffix" ]]; then
+                  echo "The observed hour ended during the recovery wait"
+                  exit 0
+                fi
+                if archive_ready; then
+                  echo "Current hour was completed by Windows: $hotlist"
+                  exit 0
+                fi
+              done
             fi
-            hour=$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H')
-            context="weibo/windows-enrichment/$hour"
+          fi
+
+          if [ "$local_enrichment" = true ]; then
+            context="weibo/windows-enrichment/${suffix%.json}"
             minimum=$(date -u -d '20 minutes ago' +'%Y-%m-%dT%H:%M:%SZ')
-            lease=$(gh api "repos/$GITHUB_REPOSITORY/commits/9f5dccaf3d11dd45b15c5ad27707fbfeb084dab2/statuses?per_page=100"               --jq '([.[] | select(.context == "'"$context"'")][0] // {}) | select(.state == "pending" and .created_at >= "'"$minimum"'") | .state')
+            lease=$(gh api "repos/$GITHUB_REPOSITORY/commits/9f5dccaf3d11dd45b15c5ad27707fbfeb084dab2/statuses?per_page=100" \
+              --jq '([.[] | select(.context == "'"$context"'")][0] // {}) | select(.state == "pending" and .created_at >= "'"$minimum"'") | .state')
             if [ "$lease" = "pending" ]; then
               echo "Local enrichment is active this hour"
               exit 0
             fi
           fi
           if [ "$ARCHIVE_MODE" = "windows-primary" ]; then
-            minute=$(TZ=Asia/Shanghai date +%M)
-            if (( 10#$minute < 40 )); then
-              echo "Windows has priority until minute 40"
-              exit 0
-            fi
             context="weibo/windows/${suffix%.json}"
             lease=$(gh api "repos/$GITHUB_REPOSITORY/commits/9f5dccaf3d11dd45b15c5ad27707fbfeb084dab2/statuses?per_page=100" \
               --jq '[.[] | select(.context == "'"$context"'")][0].state // ""')
@@ -85,6 +105,10 @@ jobs:
             exit 0
           fi
 
+          if [[ "$(TZ=Asia/Shanghai date +'%Y/%m/%d/%H.json')" != "$suffix" ]]; then
+            echo "The observed hour ended before fallback dispatch"
+            exit 0
+          fi
           echo "Current hour is missing; dispatching Hourly Archive"
           gh workflow run hourly.yml \
             --repo "$GITHUB_REPOSITORY" \
