@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-07T11:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "106d13675c01439eb954197954bcb386",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-07T11:11:29+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 338,
+    "responses": {
+      "200": 338
+    }
+  },
+  "references": {
+    "attitudes_count": 2819,
+    "comments_count": 2516,
+    "posts": 3152,
+    "reposts_count": 1827,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3140
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-07T11:00:08+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#那年冬天总书记送了他一件棉大衣#",
+      "rank": 1,
+      "title": "那年冬天总书记送了他一件棉大衣",
+      "topic_id": "231522bb4c79225486ae5c09d3acaac658d7e4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女子辞职后发现怀孕仲裁复职被驳#",
+      "rank": 1,
+      "title": "女子辞职后发现怀孕仲裁复职被驳",
+      "topic_id": "231522349689ef89134b879de3d0a118add6be"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现在就出发被芒果的后会友期截了#",
+      "rank": 2,
+      "title": "现在就出发被芒果的后会友期截了",
+      "topic_id": "231522ac44f532d28513baebbd25e1dac1f1d3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#大雪节气氛围感拉满#",
+      "rank": 3,
+      "title": "大雪节气氛围感拉满",
+      "topic_id": "231522939584f011a7335a02df7bf3308d0485"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "大G一年跌5到80万",
+      "rank": 4,
+      "title": "大G一年跌5到80万",
+      "topic_id": "231522c957a59bdb8db84b3bb1f89124a94619"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝后会友期第二季选人#",
+      "rank": 5,
+      "title": "曝后会友期第二季选人",
+      "topic_id": "2315224af31b97aeb2e688641c1915e425dc15"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "国家队入市不是为了赚钱",
+      "rank": 6,
+      "title": "国家队入市不是为了赚钱",
+      "topic_id": "23152224e505e201eb9a188fa395e4a675ff84"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "曝上海男篮已裁掉拉塞尔",
+      "rank": 7,
+      "title": "曝上海男篮已裁掉拉塞尔",
+      "topic_id": "231522c20a0b02d08b9ba9133cfeabda0550a9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#感冒服用阿莫西林住进ICU#",
+      "rank": 8,
+      "title": "感冒服用阿莫西林住进ICU",
+      "topic_id": "231522bbfbac434aa241883eea782c1aec1535"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "大雪",
+      "rank": 9,
+      "title": "大雪",
+      "topic_id": "2315224fafcc2c0b2bec9106751db1919c8440"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美股",
+      "rank": 10,
+      "title": "美股",
+      "topic_id": "231522d0df61567e5cfbf00ac015762e6d6398"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖试岗经纪人私自加问题#",
+      "rank": 11,
+      "title": "赵丽颖试岗经纪人私自加问题",
+      "topic_id": "231522537d7a57678326f0e208be8646292193"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陆毅女儿口碑#",
+      "rank": 12,
+      "title": "陆毅女儿口碑",
+      "topic_id": "231522582c4529dac6df72c3c4ce308c1e3cf4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "影视寒冬寒到徐冬冬",
+      "rank": 13,
+      "title": "影视寒冬寒到徐冬冬",
+      "topic_id": "231522f4f5abf2d94135ff33cb9379c91f7666"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴高层 换人",
+      "rank": 14,
+      "title": "浪琴高层 换人",
+      "topic_id": "231522c34af5b715f153486a0838d7278c5785"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "保洁阿姨两小时50平台收98",
+      "rank": 15,
+      "title": "保洁阿姨两小时50平台收98",
+      "topic_id": "2315227d69e1d77e58487423fc52375f1b1f11"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "赵丽颖当年被问儿子暖还是羊绒暖",
+      "rank": 16,
+      "title": "赵丽颖当年被问儿子暖还是羊绒暖",
+      "topic_id": "231522c61538a9422dde9f1580e4d3d1c3cb1c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "韩真真直播疑内涵许飞",
+      "rank": 17,
+      "title": "韩真真直播疑内涵许飞",
+      "topic_id": "2315222a6dc30efa5c49a1f4cc1081896f23db"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小米18颜值#",
+      "rank": 18,
+      "title": "小米18颜值",
+      "topic_id": "231522a6a916c0058550bb2f781948d6f9b13a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美军称F16遭友机错误瞄准#",
+      "rank": 19,
+      "title": "美军称F16遭友机错误瞄准",
+      "topic_id": "231522c099afc6ef6bd12fa459c529515ed17e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#长鑫存储HBM3e量产#",
+      "rank": 20,
+      "title": "长鑫存储HBM3e量产",
+      "topic_id": "231522d62761444bb61e485d8d688f4fc2aa3b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#埃森科特成功组建以色列联合政府#",
+      "rank": 21,
+      "title": "埃森科特成功组建以色列联合政府",
+      "topic_id": "23152263e22fa19407731b2abc12ab3205d345"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝质询黄仁勋议员收Anthropic献金#",
+      "rank": 22,
+      "title": "曝质询黄仁勋议员收Anthropic献金",
+      "topic_id": "23152281520a4fb69f2fffbd46f9007450c2cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "34岁炒币爆仓200万归零",
+      "rank": 23,
+      "title": "34岁炒币爆仓200万归零",
+      "topic_id": "231522fd152f990ecde625fe9f5011e7e4ffb4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "浪琴 公关能力",
+      "rank": 24,
+      "title": "浪琴 公关能力",
+      "topic_id": "231522e3a76800081a0a8cc1959e708458035d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "魏哲鸣 加戏",
+      "rank": 25,
+      "title": "魏哲鸣 加戏",
+      "topic_id": "231522e7bed04fa3a0f5e2078914d7d0bebc66"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黑人博主哭诉美国到底怎么了#",
+      "rank": 26,
+      "title": "黑人博主哭诉美国到底怎么了",
+      "topic_id": "2315221672a0b68a5b55bd388bf674f7c4c6b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#内娱哪个演员经历过三连爆#",
+      "rank": 27,
+      "title": "内娱哪个演员经历过三连爆",
+      "topic_id": "23152246ca44af1e60e7d325fbfe84582eae41"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "A股",
+      "rank": 28,
+      "title": "A股",
+      "topic_id": "2315229ff55ef4a3e846e498a336fdeb06cbdb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#12岁男孩踩死华人厨师最多只关18个月#",
+      "rank": 29,
+      "title": "12岁男孩踩死华人厨师最多只关18个月",
+      "topic_id": "23152222d52957493c72eb4ea810a60b36f5c5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#逐玉年度剧王争议#",
+      "rank": 30,
+      "title": "逐玉年度剧王争议",
+      "topic_id": "231522d07860d72aeb775ee060a9d56730f24b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沙特球员一脚踢飞老鼠染红#",
+      "rank": 31,
+      "title": "沙特球员一脚踢飞老鼠染红",
+      "topic_id": "231522c22fd77179c1e4cbebb4b1ed00a63bd7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#河南小伙吃辣条2分钟赚10万#",
+      "rank": 32,
+      "title": "河南小伙吃辣条2分钟赚10万",
+      "topic_id": "23152295e73bc500db2fa6054432fdd2d2946d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中小幼学生上下学都要有警察在场#",
+      "rank": 33,
+      "title": "中小幼学生上下学都要有警察在场",
+      "topic_id": "231522ae42e67604193437f26d5bf96d804668"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "肖战2019阅文盛典 防爆",
+      "rank": 34,
+      "title": "肖战2019阅文盛典 防爆",
+      "topic_id": "231522b5681be0d47cf77b7ad95a8653e55a59"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "奥迪中国裁员",
+      "rank": 35,
+      "title": "奥迪中国裁员",
+      "topic_id": "231522063c412e126e0466bde03f84f1518ec3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚白小纯和好的证据",
+      "rank": 36,
+      "title": "青稚白小纯和好的证据",
+      "topic_id": "231522279e7c7d190ba3ad45460466eb3018e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#贾跃亭回应FFAI被通知退市#",
+      "rank": 37,
+      "title": "贾跃亭回应FFAI被通知退市",
+      "topic_id": "231522de00d0e19cca91d186e5b763841cf147"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "大雷商务资源",
+      "rank": 38,
+      "title": "大雷商务资源",
+      "topic_id": "2315228db3af7d99ba2f077b7da54f9dcbf7d8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙颖莎和手里熊猫撞脸了#",
+      "rank": 39,
+      "title": "孙颖莎和手里熊猫撞脸了",
+      "topic_id": "231522a80f4809a0025fc7ceb30d250869a223"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "男的不是不爱吃是没吃过",
+      "rank": 40,
+      "title": "男的不是不爱吃是没吃过",
+      "topic_id": "23152241f610f1f43b00f4e6941766bdeabc02"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#浪琴致歉#",
+      "rank": 41,
+      "title": "浪琴致歉",
+      "topic_id": "231522b7aa45e4a0ba738738a0bc47bac4a85d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "孙颖莎把张本美和打到快哭了",
+      "rank": 42,
+      "title": "孙颖莎把张本美和打到快哭了",
+      "topic_id": "231522760e6928c0fb4067868feb4bbbced5b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "二年级女孩回家像拍科幻片",
+      "rank": 43,
+      "title": "二年级女孩回家像拍科幻片",
+      "topic_id": "2315225c9be932db8d92eb841233a8a3537d6a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王晨正说晋妈李勒优不敢和好#",
+      "rank": 44,
+      "title": "王晨正说晋妈李勒优不敢和好",
+      "topic_id": "231522ea5c6923ef987266dfd9e38ee6427098"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝吃播邓炫疯假吃#",
+      "rank": 45,
+      "title": "曝吃播邓炫疯假吃",
+      "topic_id": "231522ebc4cbea6dc10c41d4244039271ed0e9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特斯拉FSD入华后迎来首个国产挑战者#",
+      "rank": 46,
+      "title": "特斯拉FSD入华后迎来首个国产挑战者",
+      "topic_id": "231522a56bec723f0986bdf77408c5143b94cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小米18发布会定档#",
+      "rank": 47,
+      "title": "小米18发布会定档",
+      "topic_id": "231522f2424a6410755ed83eb9b5fdc1d978f7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "厉娜低血糖把士力架全给许飞",
+      "rank": 48,
+      "title": "厉娜低血糖把士力架全给许飞",
+      "topic_id": "23152209e8d8ad3aaa89b27f83ee78e990a8ff"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈哲远刚杀青就进组朝玉阶#",
+      "rank": 49,
+      "title": "陈哲远刚杀青就进组朝玉阶",
+      "topic_id": "231522ad3f4fdeed4bc3d2111bfab4f84bb78b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#冷空气变少了也变强了#",
+      "rank": 50,
+      "title": "冷空气变少了也变强了",
+      "topic_id": "231522fb0b9078cdb215b4d2cd943b3559eb25"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
