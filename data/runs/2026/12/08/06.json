@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-08T06:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "323b128f1bb74ce1a80533e372d70740",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-08T06:11:39+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 343,
+    "responses": {
+      "200": 343
+    }
+  },
+  "references": {
+    "attitudes_count": 2746,
+    "comments_count": 2404,
+    "posts": 3183,
+    "reposts_count": 1775,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3140
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-08T06:00:10+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#党外人士座谈会召开#",
+      "rank": 1,
+      "title": "党外人士座谈会召开",
+      "topic_id": "231522667c8054edc0c9b1a011d877b1b96e23"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约法官安慰17岁杀人嫌犯",
+      "rank": 1,
+      "title": "纽约法官安慰17岁杀人嫌犯",
+      "topic_id": "2315225a58b43577346801a03b592f22940026"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美国华人处境",
+      "rank": 2,
+      "title": "美国华人处境",
+      "topic_id": "2315228586e9835b9f5da08cb3d2a6bb994331"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文化中国行大雪节气#",
+      "rank": 3,
+      "title": "文化中国行大雪节气",
+      "topic_id": "231522b8247d1f1c8a1972b6cc2ce215345179"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肩颈不舒服试试靠墙拉伸#",
+      "rank": 4,
+      "title": "肩颈不舒服试试靠墙拉伸",
+      "topic_id": "231522b20182aba23b49bc680c24dfc537796a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#独生女转走母亲57万遗产遭外婆起诉#",
+      "rank": 5,
+      "title": "独生女转走母亲57万遗产遭外婆起诉",
+      "topic_id": "2315224ac1ebae8b47eaa61e419dc9bd9ccfcf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫家里到处漏水只有健身房不漏#",
+      "rank": 6,
+      "title": "陈赫家里到处漏水只有健身房不漏",
+      "topic_id": "23152247025bc9d3611ad0395e5e0e025c557c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "厉娜",
+      "rank": 7,
+      "title": "厉娜",
+      "topic_id": "2315224704ff05bab2d0fe186a5ea12a1823f7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#韩裔演员金大贤质问纽约市长#",
+      "rank": 8,
+      "title": "韩裔演员金大贤质问纽约市长",
+      "topic_id": "231522bc0a94d6688091ed6b306315d7c14476"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "两名试飞员牺牲前说再做一遍一二三",
+      "rank": 9,
+      "title": "两名试飞员牺牲前说再做一遍一二三",
+      "topic_id": "2315225d1ee3ba990d87a3cccbcf63452176c1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#A股定心丸来了#",
+      "rank": 10,
+      "title": "A股定心丸来了",
+      "topic_id": "231522763a6f47c6a5dc64761324e9a019e8e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女童抑郁住院期间遭患者家属猥亵#",
+      "rank": 11,
+      "title": "女童抑郁住院期间遭患者家属猥亵",
+      "topic_id": "2315224338f59a920a85d4b951783c9965c6ae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk被制裁#",
+      "rank": 12,
+      "title": "suk被制裁",
+      "topic_id": "23152230a95fab604092a89da7fd65b94584a0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#178厘米儿子不满14岁还得挂儿科#",
+      "rank": 13,
+      "title": "178厘米儿子不满14岁还得挂儿科",
+      "topic_id": "231522ebac235eb0370086d893645703152faa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘宇宁直播删回放引热议#",
+      "rank": 14,
+      "title": "刘宇宁直播删回放引热议",
+      "topic_id": "2315228b8a81526ed138816f0fa47657a22bd4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#贾玲低调打磨新片#",
+      "rank": 15,
+      "title": "贾玲低调打磨新片",
+      "topic_id": "231522688e4cde8f7e0d2123dfc180e3a1186d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#PEL素质课#",
+      "rank": 16,
+      "title": "PEL素质课",
+      "topic_id": "231522adc9365ceeb58615f300899bdfe5f257"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫展示自己在上海的豪宅#",
+      "rank": 17,
+      "title": "陈赫展示自己在上海的豪宅",
+      "topic_id": "2315225d237022b426f7916f22593c3f25d221"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "社保基金股票投资上限40%",
+      "rank": 18,
+      "title": "社保基金股票投资上限40%",
+      "topic_id": "231522acc9d47cc1d87ad89f1aede0fef4a471"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "中国天眼",
+      "rank": 19,
+      "title": "中国天眼",
+      "topic_id": "2315226f88466a935466eeb033ae09351de1ab"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小米18",
+      "rank": 20,
+      "title": "小米18",
+      "topic_id": "2315223afbab964016c86f96bd0dbf893ffdf3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "喝有糖可乐的才是真赢家",
+      "rank": 21,
+      "title": "喝有糖可乐的才是真赢家",
+      "topic_id": "23152292863a341996673e074c803dc5f40d47"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#月经出现6个变化要格外警惕#",
+      "rank": 22,
+      "title": "月经出现6个变化要格外警惕",
+      "topic_id": "231522fd707dc18c81f0d7c09dac2ce5b34f5e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#全红婵每天雪上练习8小时#",
+      "rank": 23,
+      "title": "全红婵每天雪上练习8小时",
+      "topic_id": "231522cab9a19ac8a9f18003070695266bf7b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝黄旭熙要结婚#",
+      "rank": 24,
+      "title": "曝黄旭熙要结婚",
+      "topic_id": "231522e0d8efbff6b9aa1382557aecffa40c94"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约地铁黑人男子用木棍打韩国人#",
+      "rank": 25,
+      "title": "纽约地铁黑人男子用木棍打韩国人",
+      "topic_id": "231522bbf84ec2cb1d7f48503934b11f1c2f68"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "云初令云包场",
+      "rank": 26,
+      "title": "云初令云包场",
+      "topic_id": "23152248292b735eb71c02d50720fa0d1c02e9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#测测你的大脑能不能反转箭头#",
+      "rank": 27,
+      "title": "测测你的大脑能不能反转箭头",
+      "topic_id": "2315228650c4504e590292c4e4043c473271dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#男子不满切菜方式55刀砍死妻子#",
+      "rank": 28,
+      "title": "男子不满切菜方式55刀砍死妻子",
+      "topic_id": "23152290df519fee95e36013117bcebda44b6b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄金又有重磅信号#",
+      "rank": 29,
+      "title": "黄金又有重磅信号",
+      "topic_id": "23152255281d67c873e67569c0e79eb1be98cd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约地铁又发生一起命案#",
+      "rank": 30,
+      "title": "纽约地铁又发生一起命案",
+      "topic_id": "231522ca2ecbc0735476de58ab26f35e546a25"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "上班后爱上低情商表情",
+      "rank": 31,
+      "title": "上班后爱上低情商表情",
+      "topic_id": "2315229edf41221b7bc688fda43e47f075d1cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯引导粉丝切勿吵架攻击他人#",
+      "rank": 32,
+      "title": "白小纯引导粉丝切勿吵架攻击他人",
+      "topic_id": "231522f61cf54d3f0901c27a9bb30728a95698"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "偶遇杨幂买黄金",
+      "rank": 33,
+      "title": "偶遇杨幂买黄金",
+      "topic_id": "231522251011deb25b59b8db7ca7e4c0dace05"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "杨紫商务资源",
+      "rank": 34,
+      "title": "杨紫商务资源",
+      "topic_id": "2315227230eda0dc14bd52e318a570bbb50981"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#13岁女童住院期间遭猥亵母亲发声#",
+      "rank": 35,
+      "title": "13岁女童住院期间遭猥亵母亲发声",
+      "topic_id": "2315223290dd2802a5475879e2e0211badd92c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "印度网红拍干净列车被垃圾抢镜",
+      "rank": 36,
+      "title": "印度网红拍干净列车被垃圾抢镜",
+      "topic_id": "2315229b3b6ba5076b1fd46e55d43debb409d8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#汪峰跟每一任女朋友都这么和谐#",
+      "rank": 37,
+      "title": "汪峰跟每一任女朋友都这么和谐",
+      "topic_id": "23152247732935c7ca868f34b482c275b7f337"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#同事回应表白被拒后霸凌女子5年#",
+      "rank": 38,
+      "title": "同事回应表白被拒后霸凌女子5年",
+      "topic_id": "23152201fc8416299eda1088c58f38a01152c6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "信号2",
+      "rank": 39,
+      "title": "信号2",
+      "topic_id": "2315226b17d2bc90df942b69cfa91c5a5e8e64"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#殴打梁杰财的12岁少年今年已被捕六次#",
+      "rank": 40,
+      "title": "殴打梁杰财的12岁少年今年已被捕六次",
+      "topic_id": "231522bd51c653765332e098cb4f031b2986b8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#网传秦岚辛芷蕾胡先煦赵昭仪新综艺#",
+      "rank": 41,
+      "title": "网传秦岚辛芷蕾胡先煦赵昭仪新综艺",
+      "topic_id": "2315220b63ed9f8c46580272f93934d6757acf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "上海迪士尼",
+      "rank": 42,
+      "title": "上海迪士尼",
+      "topic_id": "2315225a449714514842956b23c4ce3a9de6bb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "体坛",
+      "rank": 43,
+      "title": "体坛",
+      "topic_id": "23152230455d8805869dd4ab45b10500897d81"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黑momo九点爆料是假的",
+      "rank": 44,
+      "title": "黑momo九点爆料是假的",
+      "topic_id": "23152207d3579314189205da4b23d286b930a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#大美称不会拿高迪一分钱#",
+      "rank": 45,
+      "title": "大美称不会拿高迪一分钱",
+      "topic_id": "231522266d705aca45a3fd8d50b277ef8815e3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#遇害中国厨师手机屏保是平安幸福#",
+      "rank": 46,
+      "title": "遇害中国厨师手机屏保是平安幸福",
+      "topic_id": "23152274634badc8a2e175b5c6660da1c37a33"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk直播堪比脱口秀#",
+      "rank": 47,
+      "title": "suk直播堪比脱口秀",
+      "topic_id": "231522468869a7602516e2fa8d529d44859841"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#天霸个人粉还在发力#",
+      "rank": 48,
+      "title": "天霸个人粉还在发力",
+      "topic_id": "231522553e328c3d93e543471c0c4c4165daeb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现发4第九期封神#",
+      "rank": 49,
+      "title": "现发4第九期封神",
+      "topic_id": "231522b8468a96c2d084ad9f8fa0060d5ef138"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk说伞兵是老大的老大#",
+      "rank": 50,
+      "title": "Suk说伞兵是老大的老大",
+      "topic_id": "23152284b7f676a1cd51b1d56191aa255e57fa"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
