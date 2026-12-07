@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-07T17:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "9403c833e0144068b3e0c6c6478ae2bd",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-07T17:10:11+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 297,
+    "responses": {
+      "200": 297
+    }
+  },
+  "references": {
+    "attitudes_count": 2387,
+    "comments_count": 2079,
+    "posts": 2747,
+    "reposts_count": 1478,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2711
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-07T17:00:09+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#稳中求进以进促稳#",
+      "rank": 1,
+      "title": "稳中求进以进促稳",
+      "topic_id": "23152213a44807a937e77ab0d1c2dc9b263485"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女子被捂死扔下楼男友从无罪改判死缓#",
+      "rank": 1,
+      "title": "女子被捂死扔下楼男友从无罪改判死缓",
+      "topic_id": "231522c6c7a6176544fda3dca3504276340bbd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "体坛",
+      "rank": 2,
+      "title": "体坛",
+      "topic_id": "23152230455d8805869dd4ab45b10500897d81"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#珠海航展这一幕让人热血沸腾#",
+      "rank": 3,
+      "title": "珠海航展这一幕让人热血沸腾",
+      "topic_id": "2315221265c708a2173f3cb9c3ba0328cc9603"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖说这波热度送姐妹#",
+      "rank": 4,
+      "title": "赵丽颖说这波热度送姐妹",
+      "topic_id": "231522bde3dd77662555c3048b98c6abbe447c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "遇害厨师75岁母亲11岁儿子仍在中国",
+      "rank": 5,
+      "title": "遇害厨师75岁母亲11岁儿子仍在中国",
+      "topic_id": "2315220b0c349dda6c794a635b3b4796f933b7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田曦薇坐主桌争议",
+      "rank": 6,
+      "title": "田曦薇坐主桌争议",
+      "topic_id": "2315223ecda795b155935b448866a9e2eb46d8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#WTT香港总决赛男女单签表#",
+      "rank": 7,
+      "title": "WTT香港总决赛男女单签表",
+      "topic_id": "2315224bbfd8c8608ddceb8c4ee116c5a0a97a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "年前出考研成绩",
+      "rank": 8,
+      "title": "年前出考研成绩",
+      "topic_id": "231522b4233f374bb4451dfe91fc39f8d3c503"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#优衣库回应VOGUE穿搭挑战争议#",
+      "rank": 9,
+      "title": "优衣库回应VOGUE穿搭挑战争议",
+      "topic_id": "2315220eae9473cf57a646fd56b85558f1777e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫录制五哈第七次受伤#",
+      "rank": 10,
+      "title": "陈赫录制五哈第七次受伤",
+      "topic_id": "231522d710c038cb56df859d53a0561389d11c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普批准为遇害华人厨师家属发签证#",
+      "rank": 11,
+      "title": "特朗普批准为遇害华人厨师家属发签证",
+      "topic_id": "231522cea591551413eb997ae3dcde6e0082e8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "努力稳住房地产市场",
+      "rank": 12,
+      "title": "努力稳住房地产市场",
+      "topic_id": "23152243e2276c2f0dbbbc5fb7ce0a80c39f87"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#许飞上boss给自己找英语老师#",
+      "rank": 13,
+      "title": "许飞上boss给自己找英语老师",
+      "topic_id": "231522039958c09f90a401236b2412087adfc5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "教育部发布2027届毕业生就业通知",
+      "rank": 14,
+      "title": "教育部发布2027届毕业生就业通知",
+      "topic_id": "23152205d07d9469f4bba25a414cce48b29e59"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "两名试飞员牺牲前说再做一遍一二三",
+      "rank": 15,
+      "title": "两名试飞员牺牲前说再做一遍一二三",
+      "topic_id": "2315225d1ee3ba990d87a3cccbcf63452176c1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫瘦成刀郎了#",
+      "rank": 16,
+      "title": "陈赫瘦成刀郎了",
+      "topic_id": "2315224977e5c5d0642d62f7044234a9febb75"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#卤鹅哥说把世界上最好的手机送给甲亢哥#",
+      "rank": 17,
+      "title": "卤鹅哥说把世界上最好的手机送给甲亢哥",
+      "topic_id": "23152248593e0953c033287ee98c5b9dd011e3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普回应华人厨师被殴打后身亡#",
+      "rank": 18,
+      "title": "特朗普回应华人厨师被殴打后身亡",
+      "topic_id": "23152243262459e1df905cb6f5347b4859f8a5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "微信最后七分钱换支付宝一毛",
+      "rank": 19,
+      "title": "微信最后七分钱换支付宝一毛",
+      "topic_id": "231522e9b2bea9b0560b995b3373dd4beecd16"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "英伟达80天回本华为200天",
+      "rank": 20,
+      "title": "英伟达80天回本华为200天",
+      "topic_id": "231522234794989bf728cc31dd76166bca9401"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "原来物业最怕的是精准投诉",
+      "rank": 21,
+      "title": "原来物业最怕的是精准投诉",
+      "topic_id": "231522a351556d2db7778c206de355f07b64a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#袁记云饺卖的其实不是饺子#",
+      "rank": 22,
+      "title": "袁记云饺卖的其实不是饺子",
+      "topic_id": "2315225aa640f17de9ed953c8ab97c16ce84e3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵丽颖现在的经纪人是闺蜜刘珂#",
+      "rank": 23,
+      "title": "赵丽颖现在的经纪人是闺蜜刘珂",
+      "topic_id": "231522931a10e06c9b17a1114693e4e74ec866"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华为险胜苹果拿下第一",
+      "rank": 24,
+      "title": "华为险胜苹果拿下第一",
+      "topic_id": "23152243c04cc9f66609d52c1bb0839cbe9dcb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#众星为纽约遇害华人厨师发声#",
+      "rank": 25,
+      "title": "众星为纽约遇害华人厨师发声",
+      "topic_id": "2315226d34aeb0413e26f8d567ed5686704ba0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝AL围绕Hope重组#",
+      "rank": 26,
+      "title": "曝AL围绕Hope重组",
+      "topic_id": "231522f51ddf47101b023c1b259ea45ed8b93c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "甲亢哥中国行",
+      "rank": 27,
+      "title": "甲亢哥中国行",
+      "topic_id": "23152257ec3b36903eb12bb9de6f0cf571e9f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王牌10阵容#",
+      "rank": 28,
+      "title": "王牌10阵容",
+      "topic_id": "231522a362185c258b272ded57100b4f3560ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一名中国公民在纽约遇袭身亡#",
+      "rank": 29,
+      "title": "一名中国公民在纽约遇袭身亡",
+      "topic_id": "231522c37f82d7d5a4a06b944e420be35b1fa9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孔令美回复谭松韵#",
+      "rank": 30,
+      "title": "孔令美回复谭松韵",
+      "topic_id": "231522b4e49567ad711503657a021390afd7ff"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#吴宣仪回应脸肿么了#",
+      "rank": 31,
+      "title": "吴宣仪回应脸肿么了",
+      "topic_id": "231522ba5a0d86e5dc86032540386846dc8d52"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "张凌赫 天算",
+      "rank": 32,
+      "title": "张凌赫 天算",
+      "topic_id": "2315220c7019a7b04b6b19222cfeb9643d7d34"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "公司发小狗离职要上交",
+      "rank": 33,
+      "title": "公司发小狗离职要上交",
+      "topic_id": "231522eada0b49a6ad51ecccaf8288b19ce8bb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#TEC试训#",
+      "rank": 34,
+      "title": "TEC试训",
+      "topic_id": "2315223af8c5f499b06434089f79ca5ed9baa1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#选手向志愿者吐口水涉嫌公然侮辱#",
+      "rank": 35,
+      "title": "选手向志愿者吐口水涉嫌公然侮辱",
+      "topic_id": "23152218e6f4c9eb91fe58047608360a528ea9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "大连公交雪天打滑全车人一起蹦",
+      "rank": 36,
+      "title": "大连公交雪天打滑全车人一起蹦",
+      "topic_id": "231522a0afd86dfbdffb218f08bc41cdb6cb7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫刘诗诗共同经纪人#",
+      "rank": 37,
+      "title": "杨紫刘诗诗共同经纪人",
+      "topic_id": "231522753d730e34dcdc34d65430aa6ffd7c50"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#韩国男星kenjeong为梁杰才捐款第一#",
+      "rank": 38,
+      "title": "韩国男星kenjeong为梁杰才捐款第一",
+      "topic_id": "23152230f2e7006483f733a78f990cc7601312"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "舟山马拉松选手喷吐志愿者被禁赛",
+      "rank": 39,
+      "title": "舟山马拉松选手喷吐志愿者被禁赛",
+      "topic_id": "231522ad9ebd1bcc748260b9ed757416c1a81e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现在就出发4大爆综#",
+      "rank": 40,
+      "title": "现在就出发4大爆综",
+      "topic_id": "23152231d64e1e47e3b753b8dc79c2c4aa272a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美国一男子在地铁被刺伤不治身亡#",
+      "rank": 41,
+      "title": "美国一男子在地铁被刺伤不治身亡",
+      "topic_id": "23152277b67313d8f535b217213c3805bbbbc6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#崔晋妈妈说自己是伟大的妈妈#",
+      "rank": 42,
+      "title": "崔晋妈妈说自己是伟大的妈妈",
+      "topic_id": "231522e533a9d3dc614cd58b4bbbce14e0c6cf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国产剧最想让小三上位的一集#",
+      "rank": 43,
+      "title": "国产剧最想让小三上位的一集",
+      "topic_id": "23152236f61e6268e378cc470f03b6ca6f3dc9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#卡皮巴拉暖手暖心秘密藏不住了#",
+      "rank": 44,
+      "title": "卡皮巴拉暖手暖心秘密藏不住了",
+      "topic_id": "2315225913d8d78d4c89c05d123fba4fc8b69c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#考研人还能好好过年吗#",
+      "rank": 45,
+      "title": "考研人还能好好过年吗",
+      "topic_id": "2315229f34cc2608722149aeb0b7b672a05266"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "做自媒体几个月还是去上班好",
+      "rank": 46,
+      "title": "做自媒体几个月还是去上班好",
+      "topic_id": "23152248d96f1137d0e8bd9aa989f9e2b1e5c2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美股见证历史#",
+      "rank": 47,
+      "title": "美股见证历史",
+      "topic_id": "23152229c9d4f0cc40c08b0204ced77d480e78"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美国男子地铁被刺身亡视频曝光#",
+      "rank": 48,
+      "title": "美国男子地铁被刺身亡视频曝光",
+      "topic_id": "2315221d50215063ef0c3b8d94d110a1d95554"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#华为Mate90镜头下的群星子弹时间#",
+      "rank": 49,
+      "title": "华为Mate90镜头下的群星子弹时间",
+      "topic_id": "2315227651dea7e30a477980a2057d6b93ba52"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "长鑫HBM3e良率被曝40%",
+      "rank": 50,
+      "title": "长鑫HBM3e良率被曝40%",
+      "topic_id": "23152200903731d8ed5ab0b7a22337cb858c26"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
