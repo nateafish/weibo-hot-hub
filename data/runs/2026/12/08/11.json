@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-08T11:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "e7cc07d22bf34080b01461b77571023b",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-08T11:10:08+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 299,
+    "responses": {
+      "200": 299
+    }
+  },
+  "references": {
+    "attitudes_count": 2570,
+    "comments_count": 2225,
+    "posts": 2806,
+    "reposts_count": 1617,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2798
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-08T11:00:05+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中共中央政治局召开会议#",
+      "rank": 1,
+      "title": "中共中央政治局召开会议",
+      "topic_id": "231522029f147065aeb4a0cbb1b33524f51396"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#没有成本全是利润#",
+      "rank": 1,
+      "title": "没有成本全是利润",
+      "topic_id": "2315223b9d5fc6da76caac76e09423c91d8633"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#哥哥聊天只打字妹妹报警确认其遇害#",
+      "rank": 2,
+      "title": "哥哥聊天只打字妹妹报警确认其遇害",
+      "topic_id": "231522094603f9f08c71b9a165309da2c242c2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#珠海抬头就是航展名场面#",
+      "rank": 3,
+      "title": "珠海抬头就是航展名场面",
+      "topic_id": "2315224d44ccdc96a9f1961dc6221fb90b9c87"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普说我不在乎他12岁还是100岁#",
+      "rank": 4,
+      "title": "特朗普说我不在乎他12岁还是100岁",
+      "topic_id": "23152209fdc9a82606d81877ea069108705a34"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女童住院遭猥亵母亲将追究医院责任#",
+      "rank": 5,
+      "title": "女童住院遭猥亵母亲将追究医院责任",
+      "topic_id": "23152207e7bdd3d39a652c9d091ecc1915c15e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#多家车企智驾要收费了#",
+      "rank": 6,
+      "title": "多家车企智驾要收费了",
+      "topic_id": "2315228cb13378aafe82892bc94d8ad44a6b21"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "白小纯8个密友 青稚",
+      "rank": 7,
+      "title": "白小纯8个密友 青稚",
+      "topic_id": "23152294b8091cb264775bbd92f4c76af3f030"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#新跑男和五哈的出场费#",
+      "rank": 8,
+      "title": "新跑男和五哈的出场费",
+      "topic_id": "231522a712d991c3fada9856cc3feae291646f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#几十名挑山工抬1.5吨变压器游客发声#",
+      "rank": 9,
+      "title": "几十名挑山工抬1.5吨变压器游客发声",
+      "topic_id": "231522bd4078cfc5dedcdf8d081eef011295aa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#独生女转走母亲57万遗产遭外婆起诉#",
+      "rank": 10,
+      "title": "独生女转走母亲57万遗产遭外婆起诉",
+      "topic_id": "2315224ac1ebae8b47eaa61e419dc9bd9ccfcf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李昀锐李雪领衔主演#",
+      "rank": 11,
+      "title": "李昀锐李雪领衔主演",
+      "topic_id": "231522580cc4496bca3a6821bef91eb7340978"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚被多方要说法",
+      "rank": 12,
+      "title": "青稚被多方要说法",
+      "topic_id": "23152212bed3392ec4160baaa5a255f268e78a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田嘉瑞陈妍希领衔主演百妖谱番外",
+      "rank": 13,
+      "title": "田嘉瑞陈妍希领衔主演百妖谱番外",
+      "topic_id": "231522e952bc387cf2eb251efc0a8a7b5952ca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张震岳方回应低俗言论#",
+      "rank": 14,
+      "title": "张震岳方回应低俗言论",
+      "topic_id": "231522f8589a8d29c1e4a717046da567e109ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#短剧顶流刘念事件#",
+      "rank": 15,
+      "title": "短剧顶流刘念事件",
+      "topic_id": "2315224e47a83b196fc8770df0f39910b48edf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "见春天",
+      "rank": 16,
+      "title": "见春天",
+      "topic_id": "2315225455f6cd1e56ee7e7743aea1f33b3c06"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#这一停救下一条命#",
+      "rank": 17,
+      "title": "这一停救下一条命",
+      "topic_id": "2315220b75e8a54680aaf6bc32c9ce9b3a8dbd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "段永平 Claude可以写99%的代码",
+      "rank": 18,
+      "title": "段永平 Claude可以写99%的代码",
+      "topic_id": "231522d26c135f9d7475146139a199cc6c0779"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "在美亚裔称地铁遇挑衅别回应",
+      "rank": 19,
+      "title": "在美亚裔称地铁遇挑衅别回应",
+      "topic_id": "23152277298648fd3a5df606cffc224cdf7b3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#周深贡献了伟大的人生镜头#",
+      "rank": 20,
+      "title": "周深贡献了伟大的人生镜头",
+      "topic_id": "231522693d83f9fba28c46c4ec4d9477583c15"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#重病患者花21万买了个耗材名额#",
+      "rank": 21,
+      "title": "重病患者花21万买了个耗材名额",
+      "topic_id": "231522f5c47b4a93107b439132cc739426d404"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小米18标准版实力全面Pro#",
+      "rank": 22,
+      "title": "小米18标准版实力全面Pro",
+      "topic_id": "23152211c0665e56975e9bc2ab33431ef06214"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈赫 贤合庄",
+      "rank": 23,
+      "title": "陈赫 贤合庄",
+      "topic_id": "231522d1a72ef6002de1c2fa46de4ca1e83337"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张震岳的妻子是ALin的表妹#",
+      "rank": 24,
+      "title": "张震岳的妻子是ALin的表妹",
+      "topic_id": "23152210cd3f5ea496433df8f19c23c6018f1f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#在美华人与黑人矛盾激化#",
+      "rank": 25,
+      "title": "在美华人与黑人矛盾激化",
+      "topic_id": "231522cef43a9d66576decd3f004f6044a9f00"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "优衣库将检查VOGUE试穿商品",
+      "rank": 26,
+      "title": "优衣库将检查VOGUE试穿商品",
+      "topic_id": "231522aa2def3e870f17243aab68b5e026f18b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#成毅兑现给林更新的承诺#",
+      "rank": 27,
+      "title": "成毅兑现给林更新的承诺",
+      "topic_id": "2315220735fafbe60d79a6dd68a1001d508074"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫家里到处漏水只有健身房不漏#",
+      "rank": 28,
+      "title": "陈赫家里到处漏水只有健身房不漏",
+      "topic_id": "23152247025bc9d3611ad0395e5e0e025c557c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女童抑郁住院期间遭患者家属猥亵#",
+      "rank": 29,
+      "title": "女童抑郁住院期间遭患者家属猥亵",
+      "topic_id": "2315224338f59a920a85d4b951783c9965c6ae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美媒双标在美华人怒了#",
+      "rank": 30,
+      "title": "美媒双标在美华人怒了",
+      "topic_id": "23152270622b89d7037bbd673de9de9843c784"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝黄旭熙要结婚#",
+      "rank": 31,
+      "title": "曝黄旭熙要结婚",
+      "topic_id": "231522e0d8efbff6b9aa1382557aecffa40c94"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "疱疹病毒一次感染终身携带",
+      "rank": 32,
+      "title": "疱疹病毒一次感染终身携带",
+      "topic_id": "231522e3a3808bb5f7f8ad70d1cefca05397d0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "聊斋",
+      "rank": 33,
+      "title": "聊斋",
+      "topic_id": "23152217be538e661dcb48d667e79c7745cb4b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王安宇无缝进组",
+      "rank": 34,
+      "title": "王安宇无缝进组",
+      "topic_id": "2315227dd7d0d52cb854ccb8a64989e269f318"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#95后女生1年花3万元保养身体#",
+      "rank": 35,
+      "title": "95后女生1年花3万元保养身体",
+      "topic_id": "231522555ab3809eaa28177a064fe24fc24d02"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "iPhoneDuo绘画软件好逼真",
+      "rank": 36,
+      "title": "iPhoneDuo绘画软件好逼真",
+      "topic_id": "2315228b187c44c2aa04db4959d5815084f79f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#178厘米儿子不满14岁还得挂儿科#",
+      "rank": 37,
+      "title": "178厘米儿子不满14岁还得挂儿科",
+      "topic_id": "231522ebac235eb0370086d893645703152faa"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "高露洁 青稚",
+      "rank": 38,
+      "title": "高露洁 青稚",
+      "topic_id": "2315222bda156fd8c9ffafaccd4f10006dcd3b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#桂D7B755隧道教科书式救援#",
+      "rank": 39,
+      "title": "桂D7B755隧道教科书式救援",
+      "topic_id": "2315224f6ca23ffb720c6517dbf76a03d104ed"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王安宇 漠河舞厅",
+      "rank": 40,
+      "title": "王安宇 漠河舞厅",
+      "topic_id": "231522a6904df956500225bbefe7d4c677a44f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国厨师遇害17岁嫌犯按成人程序受审#",
+      "rank": 41,
+      "title": "中国厨师遇害17岁嫌犯按成人程序受审",
+      "topic_id": "2315226daa2ea50eb969bd25e0f492ae227357"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "全红婵新疆滑雪引关注",
+      "rank": 42,
+      "title": "全红婵新疆滑雪引关注",
+      "topic_id": "231522ebce5e63ce1a5c1cd261ce1f16e4e487"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#虞书欣云初令云包场内娱女星断层第一#",
+      "rank": 43,
+      "title": "虞书欣云初令云包场内娱女星断层第一",
+      "topic_id": "231522de8d3639cd199c16c6658107919cd3c4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#见春天定档#",
+      "rank": 44,
+      "title": "见春天定档",
+      "topic_id": "231522e99e1ff6d8f991783bdd26c83ffd3b92"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚 练枪",
+      "rank": 45,
+      "title": "青稚 练枪",
+      "topic_id": "231522d5e83c043a537217d5311682669b1789"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "朴时宇大发雷霆",
+      "rank": 46,
+      "title": "朴时宇大发雷霆",
+      "topic_id": "231522254d4154bee9179d5df637ccd2bfc83e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#全红婵每天雪上练习8小时#",
+      "rank": 47,
+      "title": "全红婵每天雪上练习8小时",
+      "topic_id": "231522cab9a19ac8a9f18003070695266bf7b2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#不只是结婚而已官宣#",
+      "rank": 48,
+      "title": "不只是结婚而已官宣",
+      "topic_id": "23152239faf4c4a53365865d47c162502cfce9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#U17世界杯四强欧洲球队占3席#",
+      "rank": 49,
+      "title": "U17世界杯四强欧洲球队占3席",
+      "topic_id": "231522dd56806aa842c3626c8683ac06385add"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#不许这么用AI#",
+      "rank": 50,
+      "title": "不许这么用AI",
+      "topic_id": "23152259e52e274041be2717fdd4c88f939d4b"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
