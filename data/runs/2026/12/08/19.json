@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-08T19:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "bc030d22a3574907be4f062a64a6cd80",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-08T19:10:41+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 315,
+    "responses": {
+      "200": 315
+    }
+  },
+  "references": {
+    "attitudes_count": 2610,
+    "comments_count": 2207,
+    "posts": 2956,
+    "reposts_count": 1608,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2937
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-08T19:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记勉励文艺工作者扎根人民#",
+      "rank": 1,
+      "title": "总书记勉励文艺工作者扎根人民",
+      "topic_id": "231522e1532bde66d664c2844a8ea2411f6697"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黑人法官宽慰梁杰财案嫌犯被要求撤职#",
+      "rank": 1,
+      "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
+      "topic_id": "231522f1543ae59a2511a135b55f58abab8623"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#原来眼睛生病了世界是这个样子#",
+      "rank": 2,
+      "title": "原来眼睛生病了世界是这个样子",
+      "topic_id": "2315223613e23b0abc8a0bbbc85431f3d9a93b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026中国经济高频词#",
+      "rank": 3,
+      "title": "2026中国经济高频词",
+      "topic_id": "231522b678444b630639b3d29ef7c47cc168c9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财筹款已超675万美元#",
+      "rank": 4,
+      "title": "梁杰财筹款已超675万美元",
+      "topic_id": "2315221659138efb9e73f5343d02c6d7a0fcc6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#林书豪为梁杰财发声#",
+      "rank": 5,
+      "title": "林书豪为梁杰财发声",
+      "topic_id": "2315226876e3b310c879cf99e9f25c398dde79"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孩子被喂布洛芬2年确诊肾病综合征#",
+      "rank": 6,
+      "title": "孩子被喂布洛芬2年确诊肾病综合征",
+      "topic_id": "231522e6d6b5aa866df0aaab47da204cb5dd10"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#麻枝准去世#",
+      "rank": 7,
+      "title": "麻枝准去世",
+      "topic_id": "231522dc6f79ab7e0ceaf06eb5b8e850483cf9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一中国公民日本横滨遇袭#",
+      "rank": 8,
+      "title": "一中国公民日本横滨遇袭",
+      "topic_id": "2315226d6bacc0ebf23ce06be06252fa2fad18"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝湖南卫视跨年演唱会嘉宾#",
+      "rank": 9,
+      "title": "曝湖南卫视跨年演唱会嘉宾",
+      "topic_id": "2315221d2e8e8540fc79c637be37ac34ecf3bf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#下一届白玉兰奖入围预测#",
+      "rank": 10,
+      "title": "下一届白玉兰奖入围预测",
+      "topic_id": "2315226fff483e202b6892d7b21916b80772f2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘亦菲 永远怀念Jacky",
+      "rank": 11,
+      "title": "刘亦菲 永远怀念Jacky",
+      "topic_id": "23152201ee62c5597832920efccf81e834a447"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "梁杰财遇害后其表弟表现令人佩服",
+      "rank": 12,
+      "title": "梁杰财遇害后其表弟表现令人佩服",
+      "topic_id": "231522dc8c3a2db70eb8402e61970703461407"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈佳润一声姐姐给田曦薇听美了#",
+      "rank": 13,
+      "title": "沈佳润一声姐姐给田曦薇听美了",
+      "topic_id": "23152289acc653ddff3db9dd290cde5fa33067"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华裔美甲店老板遭袭退伍军人相救",
+      "rank": 14,
+      "title": "华裔美甲店老板遭袭退伍军人相救",
+      "topic_id": "231522e8ff6875171264fd83c66346c2202d8f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民日报谈赵丽颖等人担任体制内职务#",
+      "rank": 15,
+      "title": "人民日报谈赵丽颖等人担任体制内职务",
+      "topic_id": "231522a56ee080f83126b90b23cfaac9a331e1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "MTJJ木头 剧透",
+      "rank": 16,
+      "title": "MTJJ木头 剧透",
+      "topic_id": "23152285eb24d7b508dbd68201f884034e1761"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "罗小黑蓝溪镇动画化",
+      "rank": 17,
+      "title": "罗小黑蓝溪镇动画化",
+      "topic_id": "231522967ebae558c339eb8185bd36d1869a72"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "PEL",
+      "rank": 18,
+      "title": "PEL",
+      "topic_id": "231522d8e971e22ddbcbc5c7f08dbec5b0ce0d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小罗伯特唐尼 无视刘思慕",
+      "rank": 19,
+      "title": "小罗伯特唐尼 无视刘思慕",
+      "topic_id": "231522d04eb0c709cd3754099db058abd92fd8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鲁尼夺冠回来发现曼联天塌了#",
+      "rank": 20,
+      "title": "鲁尼夺冠回来发现曼联天塌了",
+      "topic_id": "231522b512063d01d07ff016e3d02e978a4a46"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王嘉尔为梁杰财捐十万美元#",
+      "rank": 21,
+      "title": "王嘉尔为梁杰财捐十万美元",
+      "topic_id": "231522c68b2e0d49a44f7f3acadae8575b1c39"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美国白人为梁杰财遇害事件吵架方式离谱",
+      "rank": 22,
+      "title": "美国白人为梁杰财遇害事件吵架方式离谱",
+      "topic_id": "231522813a7316f69f1459adce032f2493096c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘亦菲为梁杰财捐款",
+      "rank": 23,
+      "title": "刘亦菲为梁杰财捐款",
+      "topic_id": "231522413edcddf2d2191b2a493aba0618cfbb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#卢伟冰称小米18定价4999做不到#",
+      "rank": 24,
+      "title": "卢伟冰称小米18定价4999做不到",
+      "topic_id": "2315221473eea2eff69b9e346b32644cc85fc8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "谷爱凌ins转发了自己的时尚帖",
+      "rank": 25,
+      "title": "谷爱凌ins转发了自己的时尚帖",
+      "topic_id": "231522822820fe64341901b29983d6d91d2bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚钦和周星驰吃饭#",
+      "rank": 26,
+      "title": "王楚钦和周星驰吃饭",
+      "topic_id": "2315225f272893066f0d3981e57340283c88ab"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小罗伯特唐尼后天将来华宣传复联5#",
+      "rank": 27,
+      "title": "小罗伯特唐尼后天将来华宣传复联5",
+      "topic_id": "2315225679bdc58e5192d32a8f0b9d06e3688d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "甲亢哥西湖遇国产人形机器人",
+      "rank": 28,
+      "title": "甲亢哥西湖遇国产人形机器人",
+      "topic_id": "231522ff9f2422b81b0e95dfe1b743c15d9d27"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#开空调和交暖气费谁划算#",
+      "rank": 29,
+      "title": "开空调和交暖气费谁划算",
+      "topic_id": "2315224b48a1806dbee2ce4658b929ce2cc852"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#今年哪款榜单最懂你#",
+      "rank": 30,
+      "title": "今年哪款榜单最懂你",
+      "topic_id": "2315222a308527a20c0ae5cc6154fd4afe8d93"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马斯克将向梁杰财捐款#",
+      "rank": 31,
+      "title": "马斯克将向梁杰财捐款",
+      "topic_id": "231522d0eca629626a3c189c2f75c4f72af9f8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#众星悼念梁杰财#",
+      "rank": 32,
+      "title": "众星悼念梁杰财",
+      "topic_id": "231522f5e3e369cef89db39b2e61346af8c213"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙凡清改回本名的原因#",
+      "rank": 33,
+      "title": "孙凡清改回本名的原因",
+      "topic_id": "231522c8ab43cb70dbcaedc58a799606243cc1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华人主播批判黑人针对亚裔暴力遭开除",
+      "rank": 34,
+      "title": "华人主播批判黑人针对亚裔暴力遭开除",
+      "topic_id": "2315229278ecaa78c20458a4ce5dd8863bcd75"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "人类对闲鱼的开发根本没有瓶颈期",
+      "rank": 35,
+      "title": "人类对闲鱼的开发根本没有瓶颈期",
+      "topic_id": "23152283bd1b03fc04473e62e495680cfa4a64"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#成都警方通报持刀伤人案致2死4伤#",
+      "rank": 36,
+      "title": "成都警方通报持刀伤人案致2死4伤",
+      "topic_id": "2315226d9b958569366fe73731696ed3094295"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然摸黄景瑜手#",
+      "rank": 37,
+      "title": "王楚然摸黄景瑜手",
+      "topic_id": "231522ae9c9744e78d1a28194b358986dc0a82"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女子自曝陪人聊天月入1万5#",
+      "rank": 38,
+      "title": "女子自曝陪人聊天月入1万5",
+      "topic_id": "231522623b945d80237b062f95f96364904fbf"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "中国网友2万2买小樽精装一户建",
+      "rank": 39,
+      "title": "中国网友2万2买小樽精装一户建",
+      "topic_id": "2315226d2e23c9720c0f4383c71e5e29f40c29"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#140斤宝妈半年减47斤美回孕前#",
+      "rank": 40,
+      "title": "140斤宝妈半年减47斤美回孕前",
+      "topic_id": "231522e9be392262cef12c501d567a55623cd4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "车企换芯片平台要7到8个月",
+      "rank": 41,
+      "title": "车企换芯片平台要7到8个月",
+      "topic_id": "2315223b6e196629d1dcaf46da14bfedb966d6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#空姐提醒上洗手间反遭老人一巴掌#",
+      "rank": 42,
+      "title": "空姐提醒上洗手间反遭老人一巴掌",
+      "topic_id": "231522e75e84f1fb20657b585407b635e62bc4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇问为什么都想看她小猫敬礼#",
+      "rank": 43,
+      "title": "田曦薇问为什么都想看她小猫敬礼",
+      "topic_id": "231522e1069ddae44b5a45e46c436be6d04f63"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孟娇承认给高迪捏脚#",
+      "rank": 44,
+      "title": "孟娇承认给高迪捏脚",
+      "topic_id": "2315227a277978632fa68bb88ef8372b41962c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "提醒在日本的中国公民注意安全",
+      "rank": 45,
+      "title": "提醒在日本的中国公民注意安全",
+      "topic_id": "2315226cc0a835711108204434a4eec7db35ed"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#LPL上单人员变动#",
+      "rank": 46,
+      "title": "LPL上单人员变动",
+      "topic_id": "231522a3b0cc17112f784912a5d5f26653ceb2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝厉娜拒绝声生不息飞行#",
+      "rank": 47,
+      "title": "曝厉娜拒绝声生不息飞行",
+      "topic_id": "2315225e9accc218936ecfd9ccc55b107e19f6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小米汽车11月上险量51590台",
+      "rank": 48,
+      "title": "小米汽车11月上险量51590台",
+      "topic_id": "231522d98cedc957f79d2075d36cf08aeca5cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白玉兰奖报名表新增演员原声项#",
+      "rank": 49,
+      "title": "白玉兰奖报名表新增演员原声项",
+      "topic_id": "231522a8a59911cdc067cd909f3eddc82fc2ec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈海高速火灾事故5人刑事拘留#",
+      "rank": 50,
+      "title": "沈海高速火灾事故5人刑事拘留",
+      "topic_id": "231522df0b57e7c3edc14678053c993593b311"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
