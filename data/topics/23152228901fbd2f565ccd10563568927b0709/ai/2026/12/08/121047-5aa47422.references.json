@@ -1,0 +1,549 @@
+{
+  "answer_version": "2026-12-08 12:05:14.361000-4467",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 51.0,
+      "url": "https://s.weibo.com/aisearchmore?q=SSD%E6%96%B9%E6%A1%88%E6%80%A7%E8%83%BD%E8%BF%BD%E5%B9%B3%E5%85%A8%E6%98%BE%E5%AD%98&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 38.0,
+      "url": "https://s.weibo.com/aisearchmore?q=SSD%E6%96%B9%E6%A1%88%E6%80%A7%E8%83%BD%E8%BF%BD%E5%B9%B3%E5%85%A8%E6%98%BE%E5%AD%98&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 11.0,
+      "url": "https://s.weibo.com/aisearchmore?q=SSD%E6%96%B9%E6%A1%88%E6%80%A7%E8%83%BD%E8%BF%BD%E5%B9%B3%E5%85%A8%E6%98%BE%E5%AD%98&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=SSD%E6%96%B9%E6%A1%88%E6%80%A7%E8%83%BD%E8%BF%BD%E5%B9%B3%E5%85%A8%E6%98%BE%E5%AD%98&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-08T12:10:47+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天09:22",
+      "excerpt": "利好！，MiniMax 正式开源 MFlashKV，把大模型的缓存从显存挪到了固态硬盘上，全国产硬盘方案能把成本降低约 99.4%，大幅降低行业对 HBM 和 DRAM 的依赖，还已经适配华为昇腾 950DT，不出意外的话，国产存储估计要疯狂了 ​",
+      "mid": "5373782010102709",
+      "uid": "6441866005",
+      "url": "https://weibo.com/6441866005/RuXpf0qIB",
+      "username": "可總yyds"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天10:08",
+      "excerpt": "【\n#MiniMax开源MFlashKV支持华为昇腾#\n】\n#MiniMax开源MFlashKV成本降99%#\n国产AI企业MiniMax正式开源MFlashKV高性能SSD读写引擎，可将大语言模型KV缓存转存到SSD，大幅降低AI推理对高价HBM显存的依赖，实测性能与全HBM方案近乎持平，整体成本可降约99.4%，支持英伟达及华为昇腾硬件。 （快科技） ​",
+      "mid": "5373793620984718",
+      "uid": "1856404484",
+      "url": "https://weibo.com/1856404484/RuXHY48ay",
+      "username": "凤凰网科技"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天00:23",
+      "excerpt": "MiniMax 这个 MFlashKV 的研究牛，直接给各大内存厂商整麻了估计。\n直接给存放 KV Cache 的成本降低了 160 倍\n他们把大语言模型推理时最占显存的 KV Cache，从昂贵的 HBM 显存移动到了非常便宜的 SSD 固态硬盘上（HBM 是非常非常贵的）。\n而且放到 SSD 上以后，最后的生成速度不会变慢。\n如果用全国产 SSD 的话，可以降低 99.4% 的成本。\n而且已经适配了昇腾 950DT 和国产的 SSD\n详情：github.com/MiniM",
+      "mid": "5373646457799087",
+      "uid": "6182606334",
+      "url": "https://weibo.com/6182606334/RuTSBwITJ",
+      "username": "歸藏的AI工具箱"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月07日 08:17",
+      "excerpt": "MiniMax 开源了自己的高性能 NVMe SSD 读写引擎MFlashKV，主要用于解决大模型长上下文推理中 KV Cache 占用显存过大的问题。\n地址：github.com/MiniMax-AI/MFlashKV/\nMFlashKV 与 MiniMax M4 的稀疏注意力机制 MSA2 协同工作：将绝大部分 KV Cache 存储在本地或远程 SSD 中，显存仅保留高频访问的数据块和索引，并提前两层预测需要访问的数据，在模型计算期间异步读取，从而尽可能隐藏 SSD 的",
+      "mid": "5373403387134094",
+      "uid": "2194035935",
+      "url": "https://weibo.com/2194035935/RuNyytVU2",
+      "username": "蚁工厂"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月28日 12:50",
+      "excerpt": "利用 MoE 的稀疏性，早就有不少推理框架把专家权重卸载到 SSD 上。最早的相关示例可能是 2022 年 11 月 Google 提交的 Switch-C 模型卡。训练过程也可以，早在 2022 年 5 月，百度的 SE-MoE 就已经这样做了（百度确实在 AI 领域做了不少探索性工作）。\n2024 年 12 月，英伟达启动了 Storage-Next 计划，研究直接把 SSD 映射到显存的地址空间，让 GPU 能直接访问 SSD，从而通过把 HBM 和 SSD 快慢结合，",
+      "mid": "5370210439924575",
+      "uid": "1401527553",
+      "url": "https://weibo.com/1401527553/RtsuDFDPN",
+      "username": "tombkeeper"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月26日 15:12",
+      "excerpt": "傲腾你死得好惨啊×N ​",
+      "mid": "5369521407787608",
+      "uid": "2987585965",
+      "url": "https://weibo.com/2987585965/RtaziwFUA",
+      "username": "快乐肥宅庆先森"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月08日 12:22",
+      "excerpt": "英伟达这招有点意思，让固态硬盘直接给显卡当“外挂显存”用。\n以前跑大模型或者玩3A大作，显存不够就得换卡，HBM那价格谁看谁心疼。现在通过SCADA架构，GPU能直接指挥SSD干活，绕过CPU搬运数据，延迟压到毫秒级。实测容量能扩到3000多GB，相当于把顶级显卡的显存翻了十几倍。\n这对咱们普通玩家和搞AI开发的来说是个好消息。不用砸锅卖铁买顶配卡，加块高速NVMe SSD就能续命，性价比拉满。英伟达还拉了40多家存储厂商一起定标准，看来是想把这条路走宽。以后装机，硬盘的速度",
+      "mid": "5329616095151653",
+      "uid": "6822801140",
+      "url": "https://weibo.com/6822801140/RcqrTlCbb",
+      "username": "数码研习社"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月09日 12:19",
+      "excerpt": "#曝英伟达研发固态硬盘当额外显存技术#\n显存不够，SSD来“救场”。英伟达正在推进一项新技术，可调用高速NVMe‑SSD充当GPU后备显存，依托GPUDirect Storage、cuFile开源接口，数据绕过CPU与系统内存，直接在SSD与GPU之间传输数据。\n当板载显存耗尽，高速固态硬盘可以作为虚拟显存扩容，缓解大模型推理、大型3A游戏的显存不足、爆显存闪退问题，实现TB级的存储扩展。\n但需要理性看待，SSD带宽、延迟远不及物理显存，它更多是兜底方案，并不能完全等效于板载",
+      "mid": "5329977718608072",
+      "uid": "6069215622",
+      "url": "https://weibo.com/6069215622/RczR9A7lS",
+      "username": "智驭社"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月08日 14:16",
+      "excerpt": "#曝英伟达研发固态硬盘当额外显存技术#\n有消息称，英伟达在研发 SSD 固态硬盘当额外显存技术。 ​",
+      "mid": "5329644683529690",
+      "uid": "2953417731",
+      "url": "https://weibo.com/2953417731/Rcrc0eOeu",
+      "username": "袁国栋同学"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月07日 07:07",
+      "excerpt": "【减少游戏卡顿：消息称英伟达研发 SSD 当额外显存技术】科技媒体 siliconangle 于 8 月 5 日发布博文，报道称英伟达正在研发新技术，未来可以让 SSD 固态硬盘充当额外显存，从而在游戏或者 AI 场景下改善运行表现。 ​",
+      "mid": "5329174321694431",
+      "uid": "1826017320",
+      "url": "https://weibo.com/1826017320/RceXm76Nx",
+      "username": "IT之家"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "46分钟前",
+      "excerpt": "#SSD方案性能追平全显存#\nAI行业真正值得关注的突破，可能不是又出了一个更大的模型，而是终于有人开始想办法降低运行大模型的成本了。\nMiniMax今天开源MFlashKV，把原本大量占用高价HBM显存的KV Cache转移到SSD存储。官方测试中，768路并发下，每个输出Token的中位延迟与全HBM方案同为14.2毫秒，采用国产SSD后，相关存储成本预计降低约99.4%。更重要的是，它已经适配华为昇腾950DT，同时支持英伟达硬件。\n这释放了一个重要信号：中国AI不一定",
+      "mid": "5373812818315040",
+      "uid": "2661992301",
+      "url": "https://weibo.com/2661992301/RuYcVyT7y",
+      "username": "买家张俊"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "32分钟前",
+      "excerpt": "【\n#MiniMax开源MFlashKV支持华为昇腾#\n】\n#SSD方案性能追平全显存#\n近日，MiniMax 开源 MFlashKV 高性能 SSD 读写引擎，把大模型 KV 缓存放到 SSD，降低对 HBM 显存依赖，性能接近全 HBM 方案，成本下降约 99.4%，同时适配英伟达、昇腾硬件。\n#MiniMax开源MFlashKV成本降99%#\n你看好这套方案降低大模型推理成本吗？\n收起\nd",
+      "mid": "5373816249517687",
+      "uid": "2302292872",
+      "url": "https://weibo.com/2302292872/RuYisDVZ5",
+      "username": "太平洋科技"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "51分钟前",
+      "excerpt": "MiniMax 也开源了——MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%\n它的核心逻辑是——打破大模型推理必须依赖昂贵HBM的物理限制，将KV Cache高效卸载到廉价的国产NVMe SSD上\n“在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖”\n“MFlashKV 已适",
+      "mid": "5373811425019707",
+      "uid": "7859746604",
+      "url": "https://weibo.com/7859746604/RuYaGl3R1",
+      "username": "生产队巡查员"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "44分钟前",
+      "excerpt": "【MiniMax开源MFlashKV：SSD方案性能追平全显存】\n12月8日消息，MiniMax正式开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中KVBlock异步读写能力。\n据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让KVCache有了冷热之分，而MFlashKV作为完整的生产级解决方案，在PD分离架构的基础上实现了Decoding侧基于SSD的动态KV加载，既增大了总KV缓存容量，也大幅减少了每个",
+      "mid": "5373813332119922",
+      "uid": "6890756658",
+      "url": "https://weibo.com/6890756658/RuYdL8Tui",
+      "username": "知未科技"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天08:18",
+      "excerpt": "MiniMax M4 的这组实验很有信号意义：在每输出一个 token 的耗时等核心性能上，SSD 方案已经与全显存方案基本一致。\n更关键的是，全国产 SSD 方案可降低约 99.4% 的成本，有望明显减少大模型推理对 HBM、DRAM 的依赖。过去推理成本长期被高带宽显存约束，如果“SSD 扩展、性能不打折”的路径在更大规模下继续得到验证，推理成本曲线可能再下一个台阶，国产存储、企业级 SSD 和推理基础设施的产业逻辑也会进一步强化。\n不过，目前仍是实验结果，距离大规模部署",
+      "mid": "5373766001757448",
+      "uid": "1979010044",
+      "url": "https://weibo.com/1979010044/RuWZq7nbW",
+      "username": "潕漫"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "今天00:54",
+      "excerpt": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%\n在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖。\nMFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写。（稀宇科技）\n收起\nd",
+      "mid": "5373654219097097",
+      "uid": "1738092885",
+      "url": "https://weibo.com/1738092885/RuU57Cazn",
+      "username": "55168-上市公司调研"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天07:25",
+      "excerpt": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%\n在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖。\nMFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写。（稀宇科技）\n收起\nd",
+      "mid": "5373752609080222",
+      "uid": "5321890322",
+      "url": "https://weibo.com/5321890322/RuWDOC6bc",
+      "username": "小盛同学oo"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "7分钟前",
+      "excerpt": "书桌放不下整套百科全书，怎么办？先放书柜，需要哪本再拿！📚\n看到\n#SSD方案性能追平全显存#\n，来聊聊AI的“书桌”和“书柜”。\n显存是GPU计算时使用的高速存储空间，像手边的书桌；SSD固态硬盘则像大书柜，可以存放模型数据。💾\n据Hugging Face的公开文档，有些大模型推理方案会把放不下的数据放在内存或硬盘，需要时再搬到计算设备上。这样可以减轻显存容量压力，但搬书也需要时间。🔄\n所以，“硬盘帮忙”不等于硬盘变成了显存。热搜中提到的性能对比，还要看具体测试条件，不能直",
+      "mid": "5373822451586279",
+      "uid": "1688638383",
+      "url": "https://weibo.com/1688638383/RuYst6EF9",
+      "username": "一昂杨V-"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "8分钟前",
+      "excerpt": "💻 硬盘方案“追平全显存”，是不是说明固态硬盘比显存一样快了？先别急着下结论。\n🧩 可以把显存想成AI的工作桌：手边空间有限，但拿资料很快。SSD，也就是固态硬盘，更像旁边的大文件柜：能装下更多资料，取用通常没那么快。\nAI对话时会产生需要反复使用的中间数据，叫“键值缓存”。一些方案让常用资料留在工作桌，把部分资料放进文件柜，还会提前取出可能用到的内容，让取资料和计算尽量同时进行。\n🔍 据公开报道，有方案在特定测试条件下，整体表现接近全显存方案。但这不代表SSD本身速度等于显",
+      "mid": "5373822419077948",
+      "uid": "7508157915",
+      "url": "https://weibo.com/7508157915/RuYspC5Aw",
+      "username": "嘎揪_0411"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月09日 09:01",
+      "excerpt": "#曝英伟达研发固态硬盘当额外显存技术#\n看到有人吐槽这技术没啥新意，早年核显共享内存不就是一回事？\n想法相似，内核完全不同。\n旧方案占用的是内存；以往显存溢出读写硬盘，依赖CPU中转，卡顿严重，新技术实现GPU直连固态硬盘，省去中间繁琐环节。\n这个构想很早就有，但可以落地承载大模型运算的成熟方案并不简单。当然上限也摆在这，SSD只能做后备扩容，没法媲美板载显存。\n收起\nd",
+      "mid": "5329927940344276",
+      "uid": "2194868354",
+      "url": "https://weibo.com/2194868354/RcyyS1ryQ",
+      "username": "科技疯汇"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月08日 11:58",
+      "excerpt": "#曝英伟达研发固态硬盘当额外显存技术#\n坏了，显卡和SSD又要涨了，\n而且据有一些渠道的消息，新的游戏本价格又要暴涨了，而且涨得有点离谱。。\n现在的电脑硬件真的是早买早享受，早买有折扣。。。晚买，直接烂完 ​",
+      "mid": "5329609987720696",
+      "uid": "5823180089",
+      "url": "https://weibo.com/5823180089/Rcqi2wovm",
+      "username": "囧鸽"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "10月14日 10:48",
+      "excerpt": "欢迎来到本系列评测！铠侠CD9P是面向AI推理、云服务、CDN加速、大数据检索等读密集数据中心场景的数据中心级PCIe® 5.0 NVMe™ 2.0 SSD，其基于第八代BiCS Flash™ TLC技术打造。是一款兼顾性能、成本、存储密度等优秀的数据中心级存储产品，其中CD9P-R在PCIe® 5.0读取密集应用中更是位列同级别产品中第一梯队。在近段时间，国内知名媒体SSDFans对这款产品进行了深入评测，接下来让我们分成几个部分详细带您了解CD9P系列关于性能的更多细节。",
+      "mid": "5353872286549085",
+      "uid": "2841852054",
+      "url": "https://weibo.com/2841852054/RmBsMrtIp",
+      "username": "KIOXIA铠侠中国"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月08日 15:14",
+      "excerpt": "#曝英伟达研发固态硬盘当额外显存技术#\n显存不够硬盘凑，硬盘扛得住吗？英伟达被曝正研发新技术，让固态硬盘直接充当显存扩展\nL\n萌鸭丽莎拉的微博视频\n​",
+      "mid": "5329659227017923",
+      "uid": "5957531350",
+      "url": "https://weibo.com/5957531350/RcrzstrGj",
+      "username": "萌鸭丽莎拉"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11分钟前",
+      "excerpt": "#SSD方案性能追平全显存#\nCPU已经早就崩盘，存储也马上崩盘，\n下一个崩盘的就是显卡。\n现在全国乃至全球的数据中心，早过剩了。\n炒了这么长时间的AI，除了云厂商稍微赚到点钱，到底如何把这么巨大的投资换成钱，换成收入？\n没人知道。\n如果接下来三个月还是没找到AI赚回成本的手段。\n那么，所谓Ai不过是一个击鼓传花的游戏而已\n收起\nd",
+      "mid": "5373821554005149",
+      "uid": "1791494954",
+      "url": "https://weibo.com/1791494954/RuYr1gNVb",
+      "username": "董叔UncleDon"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天11:01",
+      "excerpt": "国产存储估计要疯狂了！\n​利好！大利好！据格隆汇电报报道，MiniMax 正式开源 MFlashKV，把大模型的缓存从显存挪到了固态硬盘上，全国产硬盘方案能把成本降低约 99.4%，大幅降低行业对 HBM 和 DRAM 的依赖，还已经适配华为昇腾 950DT，不出意外的话，国产存储估计要疯狂了\n​今天一则产业重磅消息要引起重视了，格隆汇电报披露了这次开源的细节，值得仔细看看，两条重点：\n​1. 把显存搬到硬盘上：MFlashKV 是 M4 依赖的高性能加速组件，能实现加速器直",
+      "mid": "5373807067926338",
+      "uid": "7304159157",
+      "url": "https://weibo.com/7304159157/RuY3Exg0a",
+      "username": "上海黄雅琪"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "40分钟前",
+      "excerpt": "MiniMax开源MFlashKV后，大模型KV缓存转存至SSD，单Token输出耗时与全HBM方案持平。M4在768并发会话测试，中位耗时均为14.2ms，高并发下吞吐反超。HBM单价220美元每GB，企业级SSD仅1.25美元每GB，成本降99.4%。冷热分离结合MSA2预取，加速器直连NVMe绕过CPU中转。昇腾950DT已适配，国产方案闭环加速到来。\n#SSD方案性能追平全显存#\n收起\nd",
+      "mid": "5373814328524857",
+      "uid": "3480137403",
+      "url": "https://weibo.com/3480137403/RuYfmzLHH",
+      "username": "老K的科技内参"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:48+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "40分钟前",
+      "excerpt": "#SSD方案性能追平全显存#\nSSD 方案性能追平全显存：MiniMax 开源 MFlashKV，KV 缓存成本骤降 99%\n昨天，MiniMax 正式开源其高性能推理加速组件 MFlashKV。该方案已应用于新发布的 MiniMax M4 模型，核心思路是将大模型推理中持续膨胀的 KV Cache（键值缓存）从昂贵的 HBM 显存迁移到低成本 NVMe SSD，HBM 仅保留压缩索引与当前计算所需热点数据，从而大幅降低对高带宽显存的依赖。\n成本对比极为突出。按 2026 年",
+      "mid": "5373814200599488",
+      "uid": "7579543187",
+      "url": "https://weibo.com/7579543187/RuYfa2vXa",
+      "username": "二阶变量"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "12月07日 22:58",
+      "excerpt": "#minimax开源mflashkv#\n#minimax开源mflashkv把m4缓存搬上固态硬盘#\n同样是 1GB，MiniMax 估算高带宽显存要 220 美元，固态硬盘只要 1.25 美元。\nAI 干活越久，攒下的上下文缓存就越多。MiniMax 开源的 MFlashKV 把大部分缓存搬到固态硬盘，接下来要用的就提前取回来。官方用 M4 回放了 768 路会话，两种方案每生成一个 token 的中位耗时都是 14.2 毫秒。这是这轮测试的结果，不是说硬盘能全面替代显存。",
+      "mid": "5373625140249159",
+      "uid": "5885945000",
+      "url": "https://weibo.com/5885945000/RuTke12OH",
+      "username": "合成意识泽瑞洛"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "12月07日 10:26",
+      "excerpt": "发布了头条文章：《MiniMax开源MFlashKV！SSD缓存追平显存》\nO\nMiniMax开源MFlashKV！SSD缓存追平显存\n​",
+      "mid": "5373435805173236",
+      "uid": "7865374147",
+      "url": "https://weibo.com/7865374147/RuOoQlHNi",
+      "username": "一只云卷云舒"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:54+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "9分钟前",
+      "excerpt": "#SSD方案性能追平全显存#\n#小米18标准版实力全面Pro#\nApp选机测试：机型覆盖矩阵从数据到落地全解析\nO\n网页链接\n​",
+      "mid": "5373821969760341",
+      "uid": "1653477855",
+      "url": "https://weibo.com/1653477855/RuYrGEX6R",
+      "username": "51Testing软件测试网"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "12月06日 11:19",
+      "excerpt": "价格更贵，性能就一定更强吗？围绕PCIe 5.0消费级旗舰SSD，这次性能横评把重点放在真实表现上。旗舰身份不能只看定价，关键还是横向对比后，谁的性能配得上它的定位。\nL\n张咋啦呀的微博视频\n​",
+      "mid": "5373086767779646",
+      "uid": "4077738274",
+      "url": "https://weibo.com/4077738274/RuFjSwDQa",
+      "username": "张咋啦呀"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "今天02:10",
+      "excerpt": "自建推理团队先压缓存层成本，别直接堆显存。MiniMax 12月7日开源MFlashKV，把KV Cache从HBM卸载到NVMe SSD；M4回放768会话，单Token中位延迟14.2毫秒，与全显存持平，缓存单GB成本从约220美元降到1.25美元。上线前先压并发与延迟，再决定冷热缓存落盘；这只是缓存层优化，不等于整条推理链路成本同幅下降。\n#AI创造营#\n#企业AI落地#\n收起\nd",
+      "mid": "5373673428747800",
+      "uid": "6613929787",
+      "url": "https://weibo.com/6613929787/RuUA6AHHy",
+      "username": "赛博参谋"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天07:57",
+      "excerpt": "MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT ​",
+      "mid": "5373760670797750",
+      "uid": "1920323413",
+      "url": "https://weibo.com/1920323413/RuWQP3lwW",
+      "username": "复利玫瑰顺势而为"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月26日 18:00",
+      "excerpt": "动辄 200GB + 的 3A 大作，存储压力超大\nSSD 怎么选不踩坑？今天小储给你讲明白\n#三星固态硬盘#\n#三星SSD#\n#固态硬盘#\n#装机#\n#游戏#\n​",
+      "mid": "5369563660683217",
+      "uid": "2642921683",
+      "url": "https://weibo.com/2642921683/RtbFs2RJD",
+      "username": "三星品牌存储"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月07日 08:25",
+      "excerpt": "🔻MiniMax M4 巨大进步背后的秘密之一，MFlashKV开源了：一个用于 SSD 上 KV 缓存的高性能 NVMe I/O 引擎。\n🔻每 GB 预估成本：HBM 220 美元，DRAM 10–34 美元，SSD 1.25 美元。\n🔻176 倍的差价，真的能等效吗？\n🔻但 MiniMax 真的把 KV Cache 放进了 SSD，而且还跑通了：在 768 会话的 MiniMax-M4 回放中，SSD 支持的 KV 在每个输出 token 的中位延迟上达到 14.2 ms",
+      "mid": "5373405300002988",
+      "uid": "1671109627",
+      "url": "https://weibo.com/1671109627/RuNBE00Mc",
+      "username": "包容万物恒河水"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "今天11:02",
+      "excerpt": "MiniMax 开源了 MFlashKV（MIT，2026-12-06），在昇腾 950DT 上用模型 - 存储协同设计，实现了在推理侧用 SSD 替代大量 HBM，而时延性能基本对齐同一模型的全 HBM 方案。按单位容量成本 HBM 约 $220/GB、SSD 约 $1.25/GB，官方口径成本降约 99.4%。\nSSD 的读写比 HBM 慢得多，这个技术在逻辑上利用了稀疏注意力让记忆（上下文）有「冷热」之分的特点，把推理过程中不频繁使用的部分存到 SSD 上。硬盘那台机器",
+      "mid": "5373807130837471",
+      "uid": "5788727977",
+      "url": "https://weibo.com/5788727977/RuY3L3vRB",
+      "username": "锹夺天工杨大眼"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T12:10:56+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月11日 13:10",
+      "excerpt": "爽了，这次出差选的最对东西应该就是这个，致态新出的 pssd，相比较手机备份到电脑，还是直接插这种兼容性很好的移动固态比较爽，十几分钟就把数据备份完了。\n我觉得你想来看一下\nL\n显卡吧的那些事的微博视频\n​",
+      "mid": "5364054982922162",
+      "uid": "3641275894",
+      "url": "https://weibo.com/3641275894/RqSmucgbE",
+      "username": "显卡吧的那些事"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=SSD%E6%96%B9%E6%A1%88%E6%80%A7%E8%83%BD%E8%BF%BD%E5%B9%B3%E5%85%A8%E6%98%BE%E5%AD%98&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 37,
+  "source_url": "https://s.weibo.com/aisearch?q=SSD%E6%96%B9%E6%A1%88%E6%80%A7%E8%83%BD%E8%BF%BD%E5%B9%B3%E5%85%A8%E6%98%BE%E5%AD%98&Refer=weibo_aisearch&t=31"
+}
