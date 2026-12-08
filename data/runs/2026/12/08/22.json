@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-08T22:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "3c73c7275d4b4c04b3b3f438b2ac6430",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-08T22:10:35+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 313,
+    "responses": {
+      "200": 313
+    }
+  },
+  "references": {
+    "attitudes_count": 2545,
+    "comments_count": 2258,
+    "posts": 2917,
+    "reposts_count": 1650,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2881
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-08T22:00:05+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#习近平同冰岛总统互致贺电#",
+      "rank": 1,
+      "title": "习近平同冰岛总统互致贺电",
+      "topic_id": "231522f984da02281a51c152d2cffb66822cf2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "腾讯音乐被曝流失6400万月活",
+      "rank": 1,
+      "title": "腾讯音乐被曝流失6400万月活",
+      "topic_id": "231522407c7c9b830c57ed9b105744314b219c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约又有2名亚裔遇袭#",
+      "rank": 2,
+      "title": "纽约又有2名亚裔遇袭",
+      "topic_id": "231522a905189ce277fcb1c38806a841dae107"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国外贸彰显制造业大国硬核实力#",
+      "rank": 3,
+      "title": "中国外贸彰显制造业大国硬核实力",
+      "topic_id": "2315223d579604d99e842eb7465f4bb5678550"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谷爱凌回应发声太迟了#",
+      "rank": 4,
+      "title": "谷爱凌回应发声太迟了",
+      "topic_id": "231522e8494b656e0a334f5d495688c6967afc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黑人法官宽慰梁杰财案嫌犯被要求撤职#",
+      "rank": 5,
+      "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
+      "topic_id": "231522f1543ae59a2511a135b55f58abab8623"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#机票跌成地板价#",
+      "rank": 6,
+      "title": "机票跌成地板价",
+      "topic_id": "231522f592d76f38362c2c8569afb534337b1b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "轩染 退役",
+      "rank": 7,
+      "title": "轩染 退役",
+      "topic_id": "2315225c089fc2c7ea7b288e9dc97ae869ea12"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#批评盛饭学生老师已被停职#",
+      "rank": 8,
+      "title": "批评盛饭学生老师已被停职",
+      "topic_id": "2315222169eec04f5852cc0f10b3a70d5ea30d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈佳润一声姐姐给田曦薇听美了#",
+      "rank": 9,
+      "title": "沈佳润一声姐姐给田曦薇听美了",
+      "topic_id": "23152289acc653ddff3db9dd290cde5fa33067"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#首个卫视跨年演唱会官宣了#",
+      "rank": 10,
+      "title": "首个卫视跨年演唱会官宣了",
+      "topic_id": "231522764ac3ab430ab56343485b689a15f75c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#众星悼念梁杰财#",
+      "rank": 11,
+      "title": "众星悼念梁杰财",
+      "topic_id": "231522f5e3e369cef89db39b2e61346af8c213"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "梁杰财表弟是退伍美军",
+      "rank": 12,
+      "title": "梁杰财表弟是退伍美军",
+      "topic_id": "231522be7ad29591a6c5cc391a3e2582aeb5e4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#周杰伦为梁杰财发声#",
+      "rank": 13,
+      "title": "周杰伦为梁杰财发声",
+      "topic_id": "231522cd5873e6725543aba4870f9322bf76ba"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘亦菲为梁杰财捐款",
+      "rank": 14,
+      "title": "刘亦菲为梁杰财捐款",
+      "topic_id": "231522413edcddf2d2191b2a493aba0618cfbb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女童住院遭7次猥亵医院也应担责#",
+      "rank": 15,
+      "title": "女童住院遭7次猥亵医院也应担责",
+      "topic_id": "23152256434eecde38ae1c4edc60733c8c09bc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美评论员建议把3名凶手送到中国",
+      "rank": 16,
+      "title": "美评论员建议把3名凶手送到中国",
+      "topic_id": "23152205fed9f0d39fce8ce96d82295e04aace"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小罗伯特唐尼无视刘思慕韩网骂声一片#",
+      "rank": 17,
+      "title": "小罗伯特唐尼无视刘思慕韩网骂声一片",
+      "topic_id": "231522eb2cc3171adcdefcd7de14d4c3dd2660"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#一中国公民日本横滨遇袭#",
+      "rank": 18,
+      "title": "一中国公民日本横滨遇袭",
+      "topic_id": "2315226d6bacc0ebf23ce06be06252fa2fad18"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#戚薇说田曦薇文字矫情#",
+      "rank": 19,
+      "title": "戚薇说田曦薇文字矫情",
+      "topic_id": "2315223d999754ccc80a75e08a13d8ff63c38f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华为智驾买断3.6万月租499",
+      "rank": 20,
+      "title": "华为智驾买断3.6万月租499",
+      "topic_id": "231522344ca6b9c796f2ce041717a7bdbf2d5c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "日本拉面店卫生状况令人震惊",
+      "rank": 21,
+      "title": "日本拉面店卫生状况令人震惊",
+      "topic_id": "231522f4491595c03f25c3fbc4d2e53c11c247"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九成美喊话田栩宁支付赔偿款#",
+      "rank": 22,
+      "title": "九成美喊话田栩宁支付赔偿款",
+      "topic_id": "2315226b44086823a56bd2fbf0ef3e9daf951c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "地铁上黑人不断搭讪中学女孩",
+      "rank": 23,
+      "title": "地铁上黑人不断搭讪中学女孩",
+      "topic_id": "2315229a498df5fd8944ba29c26e77d9958b85"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘亦菲 永远怀念Jacky",
+      "rank": 24,
+      "title": "刘亦菲 永远怀念Jacky",
+      "topic_id": "23152201ee62c5597832920efccf81e834a447"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "字节跳动 抖音",
+      "rank": 25,
+      "title": "字节跳动 抖音",
+      "topic_id": "231522708f246a2ddc07bfbd63cc9e54eec30c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "女儿写作文劝妈妈别追星",
+      "rank": 26,
+      "title": "女儿写作文劝妈妈别追星",
+      "topic_id": "231522e1d23fb616c1b2789fd965324a3e08a5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "屋顶上的韩国人原型人物声援梁杰财",
+      "rank": 27,
+      "title": "屋顶上的韩国人原型人物声援梁杰财",
+      "topic_id": "23152248387e1732919a145e823dff3f8a180a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鞠婧祎最近掉发有点严重#",
+      "rank": 28,
+      "title": "鞠婧祎最近掉发有点严重",
+      "topic_id": "2315227f7f60a9c82943f2aa7a628a5a260db7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战冷脸笑脸完全两个气场#",
+      "rank": 29,
+      "title": "肖战冷脸笑脸完全两个气场",
+      "topic_id": "23152245b2da6810f826f98ef2ad1a15511aac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈佳润的综艺感#",
+      "rank": 30,
+      "title": "沈佳润的综艺感",
+      "topic_id": "231522d6108f01f726253e5242c2a895747eb1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#官方回应学生盛两碗米饭被批重大违纪#",
+      "rank": 31,
+      "title": "官方回应学生盛两碗米饭被批重大违纪",
+      "topic_id": "2315225641402fc3e761735d1ff658b0124dc3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小罗伯特唐尼想尽快来中国#",
+      "rank": 32,
+      "title": "小罗伯特唐尼想尽快来中国",
+      "topic_id": "23152286a4b33c744830fcf84aad2d70dcc967"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孩子被喂布洛芬2年确诊肾病综合征#",
+      "rank": 33,
+      "title": "孩子被喂布洛芬2年确诊肾病综合征",
+      "topic_id": "231522e6d6b5aa866df0aaab47da204cb5dd10"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战临场反应能力#",
+      "rank": 34,
+      "title": "肖战临场反应能力",
+      "topic_id": "231522eef3446d38ff16550e89af053f6f8bc6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#阜阳这项绝活火了三千年#",
+      "rank": 35,
+      "title": "阜阳这项绝活火了三千年",
+      "topic_id": "23152208a5496087e075509570108c192addc7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "复仇者联盟5",
+      "rank": 36,
+      "title": "复仇者联盟5",
+      "topic_id": "2315225c791aa6be3564a41e571b042f9baf5c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王者荣耀将追责泄密源头#",
+      "rank": 37,
+      "title": "王者荣耀将追责泄密源头",
+      "topic_id": "231522d5390831a196bec23210fb5e377496c0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#娜然悼念梁杰财#",
+      "rank": 38,
+      "title": "娜然悼念梁杰财",
+      "topic_id": "231522c93e2c5e5bb1970da71978686296c3b8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "九成美 田栩宁",
+      "rank": 39,
+      "title": "九成美 田栩宁",
+      "topic_id": "2315226f89ce67e8b1296711dbde766b7613c4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "何浩楠当舅舅",
+      "rank": 40,
+      "title": "何浩楠当舅舅",
+      "topic_id": "231522bd3ee38d15a468a9f925e2030cd32b5d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "父亲住院14天医保报销82%",
+      "rank": 41,
+      "title": "父亲住院14天医保报销82%",
+      "topic_id": "2315221ee90e45eb8fecfd454b5092bc33c79f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财老家不少人世代外出海外务工#",
+      "rank": 42,
+      "title": "梁杰财老家不少人世代外出海外务工",
+      "topic_id": "231522709ceb8a1ecdf05aa36419c3de0a306a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "简阳茶楼2名劝架顾客身亡",
+      "rank": 43,
+      "title": "简阳茶楼2名劝架顾客身亡",
+      "topic_id": "231522590d95397f12fbebe564e8d641a73f1a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "初中年级第一到高一校排700",
+      "rank": 44,
+      "title": "初中年级第一到高一校排700",
+      "topic_id": "231522a1cd0a31ca13b98408ee4193c92024d6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#在美遇害中国厨师亲属崩溃发声#",
+      "rank": 45,
+      "title": "在美遇害中国厨师亲属崩溃发声",
+      "topic_id": "231522a910bf53c7cd15c851ae93b3675afd93"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#PEL选手上素质课#",
+      "rank": 46,
+      "title": "PEL选手上素质课",
+      "topic_id": "231522423f11b780fcba4d0e523c87574271fd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "惠英红演戏 敢于扮丑",
+      "rank": 47,
+      "title": "惠英红演戏 敢于扮丑",
+      "topic_id": "231522e3ad561ab9c4eeb8f0571bacde8e0568"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白玉兰奖剧集首播要求#",
+      "rank": 48,
+      "title": "白玉兰奖剧集首播要求",
+      "topic_id": "231522813a959b62eedb83ede21c4672e50640"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李连杰演绎零重力悬浮感#",
+      "rank": 49,
+      "title": "李连杰演绎零重力悬浮感",
+      "topic_id": "2315227fd1a02e5959d06dd061d52830bafe3d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#AI短剧女主把内娱标准拉高了#",
+      "rank": 50,
+      "title": "AI短剧女主把内娱标准拉高了",
+      "topic_id": "231522693b4f7304486e4208f24798da013caa"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
