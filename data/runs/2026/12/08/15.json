@@ -1,0 +1,516 @@
+{
+  "captured_at": "2026-12-08T15:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "12fc821438334da0acee391c955912c1",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-08T15:10:28+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 307,
+    "responses": {
+      "200": 306,
+      "302": 1
+    }
+  },
+  "references": {
+    "attitudes_count": 2498,
+    "comments_count": 2234,
+    "posts": 2954,
+    "reposts_count": 1548,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2806
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-08T15:00:06+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记勉励文艺工作者扎根人民#",
+      "rank": 1,
+      "title": "总书记勉励文艺工作者扎根人民",
+      "topic_id": "231522e1532bde66d664c2844a8ea2411f6697"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#在美华人与黑人矛盾激化#",
+      "rank": 1,
+      "title": "在美华人与黑人矛盾激化",
+      "topic_id": "231522cef43a9d66576decd3f004f6044a9f00"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普称凶手简直是禽兽#",
+      "rank": 2,
+      "title": "特朗普称凶手简直是禽兽",
+      "topic_id": "231522dba7fe60f589d330b8a20140b85576cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#前11个月我国外贸延续良好增长态势#",
+      "rank": 3,
+      "title": "前11个月我国外贸延续良好增长态势",
+      "topic_id": "2315224a9b11c05f19eaced3a9ed83a00f352e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#哥哥聊天只打字妹妹报警确认其遇害#",
+      "rank": 4,
+      "title": "哥哥聊天只打字妹妹报警确认其遇害",
+      "topic_id": "231522094603f9f08c71b9a165309da2c242c2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#现在吊水扎针都发展到这个程度了#",
+      "rank": 5,
+      "title": "现在吊水扎针都发展到这个程度了",
+      "topic_id": "231522828da3a87802477171b17ec85f411ae8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约地铁又一名亚裔遇袭",
+      "rank": 6,
+      "title": "纽约地铁又一名亚裔遇袭",
+      "topic_id": "231522f5901811d7df137bba7696f850c2fe43"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王楚然逗黄景瑜#",
+      "rank": 7,
+      "title": "王楚然逗黄景瑜",
+      "topic_id": "231522f2759594cde88d858cbca454ad6f3e0b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026中国经济高频词#",
+      "rank": 8,
+      "title": "2026中国经济高频词",
+      "topic_id": "231522b678444b630639b3d29ef7c47cc168c9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "谷爱凌ins转发了自己的时尚帖",
+      "rank": 9,
+      "title": "谷爱凌ins转发了自己的时尚帖",
+      "topic_id": "231522822820fe64341901b29983d6d91d2bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "影视寒冬已经寒到电视剧里了",
+      "rank": 10,
+      "title": "影视寒冬已经寒到电视剧里了",
+      "topic_id": "23152230dca804be871a4a745920781297e117"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小罗伯特唐尼 无视刘思慕",
+      "rank": 11,
+      "title": "小罗伯特唐尼 无视刘思慕",
+      "topic_id": "231522d04eb0c709cd3754099db058abd92fd8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民日报谈赵丽颖等人担任体制内职务#",
+      "rank": 12,
+      "title": "人民日报谈赵丽颖等人担任体制内职务",
+      "topic_id": "231522a56ee080f83126b90b23cfaac9a331e1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约地铁亚裔男子遭围殴无人相助",
+      "rank": 13,
+      "title": "纽约地铁亚裔男子遭围殴无人相助",
+      "topic_id": "2315228cd7b5774a24ec222c4cae603d44029d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#首善答卷#",
+      "rank": 14,
+      "title": "首善答卷",
+      "topic_id": "231522315908c3ee96ddd5ba4c0c7904b87279"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#库里三分命中数#",
+      "rank": 15,
+      "title": "库里三分命中数",
+      "topic_id": "2315229236ea893b8779f0b41abad4be8ec95d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨紫琼为梁杰财捐款#",
+      "rank": 16,
+      "title": "杨紫琼为梁杰财捐款",
+      "topic_id": "231522d3c7702a326f43a142af74516340b225"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#NewJeans分开活动#",
+      "rank": 17,
+      "title": "NewJeans分开活动",
+      "topic_id": "231522c6551d578046a568101c4dace729a78d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张佳宁产后首条动态#",
+      "rank": 18,
+      "title": "张佳宁产后首条动态",
+      "topic_id": "231522c9059fb74ce77f201c9c27e6a2efdbb7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#网友吐槽智驾收费一辆车卖两遍#",
+      "rank": 19,
+      "title": "网友吐槽智驾收费一辆车卖两遍",
+      "topic_id": "23152223b19967290c7013028ac8fd1363e655"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈佳润个人综艺首秀#",
+      "rank": 20,
+      "title": "沈佳润个人综艺首秀",
+      "topic_id": "231522bbbb2e16a9160bed5ea685abfbf7f719"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#haerin和hyein可以叫h2h#",
+      "rank": 21,
+      "title": "haerin和hyein可以叫h2h",
+      "topic_id": "231522b626d523e1a7d63c80572c8c3078a007"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孩子被喂布洛芬2年确诊肾病综合征#",
+      "rank": 22,
+      "title": "孩子被喂布洛芬2年确诊肾病综合征",
+      "topic_id": "231522e6d6b5aa866df0aaab47da204cb5dd10"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小朋友的烦恼收到15万封回信#",
+      "rank": 23,
+      "title": "小朋友的烦恼收到15万封回信",
+      "topic_id": "23152264f1d0d51a615784faa0d2aac4229db9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙凡清新聊斋镜头#",
+      "rank": 24,
+      "title": "孙凡清新聊斋镜头",
+      "topic_id": "231522ac2f7a0950eb2470fb87a06321feca2c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "智驾买断还是订阅",
+      "rank": 25,
+      "title": "智驾买断还是订阅",
+      "topic_id": "2315225fb7d5371dc721bbdf831c1aa94e1666"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黄旭熙",
+      "rank": 26,
+      "title": "黄旭熙",
+      "topic_id": "2315227141b29ee9650695ddee0cd51ccf44ef"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李昀锐李一桐开机错位图#",
+      "rank": 27,
+      "title": "李昀锐李一桐开机错位图",
+      "topic_id": "231522c96073dd68021bb8ea9e638b5a95cfc9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026闪充与超充差异大吗#",
+      "rank": 28,
+      "title": "2026闪充与超充差异大吗",
+      "topic_id": "2315221f6a976a751608160aebe535b7f544a9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "发现AI有点像00年的互联网",
+      "rank": 29,
+      "title": "发现AI有点像00年的互联网",
+      "topic_id": "2315220748aa15b82558d0854758f41f39f53d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美军航母打击群14名水兵自杀身亡#",
+      "rank": 30,
+      "title": "美军航母打击群14名水兵自杀身亡",
+      "topic_id": "231522befa0091d7a3323fdbc4f5ccb88e2eb5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "12月12日全美游行",
+      "rank": 31,
+      "title": "12月12日全美游行",
+      "topic_id": "231522b97edf27840e6403b6c6016e203f895b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "家长呼吁取消家委会和护校岗",
+      "rank": 32,
+      "title": "家长呼吁取消家委会和护校岗",
+      "topic_id": "231522ce9f23d4854b2e1020bc45c43f03803e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "纽约黑人男子谈华人被视作软弱",
+      "rank": 33,
+      "title": "纽约黑人男子谈华人被视作软弱",
+      "topic_id": "231522a9265618cb813db247f380fb11304b85"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "想花我的钱就必须尊重我",
+      "rank": 34,
+      "title": "想花我的钱就必须尊重我",
+      "topic_id": "231522182d9a5ec7b85f3114c43e1247c0f554"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#原来眼睛生病了世界是这个样子#",
+      "rank": 35,
+      "title": "原来眼睛生病了世界是这个样子",
+      "topic_id": "2315223613e23b0abc8a0bbbc85431f3d9a93b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "乐华艺人经纪业务收入近4亿",
+      "rank": 36,
+      "title": "乐华艺人经纪业务收入近4亿",
+      "topic_id": "2315228c5c1ff4daabcb2239ed75dee4405760"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#TheShy没有拉扯iG#",
+      "rank": 37,
+      "title": "TheShy没有拉扯iG",
+      "topic_id": "23152228eef9f3877d91c2c6ccd1e332e24953"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "甲亢哥不知许昕是世界冠军",
+      "rank": 38,
+      "title": "甲亢哥不知许昕是世界冠军",
+      "topic_id": "231522fef0f0fd76d054624f65fa458cf0febd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#妈妈给麦迪娜买的婚前豪宅#",
+      "rank": 39,
+      "title": "妈妈给麦迪娜买的婚前豪宅",
+      "topic_id": "23152251da87dcf5f70be20072de1295753061"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#任时完晒与薛仁雅合照#",
+      "rank": 40,
+      "title": "任时完晒与薛仁雅合照",
+      "topic_id": "231522ee55e3662a32301325b6a876f18a5e76"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#于正说白鹿陈哲远是最佳cp#",
+      "rank": 41,
+      "title": "于正说白鹿陈哲远是最佳cp",
+      "topic_id": "23152260512ebd67ccef8183f6500666b3ddf5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财遇害案震动中美舆论#",
+      "rank": 42,
+      "title": "梁杰财遇害案震动中美舆论",
+      "topic_id": "23152299d9bc390e387c08ad0e81635fc8b3ce"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#在美华人580万无人想当下一梁杰财#",
+      "rank": 43,
+      "title": "在美华人580万无人想当下一梁杰财",
+      "topic_id": "23152270c8f7eebb7b3bd3850fdc020961cbb9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#新聊斋预告尺度#",
+      "rank": 44,
+      "title": "新聊斋预告尺度",
+      "topic_id": "23152295dd2a873c3973c34a003012dbbbb82d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "蔚来智驾付费订阅8000人",
+      "rank": 45,
+      "title": "蔚来智驾付费订阅8000人",
+      "topic_id": "2315226235a7dca8f57a70ed2f29e9a33e2483"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#minji要当演员了#",
+      "rank": 46,
+      "title": "minji要当演员了",
+      "topic_id": "23152218dc15af5a950770508095f782e7ba2b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "许昕带甲亢哥玩儿乒乓球",
+      "rank": 47,
+      "title": "许昕带甲亢哥玩儿乒乓球",
+      "topic_id": "23152246ba78cd0e430fa0f7a596eeff78378e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#内娱熟男徒步局#",
+      "rank": 48,
+      "title": "内娱熟男徒步局",
+      "topic_id": "2315221267f245e3f79f45103d47f210446c48"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#赵默笙十年了我还是吃这一套#",
+      "rank": 49,
+      "title": "赵默笙十年了我还是吃这一套",
+      "topic_id": "2315220a6478511cb983c1393b02d6e062b02a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "流感季打喷嚏不能用手捂",
+      "rank": 50,
+      "title": "流感季打喷嚏不能用手捂",
+      "topic_id": "231522fb072290ba3fab52c9230890705517da"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
