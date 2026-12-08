@@ -1,0 +1,17 @@
+{
+  "account": {
+    "badge": "黄V",
+    "observed_at": "2026-12-08T12:05:51+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "AI博主",
+    "verified_type": 0,
+    "verified_type_ext": 0
+  },
+  "body": "#SSD方案性能追平全显存#\nSSD 方案性能追平全显存：MiniMax 开源 MFlashKV，KV 缓存成本骤降 99%\n昨天，MiniMax 正式开源其高性能推理加速组件 MFlashKV。该方案已应用于新发布的 MiniMax M4 模型，核心思路是将大模型推理中持续膨胀的 KV Cache（键值缓存）从昂贵的 HBM 显存迁移到低成本 NVMe SSD，HBM 仅保留压缩索引与当前计算所需热点数据，从而大幅降低对高带宽显存的依赖。\n成本对比极为突出。按 2026 年 11 月市场均价估算，HBM 约 220 美元 /GB，主机DRAM 约 10 至 34 美元 /GB，企业级 SSD 仅约 1.25 美元 /GB。采用国产 SSD 方案后，单位存储容量成本较全 HBM 方案下降约 99.4%，SSD 每 GB 成本仅为 HBM 的约 1/176。这对于长上下文推理、Coding Agent 与高并发服务场景意义重大，以往这些场景极易耗尽 GPU 显存。\n性能方面实现追平。\n在 MiniMax M4 实验中，当 KV 仍能装入 HBM 时，768 个并发会话下 MFlashKV 输出吞吐达 38.5K Token/s，达到全 HBM 方案的 99.3%；每输出 Token 中位延迟同为 14.2 毫秒，完全持平。当并发会话增至 1152 个、KV 超出 HBM 容量后，全 HBM方案需重新计算被淘汰历史导致吞吐下降，而 MFlashK 可继续扩大解码批次，吞吐提升至 47.6K Token/s；进一步增至 1920 个会话时达 53.8K Token/s。\n在中位延迟不超过 25 毫秒条件下，其最高实测吞吐分别达到 DRAM 方案、HiCache与全 HBM 方案的 1.25 倍、1.39 倍与 1.39 倍。关键技术包括 GPU 直接驱动 NVMe I/O、异步读写，以及提前预测所需 KV 块并预取，将 SSD 读取延迟隐藏在计算过程中。方案已适配华为昇腾 950DT，支持加速器通过 UDMA 直接发起本机 NVMe SSD批量读写。\nMFlashKV 证明通过模型与存储基础设施协同设计，可用廉价 SSD 承接历史 KV，在不牺牲用户体验的前提下显著降低显存压力。创始人闫俊杰表示，SSD 容量可近乎无限，理论上可通过此方式支撑更大规模语言模型。该开源成果为国产算力承接旗舰级长上下文推理提供了可复用路径，AI 推理瓶颈正从纯算力向存储成本与容量延伸。",
+  "created_at_text": "Tue Dec 08 11:30:08 +0800 2026",
+  "mid": "5373814200599488",
+  "uid": "7579543187",
+  "url": "https://m.weibo.cn/detail/5373814200599488",
+  "username": "二阶变量"
+}

@@ -1,0 +1,17 @@
+{
+  "account": {
+    "badge": "蓝V",
+    "observed_at": "2026-12-08T12:05:53+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "知未科技官方微博",
+    "verified_type": 3,
+    "verified_type_ext": 50
+  },
+  "body": "【MiniMax开源MFlashKV：SSD方案性能追平全显存】\n12月8日消息，MiniMax正式开源MiniMax M4依赖的高性能加速基础组件MFlashKV，可以实现加速器直接发起的远端NVMe SSD中KVBlock异步读写能力。\n据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让KVCache有了冷热之分，而MFlashKV作为完整的生产级解决方案，在PD分离架构的基础上实现了Decoding侧基于SSD的动态KV加载，既增大了总KV缓存容量，也大幅减少了每个请求的平均HBM占用量。在高并发的Agentic对话场景中，通过更大的运行时请求容量上限，将Decoding节点的输出Token吞吐上限推至更高。\nMiniMax开源MFlashKV方案中为长上下文推理开发的远端NVMe SSD读写引擎。MFlashKV利用MSA2提前两层选出的KV块，在模型继续计算的同时，由加速器从SSD池中批量取回所需数据。\n在MiniMax M4的实验中，SSD方案和全显存方案的每输出token耗时等性能已实现一致。全国产SSD的方案可以降低约99.4%的成本，大大降低行业对HBM以及DRAM的依赖。\n官方表示，MFlashKV已适配华为昇腾950DT，开源实现支持昇腾AIV通过UDMA直接发起本机NVMe SSD批量读写。（IT之家）",
+  "created_at_text": "Tue Dec 08 11:26:42 +0800 2026",
+  "mid": "5373813332119922",
+  "uid": "6890756658",
+  "url": "https://m.weibo.cn/detail/5373813332119922",
+  "username": "知未科技"
+}
