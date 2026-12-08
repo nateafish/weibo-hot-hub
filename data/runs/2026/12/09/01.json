@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-09T01:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "32328f1a5ed04ab6a77af6a35b134b69",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-09T01:11:34+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 342,
+    "responses": {
+      "200": 342
+    }
+  },
+  "references": {
+    "attitudes_count": 2829,
+    "comments_count": 2481,
+    "posts": 3149,
+    "reposts_count": 1813,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3121
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-09T01:00:05+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#习近平同冰岛总统互致贺电#",
+      "rank": 1,
+      "title": "习近平同冰岛总统互致贺电",
+      "topic_id": "231522f984da02281a51c152d2cffb66822cf2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财案15岁女嫌犯面带微笑出庭#",
+      "rank": 1,
+      "title": "梁杰财案15岁女嫌犯面带微笑出庭",
+      "topic_id": "23152297aa3196c11e166785a58eaa888853cb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约又有2名亚裔遇袭#",
+      "rank": 2,
+      "title": "纽约又有2名亚裔遇袭",
+      "topic_id": "231522a905189ce277fcb1c38806a841dae107"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#明年经济工作这些部署和你有关#",
+      "rank": 3,
+      "title": "明年经济工作这些部署和你有关",
+      "topic_id": "2315221af7cb96bfb9395db33823e8805aaf3e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "梁杰财家属要求不要前去慰问",
+      "rank": 4,
+      "title": "梁杰财家属要求不要前去慰问",
+      "topic_id": "231522a958769055e9f8c36ca06106f52d06a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国女性在日被殴打画面曝光#",
+      "rank": 5,
+      "title": "中国女性在日被殴打画面曝光",
+      "topic_id": "23152259d8abba69b7cd4e27470e41648ffc90"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财母亲现状#",
+      "rank": 6,
+      "title": "梁杰财母亲现状",
+      "topic_id": "231522ac9c9754d8a83684907d61e2aa14742d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#机票跌成地板价#",
+      "rank": 7,
+      "title": "机票跌成地板价",
+      "topic_id": "231522f592d76f38362c2c8569afb534337b1b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "支颖 字节跳动",
+      "rank": 8,
+      "title": "支颖 字节跳动",
+      "topic_id": "231522127a69430751c48877cc05d843a1029f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李雪琴曝陈昊宇朋友圈误伤田曦薇#",
+      "rank": 9,
+      "title": "李雪琴曝陈昊宇朋友圈误伤田曦薇",
+      "topic_id": "2315226e1eba348175f93a254910ee3b72564b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#戚薇直接用手捂住李承铉嘴不让亲#",
+      "rank": 10,
+      "title": "戚薇直接用手捂住李承铉嘴不让亲",
+      "topic_id": "2315228025881f40142f0687a3700a1f9ae697"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "屋顶上的韩国人",
+      "rank": 11,
+      "title": "屋顶上的韩国人",
+      "topic_id": "231522b6e2addbfafbc1512a4a14377305e3ad"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "萌马删微信这事被低估了",
+      "rank": 12,
+      "title": "萌马删微信这事被低估了",
+      "topic_id": "231522a7cf5365ba2c8ed9674029514078a688"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "现在就出发",
+      "rank": 13,
+      "title": "现在就出发",
+      "topic_id": "231522ebc4a6bc810b42c0d6b455c3cf10a2a5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小罗伯特唐尼想尽快来中国#",
+      "rank": 14,
+      "title": "小罗伯特唐尼想尽快来中国",
+      "topic_id": "23152286a4b33c744830fcf84aad2d70dcc967"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "诚C",
+      "rank": 15,
+      "title": "诚C",
+      "topic_id": "2315225eaee5661aaa166e17f980de0caa6a1c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "提醒在日本的中国公民注意安全",
+      "rank": 16,
+      "title": "提醒在日本的中国公民注意安全",
+      "topic_id": "2315226cc0a835711108204434a4eec7db35ed"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "文韬妻子佳佳说刚得知怀孕时很崩溃",
+      "rank": 17,
+      "title": "文韬妻子佳佳说刚得知怀孕时很崩溃",
+      "topic_id": "2315222391011d652287f1d88f6ccab19c3e0c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#什么校规容不下孩子多吃一碗米饭#",
+      "rank": 18,
+      "title": "什么校规容不下孩子多吃一碗米饭",
+      "topic_id": "2315224e5cd20f59fcbe12b8add11831d9caed"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "轩染 退役",
+      "rank": 19,
+      "title": "轩染 退役",
+      "topic_id": "2315225c089fc2c7ea7b288e9dc97ae869ea12"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华为智驾买断3.6万月租499",
+      "rank": 20,
+      "title": "华为智驾买断3.6万月租499",
+      "topic_id": "231522344ca6b9c796f2ce041717a7bdbf2d5c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九成美胜诉了#",
+      "rank": 21,
+      "title": "九成美胜诉了",
+      "topic_id": "231522edf27601c1dd521730151fc100785c91"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田栩宁工作室最新声明#",
+      "rank": 22,
+      "title": "田栩宁工作室最新声明",
+      "topic_id": "231522274ac1ae9f291c92cdd5fb6ce615304b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#众星悼念梁杰财#",
+      "rank": 23,
+      "title": "众星悼念梁杰财",
+      "topic_id": "231522f5e3e369cef89db39b2e61346af8c213"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "地铁上黑人不断搭讪中学女孩",
+      "rank": 24,
+      "title": "地铁上黑人不断搭讪中学女孩",
+      "topic_id": "2315229a498df5fd8944ba29c26e77d9958b85"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#对方拒绝了你的恶意并回以真诚一击#",
+      "rank": 25,
+      "title": "对方拒绝了你的恶意并回以真诚一击",
+      "topic_id": "23152254db4bcbad581976e877b8475547c569"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "字节跳动 抖音",
+      "rank": 26,
+      "title": "字节跳动 抖音",
+      "topic_id": "231522708f246a2ddc07bfbd63cc9e54eec30c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华裔店主掏枪闹事者秒冷静",
+      "rank": 27,
+      "title": "华裔店主掏枪闹事者秒冷静",
+      "topic_id": "23152257a4a75c7a4eae971df4c3ceb145910e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#首个卫视跨年演唱会官宣了#",
+      "rank": 28,
+      "title": "首个卫视跨年演唱会官宣了",
+      "topic_id": "231522764ac3ab430ab56343485b689a15f75c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "信号",
+      "rank": 29,
+      "title": "信号",
+      "topic_id": "231522eaaf95ff2300b84f90fb44073a8e9c27"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苏翊鸣国际奥协最佳男运动员#",
+      "rank": 30,
+      "title": "苏翊鸣国际奥协最佳男运动员",
+      "topic_id": "231522b920b286ddcecd17a6737bb3be316685"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯6万会员534元退款#",
+      "rank": 31,
+      "title": "白小纯6万会员534元退款",
+      "topic_id": "231522144356f308d26bbce7a2ee2bf52414de"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝安乾镐郑伊安恋情#",
+      "rank": 32,
+      "title": "曝安乾镐郑伊安恋情",
+      "topic_id": "231522833c74896f926ae52348e2212dce2d3f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王者荣耀羊年限定皮肤图透",
+      "rank": 33,
+      "title": "王者荣耀羊年限定皮肤图透",
+      "topic_id": "231522ad72ba6cd7d5422ba53ed8e57edb5e7c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#辞掉为梁杰财发声主持人节目遭网友抵制#",
+      "rank": 34,
+      "title": "辞掉为梁杰财发声主持人节目遭网友抵制",
+      "topic_id": "231522a88e58da4a2c2dfb44dfca132fca5cb4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#陈赫的贤合庄这么赚钱的吗#",
+      "rank": 35,
+      "title": "陈赫的贤合庄这么赚钱的吗",
+      "topic_id": "231522c616e55dbedeaef32198d49dbca0cad8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯待处理退款534#",
+      "rank": 36,
+      "title": "白小纯待处理退款534",
+      "topic_id": "2315225a4b78464ce47979270196610ac9036f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黑人法官宽慰梁杰财案嫌犯被要求撤职#",
+      "rank": 37,
+      "title": "黑人法官宽慰梁杰财案嫌犯被要求撤职",
+      "topic_id": "231522f1543ae59a2511a135b55f58abab8623"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "女儿写作文劝妈妈别追星",
+      "rank": 38,
+      "title": "女儿写作文劝妈妈别追星",
+      "topic_id": "231522e1d23fb616c1b2789fd965324a3e08a5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "刘亦菲 永远怀念Jacky",
+      "rank": 39,
+      "title": "刘亦菲 永远怀念Jacky",
+      "topic_id": "23152201ee62c5597832920efccf81e834a447"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九成美喊话田栩宁支付赔偿款#",
+      "rank": 40,
+      "title": "九成美喊话田栩宁支付赔偿款",
+      "topic_id": "2315226b44086823a56bd2fbf0ef3e9daf951c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#颖儿付辛博女儿拉丁舞比赛第一名#",
+      "rank": 41,
+      "title": "颖儿付辛博女儿拉丁舞比赛第一名",
+      "topic_id": "231522585eee75b3b16851296bc2cb6f78229a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#辛芷蕾脱外套许光汉秒跟#",
+      "rank": 42,
+      "title": "辛芷蕾脱外套许光汉秒跟",
+      "topic_id": "231522540501747658e545509a994caac51bf0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "父亲住院14天医保报销82%",
+      "rank": 43,
+      "title": "父亲住院14天医保报销82%",
+      "topic_id": "2315221ee90e45eb8fecfd454b5092bc33c79f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#鞠婧祎最近掉发有点严重#",
+      "rank": 44,
+      "title": "鞠婧祎最近掉发有点严重",
+      "topic_id": "2315227f7f60a9c82943f2aa7a628a5a260db7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "无畏直播",
+      "rank": 45,
+      "title": "无畏直播",
+      "topic_id": "23152247092b41e40d18b1cb4ff5c5acff7a9d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#多部门介入顺丰货到付款乱象#",
+      "rank": 46,
+      "title": "多部门介入顺丰货到付款乱象",
+      "topic_id": "231522837b0cbef1bd5f369b95b1f5698b890b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈佳润的综艺感#",
+      "rank": 47,
+      "title": "沈佳润的综艺感",
+      "topic_id": "231522d6108f01f726253e5242c2a895747eb1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝江苏卫视跨年演唱会嘉宾#",
+      "rank": 48,
+      "title": "曝江苏卫视跨年演唱会嘉宾",
+      "topic_id": "231522a97669eaaac95f3011356b9d07f0c49a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#戚薇说田曦薇文字矫情#",
+      "rank": 49,
+      "title": "戚薇说田曦薇文字矫情",
+      "topic_id": "2315223d999754ccc80a75e08a13d8ff63c38f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#文韬妻子佳佳自曝剖腹产细节#",
+      "rank": 50,
+      "title": "文韬妻子佳佳自曝剖腹产细节",
+      "topic_id": "2315223c76db3fdde0ba6f4fdf083030216d04"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
