@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-09T10:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "c3aa6545751a4fc991ac330a12daa60f",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-09T10:10:48+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 319,
+    "responses": {
+      "200": 319
+    }
+  },
+  "references": {
+    "attitudes_count": 2717,
+    "comments_count": 2350,
+    "posts": 2997,
+    "reposts_count": 1683,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2970
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-09T10:00:05+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中波友谊源远流长#",
+      "rank": 1,
+      "title": "中波友谊源远流长",
+      "topic_id": "23152205433fc6a2d3ea6d93f0e32f584791e3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约又有2名亚裔遇袭#",
+      "rank": 1,
+      "title": "纽约又有2名亚裔遇袭",
+      "topic_id": "231522a905189ce277fcb1c38806a841dae107"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#音乐平台疯狂收费的代价#",
+      "rank": 2,
+      "title": "音乐平台疯狂收费的代价",
+      "topic_id": "231522d982e9caccb1b43844e2f48019e157a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国外贸彰显制造业大国硬核实力#",
+      "rank": 3,
+      "title": "中国外贸彰显制造业大国硬核实力",
+      "topic_id": "2315223d579604d99e842eb7465f4bb5678550"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#多部门介入顺丰货到付款乱象#",
+      "rank": 4,
+      "title": "多部门介入顺丰货到付款乱象",
+      "topic_id": "231522837b0cbef1bd5f369b95b1f5698b890b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小米正式任命原特斯拉高管孔艳双#",
+      "rank": 5,
+      "title": "小米正式任命原特斯拉高管孔艳双",
+      "topic_id": "231522cb0ba01d844cb71d96a7ce0d42ac7752"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国女性在日被殴打画面曝光#",
+      "rank": 6,
+      "title": "中国女性在日被殴打画面曝光",
+      "topic_id": "23152259d8abba69b7cd4e27470e41648ffc90"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "梁杰财家属要求不要前去慰问",
+      "rank": 7,
+      "title": "梁杰财家属要求不要前去慰问",
+      "topic_id": "231522a958769055e9f8c36ca06106f52d06a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "后会友期",
+      "rank": 8,
+      "title": "后会友期",
+      "topic_id": "2315222d57e8bbcff64f0c2538dbae559383ad"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约地铁每天增派100名警员#",
+      "rank": 9,
+      "title": "纽约地铁每天增派100名警员",
+      "topic_id": "2315220cbbd668694cfba2b50f8089a9dd5971"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#钢铁侠演员疑似歧视亚裔#",
+      "rank": 10,
+      "title": "钢铁侠演员疑似歧视亚裔",
+      "topic_id": "2315221fb020f4c3af99d63394b44961131b97"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谷爱凌火力全开了#",
+      "rank": 11,
+      "title": "谷爱凌火力全开了",
+      "topic_id": "23152200f0203727441cc7fa96a2f0bbb673eb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美国歌手发推污蔑梁杰财",
+      "rank": 12,
+      "title": "美国歌手发推污蔑梁杰财",
+      "topic_id": "2315222cf2c24f72a703c33ed2157b19600112"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "十年前喜茶40一杯排队两小时",
+      "rank": 13,
+      "title": "十年前喜茶40一杯排队两小时",
+      "topic_id": "231522baa65c80af896f226194fc173fd2e056"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#佟丽娅儿子朵朵减肥成功#",
+      "rank": 14,
+      "title": "佟丽娅儿子朵朵减肥成功",
+      "topic_id": "231522d760372161d25e1301f294ac1948d547"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘雯上班被抓拍上了韩国综艺#",
+      "rank": 15,
+      "title": "刘雯上班被抓拍上了韩国综艺",
+      "topic_id": "231522829aac9d10a5b8780ba4b0e0d8b5bc2d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张继科曝刘丁硕卖假货#",
+      "rank": 16,
+      "title": "张继科曝刘丁硕卖假货",
+      "topic_id": "2315229bdcd41b4154e0cc5796df31e6eb0dee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#肖战被AI盗脸#",
+      "rank": 17,
+      "title": "肖战被AI盗脸",
+      "topic_id": "231522cd3cf180f5f0625dfbd39440ebdf0f7c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#泽连斯基公开对美施压#",
+      "rank": 18,
+      "title": "泽连斯基公开对美施压",
+      "topic_id": "2315226a9b75f9a5b3e6acfb16d3df6eb3043c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#医生聚餐身亡家属查监控才知有饭局#",
+      "rank": 19,
+      "title": "医生聚餐身亡家属查监控才知有饭局",
+      "topic_id": "23152235d449b1ea9617a2e60a0b9345bde550"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#田曦薇尖叫之夜vlog#",
+      "rank": 20,
+      "title": "田曦薇尖叫之夜vlog",
+      "topic_id": "231522098b15dadd594d531d2e95a11b8f893d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谷爱凌为梁杰财捐款111111美元#",
+      "rank": 21,
+      "title": "谷爱凌为梁杰财捐款111111美元",
+      "topic_id": "2315221d2a5dedc5d78bb755ebff714eab3495"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#沈佳润是真正在韩国出道了的爱豆#",
+      "rank": 22,
+      "title": "沈佳润是真正在韩国出道了的爱豆",
+      "topic_id": "231522954cb2aad6da870f6363970b7c0a561b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "田栩宁方公布与九成美三案判决结果",
+      "rank": 23,
+      "title": "田栩宁方公布与九成美三案判决结果",
+      "topic_id": "231522133e73556476523990f7dabb42599f9b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王力宏为梁杰财捐出演唱会收益#",
+      "rank": 24,
+      "title": "王力宏为梁杰财捐出演唱会收益",
+      "topic_id": "2315223e86ace57415a2513c407cdd1d11c0a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄景瑜看王楚然的眼神不像演的#",
+      "rank": 25,
+      "title": "黄景瑜看王楚然的眼神不像演的",
+      "topic_id": "231522e698e18d02381f6505d4e8225321802a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华裔店主掏枪闹事者秒冷静",
+      "rank": 26,
+      "title": "华裔店主掏枪闹事者秒冷静",
+      "topic_id": "23152257a4a75c7a4eae971df4c3ceb145910e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谷爱凌ins为梁杰财发声了#",
+      "rank": 27,
+      "title": "谷爱凌ins为梁杰财发声了",
+      "topic_id": "23152283b8e48a97f9002f9460dbf90a29c7fe"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "分娩之痛不该被粗暴对待",
+      "rank": 28,
+      "title": "分娩之痛不该被粗暴对待",
+      "topic_id": "231522bcba4d6a688ac23f0f669b68b789dd03"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#颖儿付辛博结婚这么久还像热恋期一样#",
+      "rank": 29,
+      "title": "颖儿付辛博结婚这么久还像热恋期一样",
+      "topic_id": "231522a59d1359d2bd46edf4a713ec5975927d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#难怪柠萌老总一直感谢肖战#",
+      "rank": 30,
+      "title": "难怪柠萌老总一直感谢肖战",
+      "topic_id": "2315223c0898889b427de9e896e09e5d7e3cf2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "周杰伦 纽约地铁",
+      "rank": 31,
+      "title": "周杰伦 纽约地铁",
+      "topic_id": "23152202fa1bac0bfc16abc792eb23bf480cbc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#对方拒绝了你的恶意并回以真诚一击#",
+      "rank": 32,
+      "title": "对方拒绝了你的恶意并回以真诚一击",
+      "topic_id": "23152254db4bcbad581976e877b8475547c569"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#看懂肾脏发出的求救信号#",
+      "rank": 33,
+      "title": "看懂肾脏发出的求救信号",
+      "topic_id": "2315221e14f40e0a20c58692f6d0ecb4f81950"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "屋顶上的韩国人",
+      "rank": 34,
+      "title": "屋顶上的韩国人",
+      "topic_id": "231522b6e2addbfafbc1512a4a14377305e3ad"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "腾讯音乐月活流失与披露策略调整",
+      "rank": 35,
+      "title": "腾讯音乐月活流失与披露策略调整",
+      "topic_id": "23152211c8fe621ebc1485c6b7fad718de6242"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王者荣耀年限皮肤泄露#",
+      "rank": 36,
+      "title": "王者荣耀年限皮肤泄露",
+      "topic_id": "2315228f6240f27d52d05863612ff473485ba1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小米汽车销量只报整数",
+      "rank": 37,
+      "title": "小米汽车销量只报整数",
+      "topic_id": "23152226dd420c4b1175cfd8fafda1af1d7f7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#九成美胜诉了#",
+      "rank": 38,
+      "title": "九成美胜诉了",
+      "topic_id": "231522edf27601c1dd521730151fc100785c91"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#女子订婚190斤为了结婚减50斤#",
+      "rank": 39,
+      "title": "女子订婚190斤为了结婚减50斤",
+      "topic_id": "231522f5ced91abe4e8f401c8bf7fdaec27af9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#市民举报超载后遭被举报人深夜找上门#",
+      "rank": 40,
+      "title": "市民举报超载后遭被举报人深夜找上门",
+      "topic_id": "231522fc71b26fe72c405316331b00e6f0b4a3"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "萌马删微信这事被低估了",
+      "rank": 41,
+      "title": "萌马删微信这事被低估了",
+      "topic_id": "231522a7cf5365ba2c8ed9674029514078a688"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马化腾最担心的事情还是出现了#",
+      "rank": 42,
+      "title": "马化腾最担心的事情还是出现了",
+      "topic_id": "23152222f058022fbac47d288575fabc60b88f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯6万会员534元退款#",
+      "rank": 43,
+      "title": "白小纯6万会员534元退款",
+      "topic_id": "231522144356f308d26bbce7a2ee2bf52414de"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#人民日报解读房地产政策信号#",
+      "rank": 44,
+      "title": "人民日报解读房地产政策信号",
+      "topic_id": "231522c1dccbad1a6ad6add147f2d108100ee7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王者荣耀羊年限定皮肤图透",
+      "rank": 45,
+      "title": "王者荣耀羊年限定皮肤图透",
+      "topic_id": "231522ad72ba6cd7d5422ba53ed8e57edb5e7c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#为了减肥麦迪娜也太狠了#",
+      "rank": 46,
+      "title": "为了减肥麦迪娜也太狠了",
+      "topic_id": "231522a1ce78038704df32e6a99da9db7b548d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#不是这个是厉娜那个#",
+      "rank": 47,
+      "title": "不是这个是厉娜那个",
+      "topic_id": "231522952e1540c61e528e80c49ddc30be1983"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李一桐给李昀锐夹菜#",
+      "rank": 48,
+      "title": "李一桐给李昀锐夹菜",
+      "topic_id": "231522743a45a3e7578cb3f99c6e836075876c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马斯克称AI奇点已到来#",
+      "rank": 49,
+      "title": "马斯克称AI奇点已到来",
+      "topic_id": "2315223123f83a092a1af259c75c33d2a5dc02"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李雪琴曝陈昊宇朋友圈误伤田曦薇#",
+      "rank": 50,
+      "title": "李雪琴曝陈昊宇朋友圈误伤田曦薇",
+      "topic_id": "2315226e1eba348175f93a254910ee3b72564b"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
