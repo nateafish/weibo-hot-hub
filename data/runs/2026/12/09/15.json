@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-09T15:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "b8bc5996a1c146a3a719642c289fc68e",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-09T15:10:37+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 313,
+    "responses": {
+      "200": 313
+    }
+  },
+  "references": {
+    "attitudes_count": 2489,
+    "comments_count": 2135,
+    "posts": 2913,
+    "reposts_count": 1412,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2886
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-09T15:00:07+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#不断开创文艺事业繁荣发展新局面#",
+      "rank": 1,
+      "title": "不断开创文艺事业繁荣发展新局面",
+      "topic_id": "23152210475668d353ee97f38ec54b90dbc1ee"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#顺丰被曝明知骗局仍配合发货#",
+      "rank": 1,
+      "title": "顺丰被曝明知骗局仍配合发货",
+      "topic_id": "231522d6da1ec302ee06162544a5a2a6412ea8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#钢铁侠演员外网被大规模声讨#",
+      "rank": 2,
+      "title": "钢铁侠演员外网被大规模声讨",
+      "topic_id": "2315222a9ba35771c6d356a2415ac79c3e3671"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#服务业就业新机会来了#",
+      "rank": 3,
+      "title": "服务业就业新机会来了",
+      "topic_id": "2315229c1293fc111236fd91aabb007e2109ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "许飞 厉娜",
+      "rank": 4,
+      "title": "许飞 厉娜",
+      "topic_id": "231522a4f9deaeb3ccf54bbb784262d10814b6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国防部回应解放军2027年攻台#",
+      "rank": 5,
+      "title": "国防部回应解放军2027年攻台",
+      "topic_id": "231522c8dbf4710011a8d0d162d66c1b1a65bd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "林诗栋1比4不敌户上隼辅",
+      "rank": 6,
+      "title": "林诗栋1比4不敌户上隼辅",
+      "topic_id": "231522693a4588fb23d2724ae11d0fc6447b8e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王子璇当了6天领队留下1100块钱#",
+      "rank": 7,
+      "title": "王子璇当了6天领队留下1100块钱",
+      "topic_id": "23152274af8ee4d38e244e72d5c53bf55296e0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张继科为什么老是针对刘丁硕#",
+      "rank": 8,
+      "title": "张继科为什么老是针对刘丁硕",
+      "topic_id": "2315220ed535f1da1e5c7599b821825c8c9036"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#长剧营销已死#",
+      "rank": 9,
+      "title": "长剧营销已死",
+      "topic_id": "231522d51370be36beecc90540056e27c9b205"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#大众理想小米三足鼎立#",
+      "rank": 10,
+      "title": "大众理想小米三足鼎立",
+      "topic_id": "231522587b32c3ab00abc783bc4085ae92fd7b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普称梁杰财遇害案不需要调查#",
+      "rank": 11,
+      "title": "特朗普称梁杰财遇害案不需要调查",
+      "topic_id": "2315226c946f21674cd305f9584e2ecdc94942"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#原来谷爱凌一直是黑色头发啊#",
+      "rank": 12,
+      "title": "原来谷爱凌一直是黑色头发啊",
+      "topic_id": "2315227fef81606494731db42a2ec994ffab95"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财案15岁嫌犯母亲向记者挥拳#",
+      "rank": 13,
+      "title": "梁杰财案15岁嫌犯母亲向记者挥拳",
+      "topic_id": "231522cbddc13e138ef4257e38ef5634492b39"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "九成美与若若的判决结果",
+      "rank": 14,
+      "title": "九成美与若若的判决结果",
+      "topic_id": "2315226b98f63178aa838f83aaac7790d7a1a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财老家村干部称事情很严重#",
+      "rank": 15,
+      "title": "梁杰财老家村干部称事情很严重",
+      "topic_id": "231522de37b15132560aba1e774ed0d102b5a9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谢娜十年没联系张卫健#",
+      "rank": 16,
+      "title": "谢娜十年没联系张卫健",
+      "topic_id": "231522dda068130a80505b3168cec91d3a1dc6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#虞书欣的转发区站不下人了#",
+      "rank": 17,
+      "title": "虞书欣的转发区站不下人了",
+      "topic_id": "23152228f4e48830f5b59ffb2d5592308f2eae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝400多万红果粉丝顶流罢工#",
+      "rank": 18,
+      "title": "曝400多万红果粉丝顶流罢工",
+      "topic_id": "231522dbbcf80ffec15f96fa94c9ab23f6d838"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约华人称我们沉默太久#",
+      "rank": 19,
+      "title": "纽约华人称我们沉默太久",
+      "topic_id": "231522f95a2bef6003e1455907cb0f3cb11ca4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马斯克称AI奇点已到来#",
+      "rank": 20,
+      "title": "马斯克称AI奇点已到来",
+      "topic_id": "2315223123f83a092a1af259c75c33d2a5dc02"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "双胞胎记号弄丢分不清大小",
+      "rank": 21,
+      "title": "双胞胎记号弄丢分不清大小",
+      "topic_id": "231522c8a93b397de690e6df96e67af7e8b34e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯所有读不清的字都在里面#",
+      "rank": 22,
+      "title": "白小纯所有读不清的字都在里面",
+      "topic_id": "231522a7105cca34f0059b854bce61a40f4317"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#短剧演员岳雨婷直播带货#",
+      "rank": 23,
+      "title": "短剧演员岳雨婷直播带货",
+      "topic_id": "2315224b6e4934d3e15095eb1f539838b820e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#林锺勋申裕斌总决赛首战出局#",
+      "rank": 24,
+      "title": "林锺勋申裕斌总决赛首战出局",
+      "topic_id": "2315222d01afb1ec551ffb8e969300e450d60b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "四小时高铁中途停两分钟没抽上烟",
+      "rank": 25,
+      "title": "四小时高铁中途停两分钟没抽上烟",
+      "topic_id": "2315224d38f1aa21131691625f6455db7d4746"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#三姨给唐香玉介绍了40多个对象#",
+      "rank": 26,
+      "title": "三姨给唐香玉介绍了40多个对象",
+      "topic_id": "231522cd006a95ff479d3852679270cc21c86b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美众议员称梁杰财案是反人类罪行#",
+      "rank": 27,
+      "title": "美众议员称梁杰财案是反人类罪行",
+      "topic_id": "2315222bf32046f2348efafdca09917619056f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#拼多多新规助力商家资金周转#",
+      "rank": 28,
+      "title": "拼多多新规助力商家资金周转",
+      "topic_id": "2315224ab462dd1bbdedb32da5a0c26905686e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#狗子狂叫摇人救起一只东北虎#",
+      "rank": 29,
+      "title": "狗子狂叫摇人救起一只东北虎",
+      "topic_id": "231522269f0bb6e435d34e9e18a9307e9f084e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苏醒回应被后会友期换掉#",
+      "rank": 30,
+      "title": "苏醒回应被后会友期换掉",
+      "topic_id": "2315228f80cf79e3d83de580708a8c4830c872"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#虞书欣回复杨超越#",
+      "rank": 31,
+      "title": "虞书欣回复杨超越",
+      "topic_id": "2315221496c74196bcfd490729726e7a6c0a3c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "十年前喜茶40一杯排队两小时",
+      "rank": 32,
+      "title": "十年前喜茶40一杯排队两小时",
+      "topic_id": "231522baa65c80af896f226194fc173fd2e056"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "法拉盛华人女工被捅约77刀身亡",
+      "rank": 33,
+      "title": "法拉盛华人女工被捅约77刀身亡",
+      "topic_id": "2315221a8279ed4e245617a1d7ac07309e3d7a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#印度少女吞下手机36小时#",
+      "rank": 34,
+      "title": "印度少女吞下手机36小时",
+      "topic_id": "231522ea1dc102de251a4f740361f9433ac05e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#农村自建房已经进化到这种程度了吗#",
+      "rank": 35,
+      "title": "农村自建房已经进化到这种程度了吗",
+      "topic_id": "231522bb5ffa6f84443f829478ab6705e30753"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财命案逼明星发声也是一种裹挟#",
+      "rank": 36,
+      "title": "梁杰财命案逼明星发声也是一种裹挟",
+      "topic_id": "2315229b4c74c757d43c62c730fa0667d81275"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "韩国网友称更该尊敬梁杰财",
+      "rank": 37,
+      "title": "韩国网友称更该尊敬梁杰财",
+      "topic_id": "23152201269f9ffad966f2ca994826432f0bab"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#全哥回复青稚的商务低端#",
+      "rank": 38,
+      "title": "全哥回复青稚的商务低端",
+      "topic_id": "231522cf300adc6482755361e71d0b46523343"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#佟丽娅儿子朵朵减肥成功#",
+      "rank": 39,
+      "title": "佟丽娅儿子朵朵减肥成功",
+      "topic_id": "231522d760372161d25e1301f294ac1948d547"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#原来过期的食品都是这样处理的#",
+      "rank": 40,
+      "title": "原来过期的食品都是这样处理的",
+      "topic_id": "2315224ce096be953b2b0fdf1df39246a96e98"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "长沙独居女生停电总闸疑被拉",
+      "rank": 41,
+      "title": "长沙独居女生停电总闸疑被拉",
+      "topic_id": "231522bdf4bdce0fdd9dfa8664809685600cec"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "红果十亿日活靠善恶有报",
+      "rank": 42,
+      "title": "红果十亿日活靠善恶有报",
+      "topic_id": "23152282d4d4a42e744b728409aa1db3b8b343"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#流浪地球3首支片段#",
+      "rank": 43,
+      "title": "流浪地球3首支片段",
+      "topic_id": "2315229728680fdf6278194587419539c13dde"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#佟丽娅和朵朵出去旅游都要带着私教#",
+      "rank": 44,
+      "title": "佟丽娅和朵朵出去旅游都要带着私教",
+      "topic_id": "231522b69893bb5f1e274cd559b1895638b24f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#群星都爱的鸿蒙小甜点#",
+      "rank": 45,
+      "title": "群星都爱的鸿蒙小甜点",
+      "topic_id": "231522f78b5dc7a06cba247c5647531298bada"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "88岁姥姥抱60岁女儿说不怕",
+      "rank": 46,
+      "title": "88岁姥姥抱60岁女儿说不怕",
+      "topic_id": "231522e888ccc3c3e7215759df6a9863359868"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#下雪天才是穿搭考场#",
+      "rank": 47,
+      "title": "下雪天才是穿搭考场",
+      "topic_id": "231522d01a5d1b909a903a4805afd18fa9de06"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#农村大集藏着人间烟火#",
+      "rank": 48,
+      "title": "农村大集藏着人间烟火",
+      "topic_id": "23152200c666fd110852063e7e280a8b56ad88"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财案13岁嫌犯母亲酗酒开派对#",
+      "rank": 49,
+      "title": "梁杰财案13岁嫌犯母亲酗酒开派对",
+      "topic_id": "231522374912bc61d7bc1211c770132753c7fc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "为什么能力越强的人越会使用AI",
+      "rank": 50,
+      "title": "为什么能力越强的人越会使用AI",
+      "topic_id": "2315220c6465295f0a0dab075dcdd8268a2bc6"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
