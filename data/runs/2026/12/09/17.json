@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-09T17:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "e8098747089249e1948e7f6ed942aaa1",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-09T17:10:16+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 298,
+    "responses": {
+      "200": 298
+    }
+  },
+  "references": {
+    "attitudes_count": 2422,
+    "comments_count": 2048,
+    "posts": 2754,
+    "reposts_count": 1410,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 2718
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-09T17:00:08+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记引领中国经济巨轮行稳致远#",
+      "rank": 1,
+      "title": "总书记引领中国经济巨轮行稳致远",
+      "topic_id": "231522c6c602cd88bc345f6f593dfec000a9d7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节内部全员信#",
+      "rank": 1,
+      "title": "字节内部全员信",
+      "topic_id": "231522804cf5fd73f868d1905a767f1582da36"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#元旦可以请4休9#",
+      "rank": 2,
+      "title": "元旦可以请4休9",
+      "topic_id": "2315224dd9e20a1105bf35c820ad5fc5616818"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国航展观众齐唱歌唱祖国#",
+      "rank": 3,
+      "title": "中国航展观众齐唱歌唱祖国",
+      "topic_id": "231522ea5dee15d51682db9a19c24df45f508c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#顺丰被曝明知骗局仍配合发货#",
+      "rank": 4,
+      "title": "顺丰被曝明知骗局仍配合发货",
+      "topic_id": "231522d6da1ec302ee06162544a5a2a6412ea8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马航MH370可能坠落地#",
+      "rank": 5,
+      "title": "马航MH370可能坠落地",
+      "topic_id": "231522b945224c100feee0cbf6e3ca6307a5d6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小米汽车 特斯拉",
+      "rank": 6,
+      "title": "小米汽车 特斯拉",
+      "topic_id": "231522431f9f84d1e9d366e010ea14c8f5bc9e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#流浪地球3新角色#",
+      "rank": 7,
+      "title": "流浪地球3新角色",
+      "topic_id": "231522f7f23989cacb3481653a5d8ab6c09e80"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "余承东被曝不再直接负责华为大模型",
+      "rank": 8,
+      "title": "余承东被曝不再直接负责华为大模型",
+      "topic_id": "2315221db6222930c17c6e2c0da7cdadbf5485"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#国防部回应解放军2027年攻台#",
+      "rank": 9,
+      "title": "国防部回应解放军2027年攻台",
+      "topic_id": "231522c8dbf4710011a8d0d162d66c1b1a65bd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#王子璇当了6天领队留下1100块钱#",
+      "rank": 10,
+      "title": "王子璇当了6天领队留下1100块钱",
+      "topic_id": "23152274af8ee4d38e244e72d5c53bf55296e0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谢娜十年没联系张卫健#",
+      "rank": 11,
+      "title": "谢娜十年没联系张卫健",
+      "topic_id": "231522dda068130a80505b3168cec91d3a1dc6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘丁硕直播称删张继科微信#",
+      "rank": 12,
+      "title": "刘丁硕直播称删张继科微信",
+      "topic_id": "23152243b6ba2998b4d93d96e406798c90c514"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝400多万红果粉丝顶流罢工#",
+      "rank": 13,
+      "title": "曝400多万红果粉丝顶流罢工",
+      "topic_id": "231522dbbcf80ffec15f96fa94c9ab23f6d838"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财朋友圈曝光#",
+      "rank": 14,
+      "title": "梁杰财朋友圈曝光",
+      "topic_id": "23152224f79bc59ad45a71440c34d13ce1c563"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陶喆自述在美国经历过种族歧视",
+      "rank": 15,
+      "title": "陶喆自述在美国经历过种族歧视",
+      "topic_id": "2315220feb2f61001c03c1a26eca043b437207"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#钢铁侠演员外网被大规模声讨#",
+      "rank": 16,
+      "title": "钢铁侠演员外网被大规模声讨",
+      "topic_id": "2315222a9ba35771c6d356a2415ac79c3e3671"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李灿荣为梁杰财发声#",
+      "rank": 17,
+      "title": "李灿荣为梁杰财发声",
+      "topic_id": "2315220dd3559b29334818cd0353f995d4d127"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#特朗普称梁杰财遇害案不需要调查#",
+      "rank": 18,
+      "title": "特朗普称梁杰财遇害案不需要调查",
+      "topic_id": "2315226c946f21674cd305f9584e2ecdc94942"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#多个音乐APP屏蔽污蔑梁杰财的美国歌手#",
+      "rank": 19,
+      "title": "多个音乐APP屏蔽污蔑梁杰财的美国歌手",
+      "topic_id": "23152206dd7ed624e0aa59b238b19b8ccd8811"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#KPL冬季转会期转会报告#",
+      "rank": 20,
+      "title": "KPL冬季转会期转会报告",
+      "topic_id": "231522448e17e745ed0cc97512b57fc829c2c6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#QQ音乐屏蔽污蔑梁杰财美国歌手#",
+      "rank": 21,
+      "title": "QQ音乐屏蔽污蔑梁杰财美国歌手",
+      "topic_id": "23152267e6709da986381d0915d89ddc126c89"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苏醒回应被后会友期换掉#",
+      "rank": 22,
+      "title": "苏醒回应被后会友期换掉",
+      "topic_id": "2315228f80cf79e3d83de580708a8c4830c872"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#钎城锻炼减速带#",
+      "rank": 23,
+      "title": "钎城锻炼减速带",
+      "topic_id": "2315228de0e08e66dc35882f4a31e388097d4f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#金南俊悼念梁杰财#",
+      "rank": 24,
+      "title": "金南俊悼念梁杰财",
+      "topic_id": "231522281b5cdccd36e54c844b30cd13a53364"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#原来谷爱凌一直是黑色头发啊#",
+      "rank": 25,
+      "title": "原来谷爱凌一直是黑色头发啊",
+      "topic_id": "2315227fef81606494731db42a2ec994ffab95"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "法拉盛华人女工被捅约77刀身亡",
+      "rank": 26,
+      "title": "法拉盛华人女工被捅约77刀身亡",
+      "topic_id": "2315221a8279ed4e245617a1d7ac07309e3d7a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#户上隼辅说林诗栋看上去有些疲惫#",
+      "rank": 27,
+      "title": "户上隼辅说林诗栋看上去有些疲惫",
+      "topic_id": "23152286d1336411eb2c5da6a5c3eaedf85bd6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#印度少女吞下手机36小时#",
+      "rank": 28,
+      "title": "印度少女吞下手机36小时",
+      "topic_id": "231522ea1dc102de251a4f740361f9433ac05e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#流浪地球3演员阵容#",
+      "rank": 29,
+      "title": "流浪地球3演员阵容",
+      "topic_id": "231522f7419a4cbdc8fae4e8c84104969855ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小米18citywalk街拍神器#",
+      "rank": 30,
+      "title": "小米18citywalk街拍神器",
+      "topic_id": "231522b87f3f83d1553986ba9c0167312b7ed2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#苏醒家里发大水#",
+      "rank": 31,
+      "title": "苏醒家里发大水",
+      "topic_id": "2315220104f89e68728d52dc66985c10ab236d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#虞书欣跑错地方回复丞磊#",
+      "rank": 32,
+      "title": "虞书欣跑错地方回复丞磊",
+      "topic_id": "2315223c2f2f0ce3a9026fd157e459d096d861"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "字节办公椅回购 110元一把卖光了",
+      "rank": 33,
+      "title": "字节办公椅回购 110元一把卖光了",
+      "topic_id": "23152277ddd73d78ca046191f3c4167509da84"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#白小纯所有读不清的字都在里面#",
+      "rank": 34,
+      "title": "白小纯所有读不清的字都在里面",
+      "topic_id": "231522a7105cca34f0059b854bce61a40f4317"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#字节办公椅开始员工回购#",
+      "rank": 35,
+      "title": "字节办公椅开始员工回购",
+      "topic_id": "2315228e5502a5ab3d4737cf2f0b4a90db7c4f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙老奶回应谷爱凌#",
+      "rank": 36,
+      "title": "孙老奶回应谷爱凌",
+      "topic_id": "231522cdec7596c8bce4609ada01a8d032241d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曝虞书欣秉灯游男主各家都在争#",
+      "rank": 37,
+      "title": "曝虞书欣秉灯游男主各家都在争",
+      "topic_id": "2315224fa56fe8d51d079424fa04e5bbb389e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "双胞胎记号弄丢分不清大小",
+      "rank": 38,
+      "title": "双胞胎记号弄丢分不清大小",
+      "topic_id": "231522c8a93b397de690e6df96e67af7e8b34e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#在日被殴打中国女子未脱离生命危险#",
+      "rank": 39,
+      "title": "在日被殴打中国女子未脱离生命危险",
+      "topic_id": "2315220163cdfbe943c7cb259272f35055dcbd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "烂片寒冬",
+      "rank": 40,
+      "title": "烂片寒冬",
+      "topic_id": "231522aee9ab42d3307145b723d3a4fa602274"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#考生称机构考前题库与国网考题重合#",
+      "rank": 41,
+      "title": "考生称机构考前题库与国网考题重合",
+      "topic_id": "23152222a62164915d53c28bf4a8e823a3bca8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马筱梅儿子颜值#",
+      "rank": 42,
+      "title": "马筱梅儿子颜值",
+      "topic_id": "2315224ae85a2b07cb71bea3928a4b6b5c17fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#短剧演员岳雨婷直播带货#",
+      "rank": 43,
+      "title": "短剧演员岳雨婷直播带货",
+      "topic_id": "2315224b6e4934d3e15095eb1f539838b820e7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#成东日女儿这么大了#",
+      "rank": 44,
+      "title": "成东日女儿这么大了",
+      "topic_id": "231522e6c6fe71acd8713cdd0d5b473db62e58"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#小英cos张元英#",
+      "rank": 45,
+      "title": "小英cos张元英",
+      "topic_id": "2315220d862607967809fd7b22365ba4c4362c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "为什么能力越强的人越会使用AI",
+      "rank": 46,
+      "title": "为什么能力越强的人越会使用AI",
+      "topic_id": "2315220c6465295f0a0dab075dcdd8268a2bc6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#农村自建房已经进化到这种程度了吗#",
+      "rank": 47,
+      "title": "农村自建房已经进化到这种程度了吗",
+      "topic_id": "231522bb5ffa6f84443f829478ab6705e30753"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "华人区众筹近十万雇白人保安",
+      "rank": 48,
+      "title": "华人区众筹近十万雇白人保安",
+      "topic_id": "231522cf9cb01e6084e248d29f6b2cb6441150"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026汽车开始拼情商了#",
+      "rank": 49,
+      "title": "2026汽车开始拼情商了",
+      "topic_id": "231522d7b394d0bb23bd08695894a133c0bd6f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#周杰伦纽约地铁歌词戳中梁杰财事件#",
+      "rank": 50,
+      "title": "周杰伦纽约地铁歌词戳中梁杰财事件",
+      "topic_id": "231522ef582f8e20d0d0b86684154dd28bf5db"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
