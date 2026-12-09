@@ -1,0 +1,958 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 657,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 17,
+    "pages_per_topic_min": 1,
+    "posts": 5004,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-09T19:00:00+08:00",
+  "collector": {
+    "batch_id": "940bd202da6c4734a0dede16d1db82f1",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "elapsed_seconds": 1352.3,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 5004,
+        "zero": 2097
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 5004,
+        "zero": 2738
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 5004,
+        "zero": 4154
+      },
+      "views_count": {
+        "null": 5004,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 5004
+  },
+  "finished_at": "2026-12-09T19:22:36+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "selected_count": 51,
+  "started_at": "2026-12-09T19:00:04+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 657,
+    "pages_attempted": 751,
+    "posts": 5004,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:00:36+08:00",
+      "last_observed_at": "2026-12-09T19:06:37+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#不断开创文艺事业繁荣发展新局面#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "不断开创文艺事业繁荣发展新局面",
+      "topic_id": "23152210475668d353ee97f38ec54b90dbc1ee",
+      "unique_posts": 28
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:00:28+08:00",
+      "last_observed_at": "2026-12-09T19:21:55+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#杨有林受贿22.14亿余元#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "杨有林受贿22.14亿余元",
+      "topic_id": "2315228961b59df245e75b8c7326b8669679a2",
+      "unique_posts": 117
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:00:49+08:00",
+      "last_observed_at": "2026-12-09T19:21:55+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#马航MH370可能坠落地#",
+      "rank": 2,
+      "stop": "page_limit",
+      "title": "马航MH370可能坠落地",
+      "topic_id": "231522b945224c100feee0cbf6e3ca6307a5d6",
+      "unique_posts": 149
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:00:51+08:00",
+      "last_observed_at": "2026-12-09T19:05:28+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#新模式新业态激发就业新机遇#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "新模式新业态激发就业新机遇",
+      "topic_id": "231522d29f96982780f24a11dc25cf99ffed39",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "5": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:00:59+08:00",
+      "last_observed_at": "2026-12-09T19:21:58+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#杨有林被执行死刑#",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "杨有林被执行死刑",
+      "topic_id": "2315222560919d99e6336c6e0236802e99e404",
+      "unique_posts": 125
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:01:04+08:00",
+      "last_observed_at": "2026-12-09T19:21:58+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#字节内部全员信#",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "字节内部全员信",
+      "topic_id": "231522804cf5fd73f868d1905a767f1582da36",
+      "unique_posts": 175
+    },
+    {
+      "empty_pages": {
+        "18": "no_new_results",
+        "4": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:01:09+08:00",
+      "last_observed_at": "2026-12-09T19:22:00+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#元旦可以请4休9#",
+      "rank": 6,
+      "stop": "page_limit",
+      "title": "元旦可以请4休9",
+      "topic_id": "2315224dd9e20a1105bf35c820ad5fc5616818",
+      "unique_posts": 129
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:01:11+08:00",
+      "last_observed_at": "2026-12-09T19:22:01+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#王楚钦孙颖莎vs邱党温特#",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "王楚钦孙颖莎vs邱党温特",
+      "topic_id": "231522f8345fda7525f57d3b0e7585e97114e7",
+      "unique_posts": 145
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:01:20+08:00",
+      "last_observed_at": "2026-12-09T19:08:04+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#字节办公椅原价超8000元#",
+      "rank": 8,
+      "stop": "consecutive_empty_pages",
+      "title": "字节办公椅原价超8000元",
+      "topic_id": "231522800e1fd5eba3529f4ae282e60a33a08f",
+      "unique_posts": 34
+    },
+    {
+      "empty_pages": {
+        "12": "no_new_results",
+        "8": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:01:19+08:00",
+      "last_observed_at": "2026-12-09T19:22:03+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#云初令开播#",
+      "rank": 9,
+      "stop": "page_limit",
+      "title": "云初令开播",
+      "topic_id": "23152286d294afcbf132744855674b9f7d7a5d",
+      "unique_posts": 92
+    },
+    {
+      "empty_pages": {
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:01:29+08:00",
+      "last_observed_at": "2026-12-09T19:19:56+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#现发4第一#",
+      "rank": 10,
+      "stop": "consecutive_empty_pages",
+      "title": "现发4第一",
+      "topic_id": "231522244d38ce38c880c176a33d499314cc54",
+      "unique_posts": 98
+    },
+    {
+      "empty_pages": {
+        "4": "no_new_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:01:32+08:00",
+      "last_observed_at": "2026-12-09T19:06:53+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "哈佛毕业者称梁杰财案非亚裔仇恨",
+      "rank": 11,
+      "stop": "consecutive_empty_pages",
+      "title": "哈佛毕业者称梁杰财案非亚裔仇恨",
+      "topic_id": "23152290f19e955aefcafeae691546d84e9d17",
+      "unique_posts": 22
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:01:41+08:00",
+      "last_observed_at": "2026-12-09T19:22:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "沈腾 长剧",
+      "rank": 12,
+      "stop": "page_limit",
+      "title": "沈腾 长剧",
+      "topic_id": "23152232170b29abdcaf8f5d68bb3eb1c2736f",
+      "unique_posts": 136
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:01:51+08:00",
+      "last_observed_at": "2026-12-09T19:09:25+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#纽约地铁上基本看不到亚裔了#",
+      "rank": 13,
+      "stop": "consecutive_empty_pages",
+      "title": "纽约地铁上基本看不到亚裔了",
+      "topic_id": "231522078011a43efd0d9d089f1909668400dc",
+      "unique_posts": 41
+    },
+    {
+      "empty_pages": {
+        "19": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:02:07+08:00",
+      "last_observed_at": "2026-12-09T19:22:07+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "梁杰财",
+      "rank": 14,
+      "stop": "page_limit",
+      "title": "梁杰财",
+      "topic_id": "231522a1cae990803625e02b1c955d897b98a2",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:02:03+08:00",
+      "last_observed_at": "2026-12-09T19:22:09+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "油价",
+      "rank": 15,
+      "stop": "page_limit",
+      "title": "油价",
+      "topic_id": "231522795ccd756dc3cabecdd2d9bbe92d6619",
+      "unique_posts": 165
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:02:11+08:00",
+      "last_observed_at": "2026-12-09T19:12:37+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "#刘亦菲用自己好莱坞前程去撑一个立场#",
+      "rank": 16,
+      "stop": "consecutive_empty_pages",
+      "title": "刘亦菲用自己好莱坞前程去撑一个立场",
+      "topic_id": "231522cbc58e3a01a3d18a6753876d8f787689",
+      "unique_posts": 39
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:02:14+08:00",
+      "last_observed_at": "2026-12-09T19:22:10+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#薛仁雅入驻微博#",
+      "rank": 17,
+      "stop": "page_limit",
+      "title": "薛仁雅入驻微博",
+      "topic_id": "231522d8e6b610e4ca93af057e42c7abe417e0",
+      "unique_posts": 98
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:02:35+08:00",
+      "last_observed_at": "2026-12-09T19:22:12+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "刘亦菲的三次发声",
+      "rank": 18,
+      "stop": "page_limit",
+      "title": "刘亦菲的三次发声",
+      "topic_id": "231522513a6d63c70dd796556bd0151fb59a0a",
+      "unique_posts": 158
+    },
+    {
+      "empty_pages": {
+        "19": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:02:30+08:00",
+      "last_observed_at": "2026-12-09T19:22:13+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#谢娜十年没联系张卫健#",
+      "rank": 19,
+      "stop": "page_limit",
+      "title": "谢娜十年没联系张卫健",
+      "topic_id": "231522dda068130a80505b3168cec91d3a1dc6",
+      "unique_posts": 171
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:02:48+08:00",
+      "last_observed_at": "2026-12-09T19:19:24+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 19,
+      "query": "#顺丰回应被曝明知骗局仍配合发货#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "顺丰回应被曝明知骗局仍配合发货",
+      "topic_id": "23152203e732af7a1b71d6bc952b4d62395368",
+      "unique_posts": 132
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:02:54+08:00",
+      "last_observed_at": "2026-12-09T19:05:54+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#梁杰财朋友圈#",
+      "rank": 21,
+      "stop": "consecutive_empty_pages",
+      "title": "梁杰财朋友圈",
+      "topic_id": "2315226f7f70db554a0cba2ae1e277d6645449",
+      "unique_posts": 13
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:02:54+08:00",
+      "last_observed_at": "2026-12-09T19:13:39+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "自动续费忘关为15块退款不活了",
+      "rank": 22,
+      "stop": "consecutive_empty_pages",
+      "title": "自动续费忘关为15块退款不活了",
+      "topic_id": "231522608ee9f19aeaac4312f8b8f31dfa5a7d",
+      "unique_posts": 56
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:02:59+08:00",
+      "last_observed_at": "2026-12-09T19:22:15+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#虞书欣宋威龙友谊#",
+      "rank": 23,
+      "stop": "page_limit",
+      "title": "虞书欣宋威龙友谊",
+      "topic_id": "23152293be80752715bc5c978ee2da1e9064b1",
+      "unique_posts": 159
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:01+08:00",
+      "last_observed_at": "2026-12-09T19:05:58+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "黄少玲遇害 家属失去经济支柱",
+      "rank": 24,
+      "stop": "consecutive_empty_pages",
+      "title": "黄少玲遇害 家属失去经济支柱",
+      "topic_id": "2315220115281daaca2fbdb433847def9bb11e",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {
+        "7": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:01+08:00",
+      "last_observed_at": "2026-12-09T19:22:16+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "白小纯公主抱青稚 AI图",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "白小纯公主抱青稚 AI图",
+      "topic_id": "2315223bafc4f43435963715e09b78fce889b4",
+      "unique_posts": 111
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:03:16+08:00",
+      "last_observed_at": "2026-12-09T19:22:18+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#曝400多万红果粉丝顶流罢工#",
+      "rank": 26,
+      "stop": "page_limit",
+      "title": "曝400多万红果粉丝顶流罢工",
+      "topic_id": "231522dbbcf80ffec15f96fa94c9ab23f6d838",
+      "unique_posts": 170
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:16+08:00",
+      "last_observed_at": "2026-12-09T19:15:36+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "陶喆自述在美国经历过种族歧视",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "陶喆自述在美国经历过种族歧视",
+      "topic_id": "2315220feb2f61001c03c1a26eca043b437207",
+      "unique_posts": 94
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:03:21+08:00",
+      "last_observed_at": "2026-12-09T19:22:19+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "流浪地球 时间都去哪了",
+      "rank": 28,
+      "stop": "page_limit",
+      "title": "流浪地球 时间都去哪了",
+      "topic_id": "23152211e4ab502fa255d87e82ac4f9a433546",
+      "unique_posts": 159
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:38+08:00",
+      "last_observed_at": "2026-12-09T19:07:20+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "减重药对更年期女性效果显著",
+      "rank": 29,
+      "stop": "consecutive_empty_pages",
+      "title": "减重药对更年期女性效果显著",
+      "topic_id": "231522647f52227e5d4f37102a6a0c093894fa",
+      "unique_posts": 24
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:03:37+08:00",
+      "last_observed_at": "2026-12-09T19:22:22+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#苏醒回应被后会友期换掉#",
+      "rank": 30,
+      "stop": "page_limit",
+      "title": "苏醒回应被后会友期换掉",
+      "topic_id": "2315228f80cf79e3d83de580708a8c4830c872",
+      "unique_posts": 158
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results",
+        "11": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:40+08:00",
+      "last_observed_at": "2026-12-09T19:12:54+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "云初令热度",
+      "rank": 31,
+      "stop": "consecutive_empty_pages",
+      "title": "云初令热度",
+      "topic_id": "2315229a706fa98e99be04587878bd67cd4ef4",
+      "unique_posts": 54
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:46+08:00",
+      "last_observed_at": "2026-12-09T19:03:46+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "美国黑人已经让非洲人看不下去了",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "美国黑人已经让非洲人看不下去了",
+      "topic_id": "2315225c77a22bb592bea20b2f539d8ee67e1d",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:03:59+08:00",
+      "last_observed_at": "2026-12-09T19:22:22+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#顺丰被曝明知骗局仍配合发货#",
+      "rank": 33,
+      "stop": "page_limit",
+      "title": "顺丰被曝明知骗局仍配合发货",
+      "topic_id": "231522d6da1ec302ee06162544a5a2a6412ea8",
+      "unique_posts": 177
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:03:49+08:00",
+      "last_observed_at": "2026-12-09T19:20:58+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#韩网对宁艺卓发声的反应#",
+      "rank": 34,
+      "stop": "page_limit",
+      "title": "韩网对宁艺卓发声的反应",
+      "topic_id": "23152290394b8c978079b4912c4c5c86751eb8",
+      "unique_posts": 144
+    },
+    {
+      "empty_pages": {
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:00+08:00",
+      "last_observed_at": "2026-12-09T19:20:18+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#字节办公椅开始员工回购#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "字节办公椅开始员工回购",
+      "topic_id": "2315228e5502a5ab3d4737cf2f0b4a90db7c4f",
+      "unique_posts": 152
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:02+08:00",
+      "last_observed_at": "2026-12-09T19:06:15+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#多个韩国爱豆悼念梁杰财#",
+      "rank": 36,
+      "stop": "consecutive_empty_pages",
+      "title": "多个韩国爱豆悼念梁杰财",
+      "topic_id": "231522a4eef46e8f473aba7f8644eda3c5a569",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:09+08:00",
+      "last_observed_at": "2026-12-09T19:06:17+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#针对亚裔的仇恨又来了#",
+      "rank": 37,
+      "stop": "consecutive_empty_pages",
+      "title": "针对亚裔的仇恨又来了",
+      "topic_id": "23152265d4ccfd2a09ce5d7f60dd93131dc061",
+      "unique_posts": 11
+    },
+    {
+      "empty_pages": {
+        "16": "no_more_results",
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "5": "no_new_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:06+08:00",
+      "last_observed_at": "2026-12-09T19:18:53+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 18,
+      "query": "#宗师有打职业的规划#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "宗师有打职业的规划",
+      "topic_id": "2315220430fe7c0d138d1730aeebe0e276a999",
+      "unique_posts": 111
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:17+08:00",
+      "last_observed_at": "2026-12-09T19:13:56+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "字节办公椅回购 110元一把卖光了",
+      "rank": 39,
+      "stop": "consecutive_empty_pages",
+      "title": "字节办公椅回购 110元一把卖光了",
+      "topic_id": "23152277ddd73d78ca046191f3c4167509da84",
+      "unique_posts": 86
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:04:30+08:00",
+      "last_observed_at": "2026-12-09T19:22:27+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "张继科直播回应刘丁硕",
+      "rank": 40,
+      "stop": "page_limit",
+      "title": "张继科直播回应刘丁硕",
+      "topic_id": "2315226ff3a7bb11e840507f6538989e5cc2c2",
+      "unique_posts": 178
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:44+08:00",
+      "last_observed_at": "2026-12-09T19:13:02+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "#你家洗烘一体机烘完还要晾吗#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "你家洗烘一体机烘完还要晾吗",
+      "topic_id": "2315228360a20f020cacd83b9ffb2d731f06bd",
+      "unique_posts": 68
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:36+08:00",
+      "last_observed_at": "2026-12-09T19:14:57+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#搜狐删除田栩宁时尚盛典相关内容#",
+      "rank": 42,
+      "stop": "consecutive_empty_pages",
+      "title": "搜狐删除田栩宁时尚盛典相关内容",
+      "topic_id": "2315228098df5031711139808f5606ecd0d187",
+      "unique_posts": 64
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:45+08:00",
+      "last_observed_at": "2026-12-09T19:04:45+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "特朗普母亲在纽约曾遭遇暴力袭击",
+      "rank": 43,
+      "stop": "consecutive_empty_pages",
+      "title": "特朗普母亲在纽约曾遭遇暴力袭击",
+      "topic_id": "2315221b845c7c87892b7b63ad9244ff342e8a",
+      "unique_posts": 5
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:46+08:00",
+      "last_observed_at": "2026-12-09T19:13:05+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "滑雪就得穿鲜艳的衣服",
+      "rank": 44,
+      "stop": "consecutive_empty_pages",
+      "title": "滑雪就得穿鲜艳的衣服",
+      "topic_id": "23152216ce87430d7a155f064ce68af4032b1f",
+      "unique_posts": 59
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:04:52+08:00",
+      "last_observed_at": "2026-12-09T19:22:28+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#KSG一笙欢迎回家#",
+      "rank": 45,
+      "stop": "page_limit",
+      "title": "KSG一笙欢迎回家",
+      "topic_id": "231522747c878bc4b6f2c7ccd53456cff62765",
+      "unique_posts": 155
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:04:59+08:00",
+      "last_observed_at": "2026-12-09T19:22:30+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "小米汽车 特斯拉",
+      "rank": 46,
+      "stop": "page_limit",
+      "title": "小米汽车 特斯拉",
+      "topic_id": "231522431f9f84d1e9d366e010ea14c8f5bc9e",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:04:57+08:00",
+      "last_observed_at": "2026-12-09T19:19:42+08:00",
+      "page_retries": 0,
+      "pages": 16,
+      "pages_at_30_minutes": 16,
+      "pages_attempted": 19,
+      "query": "#虞书欣跑错地方回复丞磊#",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "虞书欣跑错地方回复丞磊",
+      "topic_id": "2315223c2f2f0ce3a9026fd157e459d096d861",
+      "unique_posts": 131
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:05:15+08:00",
+      "last_observed_at": "2026-12-09T19:11:17+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#多家银行信用卡突然降额#",
+      "rank": 48,
+      "stop": "consecutive_empty_pages",
+      "title": "多家银行信用卡突然降额",
+      "topic_id": "2315229dc8daea29907623465b832f279dd15c",
+      "unique_posts": 55
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-09T19:05:06+08:00",
+      "last_observed_at": "2026-12-09T19:22:31+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#白玉兰男女主角提名预测#",
+      "rank": 49,
+      "stop": "page_limit",
+      "title": "白玉兰男女主角提名预测",
+      "topic_id": "2315224ad68ae9239b27059230c3c01fd16bd2",
+      "unique_posts": 165
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-09T19:05:22+08:00",
+      "last_observed_at": "2026-12-09T19:06:35+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#字节正在完成身份切换#",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "字节正在完成身份切换",
+      "topic_id": "231522485636bc85b3945d5dfc2f7da815da6c",
+      "unique_posts": 18
+    }
+  ],
+  "unresolved_topics": []
+}
