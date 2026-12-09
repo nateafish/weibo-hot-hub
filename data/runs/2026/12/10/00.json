@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-10T00:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "23cd23cddeb240388c6ade9e276a8478",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-10T00:10:10+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 298,
+    "responses": {
+      "200": 298
+    }
+  },
+  "references": {
+    "attitudes_count": 2372,
+    "comments_count": 2025,
+    "posts": 2827,
+    "reposts_count": 1463,
+    "snapshots": 48,
+    "views_count": 0,
+    "with_account": 2663
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-10T00:00:08+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 48,
+    "ai_unchanged": 2,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记这样勉励文艺工作者#",
+      "rank": 1,
+      "title": "总书记这样勉励文艺工作者",
+      "topic_id": "2315229050518980821542dd67686315724edb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#suk直播#",
+      "rank": 1,
+      "title": "suk直播",
+      "topic_id": "2315226fd71c06bcd421464fc15160340d974c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#离职沟通会上手机突然恢复出厂设置#",
+      "rank": 2,
+      "title": "离职沟通会上手机突然恢复出厂设置",
+      "topic_id": "231522b89d61462af8ae439c4b396079d1e20e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#航展现场93岁老兵向运20b郑重敬礼#",
+      "rank": 3,
+      "title": "航展现场93岁老兵向运20b郑重敬礼",
+      "topic_id": "23152253d696ef4f7a89a49cc0d159b5edc25b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "33点评Faker",
+      "rank": 4,
+      "title": "33点评Faker",
+      "topic_id": "2315228359762dcc4a4114b8dc8dfe071b90eb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#被捅77刀女工儿子不相信妈妈去世#",
+      "rank": 5,
+      "title": "被捅77刀女工儿子不相信妈妈去世",
+      "topic_id": "231522da8aef82f5e63feb5dc8218746ba9831"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#虞书欣真瓜主来了#",
+      "rank": 6,
+      "title": "虞书欣真瓜主来了",
+      "topic_id": "231522435f26a35126aee8c3e77d474850c921"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "字节办公椅闲鱼炒到350",
+      "rank": 7,
+      "title": "字节办公椅闲鱼炒到350",
+      "topic_id": "2315226c34831f6a70e44f08700a53b99bf975"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#时隔一年C罗再次回应甲亢哥中国行#",
+      "rank": 8,
+      "title": "时隔一年C罗再次回应甲亢哥中国行",
+      "topic_id": "231522aba36464488c2f4bf4f67263175ab68e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#2026金砖国家治国理政研讨会暨人文交流论坛#",
+      "rank": 9,
+      "title": "2026金砖国家治国理政研讨会暨人文交流论坛",
+      "topic_id": "23152242456246e1d97b8ec989d81727c98e8e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "云初令 后会友期",
+      "rank": 10,
+      "title": "云初令 后会友期",
+      "topic_id": "23152200b294f54913d68e93e604a1b43b8128"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "好莱坞对梁杰财遇害集体冷漠",
+      "rank": 11,
+      "title": "好莱坞对梁杰财遇害集体冷漠",
+      "topic_id": "23152251f3a1ff53cb4dcbe12953be65e088e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#后会友期丢掉第一的原因#",
+      "rank": 12,
+      "title": "后会友期丢掉第一的原因",
+      "topic_id": "231522dad04aa3c8b7f25c339fa07f9c389c0c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘亦菲用自己好莱坞前程去撑一个立场#",
+      "rank": 13,
+      "title": "刘亦菲用自己好莱坞前程去撑一个立场",
+      "topic_id": "231522cbc58e3a01a3d18a6753876d8f787689"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "印度人凌晨排队办中国签证",
+      "rank": 14,
+      "title": "印度人凌晨排队办中国签证",
+      "topic_id": "2315222530abdb11a31af3c12a2b97ed5433f4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小罗伯特唐尼发了和刘思慕互动",
+      "rank": 15,
+      "title": "小罗伯特唐尼发了和刘思慕互动",
+      "topic_id": "231522dca3aedd37011860a4f41c223fd2b8fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "星光大赏阵容",
+      "rank": 16,
+      "title": "星光大赏阵容",
+      "topic_id": "2315225ea8d677a72f2aa36b05dd693ac093db"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "曝时代峰峻未来不再出团体",
+      "rank": 17,
+      "title": "曝时代峰峻未来不再出团体",
+      "topic_id": "2315228344017a16b4b9dea2ac8dfc36542a1e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#西安交通大学发布情况通报#",
+      "rank": 18,
+      "title": "西安交通大学发布情况通报",
+      "topic_id": "231522477ff54922d2617adde42421d8a21c60"
+    },
+    {
+      "ai": "unchanged",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#马航MH370可能坠落地#",
+      "rank": 19,
+      "title": "马航MH370可能坠落地",
+      "topic_id": "231522b945224c100feee0cbf6e3ca6307a5d6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#谷建芬起诉抖音#",
+      "rank": 20,
+      "title": "谷建芬起诉抖音",
+      "topic_id": "23152208ff8853147915b523b9b38d12c2c16d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "陈梁 奥利",
+      "rank": 21,
+      "title": "陈梁 奥利",
+      "topic_id": "231522fe9b0f58590ca839f1d075d5034127b0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#宁艺卓回怼韩国网友#",
+      "rank": 22,
+      "title": "宁艺卓回怼韩国网友",
+      "topic_id": "231522b19a1210c63f0df910bd588af264275e"
+    },
+    {
+      "ai": "unchanged",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "梁杰财声援渠道",
+      "rank": 23,
+      "title": "梁杰财声援渠道",
+      "topic_id": "231522b13081d66281424eb8f8153e6a13610e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "云初令 短剧感",
+      "rank": 24,
+      "title": "云初令 短剧感",
+      "topic_id": "23152244c28c37c11a12c1b81f8b92fb7fa089"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨有林受贿22.14亿余元#",
+      "rank": 25,
+      "title": "杨有林受贿22.14亿余元",
+      "topic_id": "2315228961b59df245e75b8c7326b8669679a2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财家属募款最新目标1210万美元#",
+      "rank": 26,
+      "title": "梁杰财家属募款最新目标1210万美元",
+      "topic_id": "2315221d14c79d110fc8e9af6ec7fd722f9ef7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "考公女生想见考研男友他说再说",
+      "rank": 27,
+      "title": "考公女生想见考研男友他说再说",
+      "topic_id": "231522dbcdd75ad40c038c07d0755729f1aa44"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "亿万富翁继承人嫌保姆点龙虾沙拉",
+      "rank": 28,
+      "title": "亿万富翁继承人嫌保姆点龙虾沙拉",
+      "topic_id": "23152208be6f44bf36a9a526fdf73b4c237a39"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨有林被执行死刑#",
+      "rank": 29,
+      "title": "杨有林被执行死刑",
+      "topic_id": "2315222560919d99e6336c6e0236802e99e404"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#元旦可以请4休9#",
+      "rank": 30,
+      "title": "元旦可以请4休9",
+      "topic_id": "2315224dd9e20a1105bf35c820ad5fc5616818"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财的妻子没在广东#",
+      "rank": 31,
+      "title": "梁杰财的妻子没在广东",
+      "topic_id": "231522c4d95fed3706193515d237dcf2a8d81f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#朋友回应华裔女工身中77刀遇害#",
+      "rank": 32,
+      "title": "朋友回应华裔女工身中77刀遇害",
+      "topic_id": "2315227efc189cd389261dd4ba4a1830fb11d0"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云初令破8000#",
+      "rank": 33,
+      "title": "云初令破8000",
+      "topic_id": "231522904c71599b4b28606ec12e3bd506ff84"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#被鲸鱼吞进嘴巴一定要剧烈挣扎#",
+      "rank": 34,
+      "title": "被鲸鱼吞进嘴巴一定要剧烈挣扎",
+      "topic_id": "231522a83436823a884591530e2e6d190da729"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄金最佳买入期#",
+      "rank": 35,
+      "title": "黄金最佳买入期",
+      "topic_id": "23152208941e0052695d52454f1aef32390ed6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "郭晓婷王天辰 能不能走唐嫣罗晋的老路",
+      "rank": 36,
+      "title": "郭晓婷王天辰 能不能走唐嫣罗晋的老路",
+      "topic_id": "231522b692e076195a011509bad294e94ce85a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#韩网热议宁艺卓为遇害厨师发声#",
+      "rank": 37,
+      "title": "韩网热议宁艺卓为遇害厨师发声",
+      "topic_id": "231522666571eb8e52c59ad938b76373dd0371"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#张本智和回应4比3林昀儒#",
+      "rank": 38,
+      "title": "张本智和回应4比3林昀儒",
+      "topic_id": "231522a4bb119640988173d10db5a8a7d5dd04"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#纽约地铁上基本看不到亚裔了#",
+      "rank": 39,
+      "title": "纽约地铁上基本看不到亚裔了",
+      "topic_id": "231522078011a43efd0d9d089f1909668400dc"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云初令走势#",
+      "rank": 40,
+      "title": "云初令走势",
+      "topic_id": "231522d06e3a4ba4edf90ac77b7a7d7078f471"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#曾宥臻cue虞书欣#",
+      "rank": 41,
+      "title": "曾宥臻cue虞书欣",
+      "topic_id": "231522d7244d8b8b8db61012e70698dc2976d2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "青稚单局7淘汰",
+      "rank": 42,
+      "title": "青稚单局7淘汰",
+      "topic_id": "231522b31adaf90b94d1ae18bbcff21c72310e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "字节办公椅坐感问题",
+      "rank": 43,
+      "title": "字节办公椅坐感问题",
+      "topic_id": "23152276ddf6052a301e28ca9652fddeaa9792"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#中国航展直升机大片来了#",
+      "rank": 44,
+      "title": "中国航展直升机大片来了",
+      "topic_id": "2315220d9a2ea9b2e0a8c74e9101fea8626994"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#李子柒世界top20网红#",
+      "rank": 45,
+      "title": "李子柒世界top20网红",
+      "topic_id": "2315221db9f26740d8902c84fe4a15d31ed1e2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "云初令",
+      "rank": 46,
+      "title": "云初令",
+      "topic_id": "231522dcf8a30d84e3a8770e9affe6339c1a2c"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#A股突然爆出天量发生了什么#",
+      "rank": 47,
+      "title": "A股突然爆出天量发生了什么",
+      "topic_id": "23152204a4125574abb0f88491a1164ac79959"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#青稚第一视角直播间破十万了#",
+      "rank": 48,
+      "title": "青稚第一视角直播间破十万了",
+      "topic_id": "231522e32127ae058e6ed01a0efe04998275c8"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#甲亢哥称竟然在上海见到C罗#",
+      "rank": 49,
+      "title": "甲亢哥称竟然在上海见到C罗",
+      "topic_id": "231522cfd17e626fdcd769637c2c7dc7aee9a7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "AI在相亲背调这块还是太权威了",
+      "rank": 50,
+      "title": "AI在相亲背调这块还是太权威了",
+      "topic_id": "2315220de6b962053b35038bfc80b43c4fc35b"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
