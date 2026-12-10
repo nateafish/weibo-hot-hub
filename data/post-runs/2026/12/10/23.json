@@ -1,0 +1,972 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 655,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 15,
+    "pages_per_topic_min": 1,
+    "posts": 5008,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-10T23:00:00+08:00",
+  "collector": {
+    "batch_id": "407e58234b174f799391c50c6f995cf4",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 629,
+    "eligible_mids": 36,
+    "expanded_observations": 2,
+    "requests": 2,
+    "reused_observations": {
+      "archive_reuse": 8,
+      "pc_reference_raw": 29
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1350.7,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 5008,
+        "zero": 2063
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 5008,
+        "zero": 2859
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 5008,
+        "zero": 4044
+      },
+      "views_count": {
+        "null": 5008,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 5008
+  },
+  "finished_at": "2026-12-10T23:22:35+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 202,
+    "reused": 81
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-10T23:00:05+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 655,
+    "pages_attempted": 750,
+    "posts": 5008,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:00:40+08:00",
+      "last_observed_at": "2026-12-10T23:17:38+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#中央经济工作会议举行#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "中央经济工作会议举行",
+      "topic_id": "231522dcf4e5ff9f40b29b206e171ac20e032e",
+      "unique_posts": 120
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results",
+        "5": "no_new_results"
+      },
+      "first_observed_at": "2026-12-10T23:00:29+08:00",
+      "last_observed_at": "2026-12-10T23:21:48+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#夫妻长期凌晨1点睡觉先后患癌#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "夫妻长期凌晨1点睡觉先后患癌",
+      "topic_id": "231522d196fefde2b2bc4d271b830fde70befa",
+      "unique_posts": 114
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "16": "no_new_results",
+        "19": "no_new_results",
+        "6": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-10T23:00:36+08:00",
+      "last_observed_at": "2026-12-10T23:21:49+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 20,
+      "query": "#LGD为九尾发布律师函#",
+      "rank": 2,
+      "stop": "page_limit",
+      "title": "LGD为九尾发布律师函",
+      "topic_id": "231522bbf4989b1e5378751ea2dea6ac4750e9",
+      "unique_posts": 76
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:00:55+08:00",
+      "last_observed_at": "2026-12-10T23:09:02+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#中国小镇遥控器硬控全球市场#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "中国小镇遥控器硬控全球市场",
+      "topic_id": "2315227d090b06ce58e96964d363d18c5791ee",
+      "unique_posts": 40
+    },
+    {
+      "empty_pages": {
+        "13": "no_new_results"
+      },
+      "first_observed_at": "2026-12-10T23:00:54+08:00",
+      "last_observed_at": "2026-12-10T23:21:51+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "适当提高退休人员基本养老金",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "适当提高退休人员基本养老金",
+      "topic_id": "2315229fd91f7d83f37c0296b2425c6744671e",
+      "unique_posts": 131
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:01:01+08:00",
+      "last_observed_at": "2026-12-10T23:15:17+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "许飞在机场大厅哭到凌晨1点",
+      "rank": 5,
+      "stop": "consecutive_empty_pages",
+      "title": "许飞在机场大厅哭到凌晨1点",
+      "topic_id": "231522113cf049778cfdfe46424aeb0db6cca5",
+      "unique_posts": 58
+    },
+    {
+      "empty_pages": {
+        "16": "no_more_results",
+        "17": "no_more_results",
+        "18": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:01:11+08:00",
+      "last_observed_at": "2026-12-10T23:18:28+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 18,
+      "query": "#孙颖莎4比3陈幸同#",
+      "rank": 6,
+      "stop": "consecutive_empty_pages",
+      "title": "孙颖莎4比3陈幸同",
+      "topic_id": "231522bb223d8f42045cbfc1c17639ee8ff0d6",
+      "unique_posts": 123
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:01:16+08:00",
+      "last_observed_at": "2026-12-10T23:21:52+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#玛莎拉蒂鸿蒙智行#",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "玛莎拉蒂鸿蒙智行",
+      "topic_id": "231522850c5533a9618b04b811dd3325d94815",
+      "unique_posts": 148
+    },
+    {
+      "empty_pages": {
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:01:23+08:00",
+      "last_observed_at": "2026-12-10T23:19:14+08:00",
+      "page_retries": 0,
+      "pages": 16,
+      "pages_at_30_minutes": 16,
+      "pages_attempted": 19,
+      "query": "#女子收420万彩礼离婚转移5套房#",
+      "rank": 8,
+      "stop": "consecutive_empty_pages",
+      "title": "女子收420万彩礼离婚转移5套房",
+      "topic_id": "231522a27433254d8c8d3f3b67e4ba280035b2",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:01:31+08:00",
+      "last_observed_at": "2026-12-10T23:06:40+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#提高劳动报酬和居民收入两个比重#",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "提高劳动报酬和居民收入两个比重",
+      "topic_id": "231522e9edc39f34f5507cd8ec6f5d486b9e7e",
+      "unique_posts": 19
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:01:30+08:00",
+      "last_observed_at": "2026-12-10T23:21:54+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "后会友期 无聊",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "后会友期 无聊",
+      "topic_id": "23152291eb5bf72612e444faafeaaf120a5967",
+      "unique_posts": 143
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:01:38+08:00",
+      "last_observed_at": "2026-12-10T23:21:55+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "虞书欣演技",
+      "rank": 11,
+      "stop": "page_limit",
+      "title": "虞书欣演技",
+      "topic_id": "2315225e630002d149e52d25d91b14ae368934",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-10T23:01:37+08:00",
+      "last_observed_at": "2026-12-10T23:21:57+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#周翊然赛车手身份顶号#",
+      "rank": 12,
+      "stop": "page_limit",
+      "title": "周翊然赛车手身份顶号",
+      "topic_id": "2315229fcdd68076eca63954a1658fcc0ea8ae",
+      "unique_posts": 94
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:01:46+08:00",
+      "last_observed_at": "2026-12-10T23:21:58+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "小米18国补后4999起",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "小米18国补后4999起",
+      "topic_id": "23152284588fffe90642c612b041c1d3d524da",
+      "unique_posts": 171
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:01:48+08:00",
+      "last_observed_at": "2026-12-10T23:22:00+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#许飞承认王牌事件自己有主动性#",
+      "rank": 14,
+      "stop": "page_limit",
+      "title": "许飞承认王牌事件自己有主动性",
+      "topic_id": "231522951381f9ee8f9f82b4213350b5ada642",
+      "unique_posts": 143
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:01:58+08:00",
+      "last_observed_at": "2026-12-10T23:11:38+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#学校不能逼教师当狠人后还辞退#",
+      "rank": 15,
+      "stop": "consecutive_empty_pages",
+      "title": "学校不能逼教师当狠人后还辞退",
+      "topic_id": "231522eb67739eeced30bf29ccf072f67c0e71",
+      "unique_posts": 56
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:01:53+08:00",
+      "last_observed_at": "2026-12-10T23:22:01+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#云初令1男亲2女#",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "云初令1男亲2女",
+      "topic_id": "23152217ffac8c87c9f25c1eb9e3afb1eea358",
+      "unique_posts": 152
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:02:12+08:00",
+      "last_observed_at": "2026-12-10T23:08:08+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#小米1用户换小米18#",
+      "rank": 17,
+      "stop": "consecutive_empty_pages",
+      "title": "小米1用户换小米18",
+      "topic_id": "231522c4317deef495b0b5a1a6f8005ee86d61",
+      "unique_posts": 31
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:02:12+08:00",
+      "last_observed_at": "2026-12-10T23:22:03+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#马天宇看到热搜并不知道你们怎么了#",
+      "rank": 18,
+      "stop": "page_limit",
+      "title": "马天宇看到热搜并不知道你们怎么了",
+      "topic_id": "231522ef7f090c254e349b103c0a5caffb9e51",
+      "unique_posts": 150
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:02:24+08:00",
+      "last_observed_at": "2026-12-10T23:22:04+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "小米手表6",
+      "rank": 19,
+      "stop": "page_limit",
+      "title": "小米手表6",
+      "topic_id": "231522cbffe861e629044fe1c5fc1f3f72796b",
+      "unique_posts": 166
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:02:26+08:00",
+      "last_observed_at": "2026-12-10T23:05:42+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#梁杰财12月18日入殡#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "梁杰财12月18日入殡",
+      "topic_id": "231522b17d7d45628418a42201ecd795718716",
+      "unique_posts": 18
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:02:33+08:00",
+      "last_observed_at": "2026-12-10T23:09:28+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#郭京飞审讯戏被AI识别为倒立喝水#",
+      "rank": 21,
+      "stop": "consecutive_empty_pages",
+      "title": "郭京飞审讯戏被AI识别为倒立喝水",
+      "topic_id": "231522c14b1879ebb12dd0591ac745f278b905",
+      "unique_posts": 29
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:02:43+08:00",
+      "last_observed_at": "2026-12-10T23:02:43+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#中央定调生育政策#",
+      "rank": 22,
+      "stop": "consecutive_empty_pages",
+      "title": "中央定调生育政策",
+      "topic_id": "23152220d1b41ed5c558896c8b5c2bf64afea1",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:02:41+08:00",
+      "last_observed_at": "2026-12-10T23:22:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "谷江山 史泽鲲",
+      "rank": 23,
+      "stop": "page_limit",
+      "title": "谷江山 史泽鲲",
+      "topic_id": "231522f8a549ee3c401836335b53f688cdafd1",
+      "unique_posts": 133
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:02:57+08:00",
+      "last_observed_at": "2026-12-10T23:22:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "玛莎拉蒂",
+      "rank": 24,
+      "stop": "page_limit",
+      "title": "玛莎拉蒂",
+      "topic_id": "231522e0f4ab46958cde6a6d0cc28f846d6b45",
+      "unique_posts": 147
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:02:46+08:00",
+      "last_observed_at": "2026-12-10T23:22:09+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "黄婷婷 满头白发很酷",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "黄婷婷 满头白发很酷",
+      "topic_id": "2315228af6f495bfcc904628eb4d738883e78c",
+      "unique_posts": 171
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:02:56+08:00",
+      "last_observed_at": "2026-12-10T23:22:09+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#曝谷江山已婚#",
+      "rank": 26,
+      "stop": "page_limit",
+      "title": "曝谷江山已婚",
+      "topic_id": "23152227ff3111cf8dde3c0838457f0cf03025",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:08+08:00",
+      "last_observed_at": "2026-12-10T23:13:51+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#成龙曾呼吁大家不要移民#",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "成龙曾呼吁大家不要移民",
+      "topic_id": "231522ce7c3a5f4a3d3d01d5fc32d11638a8b4",
+      "unique_posts": 83
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:03:05+08:00",
+      "last_observed_at": "2026-12-10T23:22:12+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "厉娜 赛级忍人",
+      "rank": 28,
+      "stop": "page_limit",
+      "title": "厉娜 赛级忍人",
+      "topic_id": "23152204b469f9929c75ee27e934cf02d64bb9",
+      "unique_posts": 172
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:29+08:00",
+      "last_observed_at": "2026-12-10T23:05:55+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#亲戚提起梁杰财眼泪止不住#",
+      "rank": 29,
+      "stop": "consecutive_empty_pages",
+      "title": "亲戚提起梁杰财眼泪止不住",
+      "topic_id": "231522551b4fb73553d9757d7d68f006676d8c",
+      "unique_posts": 11
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:03:13+08:00",
+      "last_observed_at": "2026-12-10T23:22:13+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "陈幸同vs孙颖莎",
+      "rank": 30,
+      "stop": "page_limit",
+      "title": "陈幸同vs孙颖莎",
+      "topic_id": "2315221240a5bd9be070c28e4d8173e1f8455e",
+      "unique_posts": 173
+    },
+    {
+      "empty_pages": {
+        "14": "no_more_results",
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "6": "no_new_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:16+08:00",
+      "last_observed_at": "2026-12-10T23:17:22+08:00",
+      "page_retries": 0,
+      "pages": 12,
+      "pages_at_30_minutes": 12,
+      "pages_attempted": 16,
+      "query": "#九尾告了白小纯粉丝#",
+      "rank": 31,
+      "stop": "consecutive_empty_pages",
+      "title": "九尾告了白小纯粉丝",
+      "topic_id": "23152242e3b2b6f35f36bcaaced26467696b58",
+      "unique_posts": 63
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:32+08:00",
+      "last_observed_at": "2026-12-10T23:09:42+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#梁杰财老家已为其母备好救护车医生#",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "梁杰财老家已为其母备好救护车医生",
+      "topic_id": "231522fcea2f19383bf463a2b740f9622848a4",
+      "unique_posts": 39
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:36+08:00",
+      "last_observed_at": "2026-12-10T23:07:16+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#孙颖莎逆转战胜陈幸同#",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "孙颖莎逆转战胜陈幸同",
+      "topic_id": "2315228d178173d323ad908d17ccf359a2d45a",
+      "unique_posts": 20
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:03:43+08:00",
+      "last_observed_at": "2026-12-10T23:22:14+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "CPI",
+      "rank": 34,
+      "stop": "page_limit",
+      "title": "CPI",
+      "topic_id": "231522fde6a520e081d136993a48ec29a302c9",
+      "unique_posts": 155
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:46+08:00",
+      "last_observed_at": "2026-12-10T23:08:33+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#师生互扇遭解聘别让老师不敢再管#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "师生互扇遭解聘别让老师不敢再管",
+      "topic_id": "231522d1a6bd53e07c0edba510389c39fff6fb",
+      "unique_posts": 31
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:50+08:00",
+      "last_observed_at": "2026-12-10T23:14:54+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#曝韩汶栩结婚了#",
+      "rank": 36,
+      "stop": "consecutive_empty_pages",
+      "title": "曝韩汶栩结婚了",
+      "topic_id": "2315229ce02523bead22658471e40a381bc547",
+      "unique_posts": 78
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:00+08:00",
+      "last_observed_at": "2026-12-10T23:06:06+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#甲亢哥为了踹倒机器人累惨了#",
+      "rank": 37,
+      "stop": "consecutive_empty_pages",
+      "title": "甲亢哥为了踹倒机器人累惨了",
+      "topic_id": "231522ec58144f26310b566011271853077c2b",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:03:55+08:00",
+      "last_observed_at": "2026-12-10T23:12:03+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#黄子韬刘耀文发布会上吵起来了#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "黄子韬刘耀文发布会上吵起来了",
+      "topic_id": "231522d9e4b5b6138506fc1f04e1cd8e0608d8",
+      "unique_posts": 59
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:07+08:00",
+      "last_observed_at": "2026-12-10T23:09:51+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "剧集十日终焉",
+      "rank": 39,
+      "stop": "consecutive_empty_pages",
+      "title": "剧集十日终焉",
+      "topic_id": "23152267264b278d3d2ab25dbd1c3bce30d711",
+      "unique_posts": 43
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:03+08:00",
+      "last_observed_at": "2026-12-10T23:18:11+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#小米18国补到手价4999元#",
+      "rank": 40,
+      "stop": "consecutive_empty_pages",
+      "title": "小米18国补到手价4999元",
+      "topic_id": "2315225c67ce1e65a9fbf0ce4c5f0046302cdd",
+      "unique_posts": 128
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:16+08:00",
+      "last_observed_at": "2026-12-10T23:04:16+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#纽约市长承认回应梁杰财案太慢#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "纽约市长承认回应梁杰财案太慢",
+      "topic_id": "2315220e3bf601b0cb8292882dba494ea34f03",
+      "unique_posts": 5
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:24+08:00",
+      "last_observed_at": "2026-12-10T23:14:57+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#梁杰财儿子将赴美参加葬礼#",
+      "rank": 42,
+      "stop": "consecutive_empty_pages",
+      "title": "梁杰财儿子将赴美参加葬礼",
+      "topic_id": "2315228b97051beb86a3f02bfb77099063f20f",
+      "unique_posts": 80
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:04:30+08:00",
+      "last_observed_at": "2026-12-10T23:22:16+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "成龙不靠亚裔身份闯好莱坞",
+      "rank": 43,
+      "stop": "page_limit",
+      "title": "成龙不靠亚裔身份闯好莱坞",
+      "topic_id": "231522d398da67cb852555967432f13672505d",
+      "unique_posts": 164
+    },
+    {
+      "empty_pages": {
+        "7": "no_new_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:48+08:00",
+      "last_observed_at": "2026-12-10T23:11:05+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#小米18新一代钉子户专用机#",
+      "rank": 44,
+      "stop": "consecutive_empty_pages",
+      "title": "小米18新一代钉子户专用机",
+      "topic_id": "2315228a040b78ab342c4d93336f9e08e9b8a2",
+      "unique_posts": 54
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:38+08:00",
+      "last_observed_at": "2026-12-10T23:12:11+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#傅园慧又有名场面了#",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "傅园慧又有名场面了",
+      "topic_id": "2315221d200c73e422cf7179fbf498d80b02bc",
+      "unique_posts": 69
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:04:46+08:00",
+      "last_observed_at": "2026-12-10T23:22:17+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#路易威登#",
+      "rank": 46,
+      "stop": "page_limit",
+      "title": "路易威登",
+      "topic_id": "231522b0de7003470c1990255d81161b49cdb3",
+      "unique_posts": 184
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:04:51+08:00",
+      "last_observed_at": "2026-12-10T23:22:18+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#白小纯打雷补枪三连暴走#",
+      "rank": 47,
+      "stop": "page_limit",
+      "title": "白小纯打雷补枪三连暴走",
+      "topic_id": "2315222a0ab1a1eae0dd5da5ad074cb634546f",
+      "unique_posts": 166
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-10T23:04:53+08:00",
+      "last_observed_at": "2026-12-10T23:13:16+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "女警拍禁毒片憋笑憋到捂脸",
+      "rank": 48,
+      "stop": "consecutive_empty_pages",
+      "title": "女警拍禁毒片憋笑憋到捂脸",
+      "topic_id": "23152243e1837e7932f16a4c3f178e6bd3087d",
+      "unique_posts": 77
+    },
+    {
+      "empty_pages": {
+        "17": "no_new_results",
+        "18": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-10T23:05:04+08:00",
+      "last_observed_at": "2026-12-10T23:22:20+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "小米18",
+      "rank": 49,
+      "stop": "page_limit",
+      "title": "小米18",
+      "topic_id": "2315223afbab964016c86f96bd0dbf893ffdf3",
+      "unique_posts": 116
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-10T23:05:10+08:00",
+      "last_observed_at": "2026-12-10T23:22:21+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "谷江山 怼子",
+      "rank": 50,
+      "stop": "page_limit",
+      "title": "谷江山 怼子",
+      "topic_id": "231522a4acb05cd1d3dc28539befc72ba7f182",
+      "unique_posts": 161
+    }
+  ],
+  "unresolved_topics": []
+}
