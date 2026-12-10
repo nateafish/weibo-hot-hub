@@ -1,0 +1,515 @@
+{
+  "captured_at": "2026-12-10T09:00:00+08:00",
+  "collection": "enrichment",
+  "collector": {
+    "batch_id": "12f584c71cc04f508a81bcd4a3342c90",
+    "platform": "windows",
+    "role": "local_enrichment",
+    "trigger": "scheduled"
+  },
+  "finished_at": "2026-12-10T09:12:19+08:00",
+  "hotlist_count": 51,
+  "hotlist_source": "https://s.weibo.com/top/summary",
+  "pages_per_topic": 1,
+  "reference_http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 366,
+    "responses": {
+      "200": 366
+    }
+  },
+  "references": {
+    "attitudes_count": 3138,
+    "comments_count": 2729,
+    "posts": 3446,
+    "reposts_count": 2047,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 3428
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-10T09:00:03+08:00",
+  "status": "ok",
+  "summary": {
+    "ai_refused": 1,
+    "ai_saved": 50,
+    "ai_unchanged": 0,
+    "metrics_saved": 51,
+    "posts_saved": 0
+  },
+  "topic_delay_seconds": {
+    "base": 1.5,
+    "jitter": 0.5
+  },
+  "topics": [
+    {
+      "ai": "refused",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#总书记这样勉励文艺工作者#",
+      "rank": 1,
+      "title": "总书记这样勉励文艺工作者",
+      "topic_id": "2315229050518980821542dd67686315724edb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄仁勋年薪降至1美元#",
+      "rank": 1,
+      "title": "黄仁勋年薪降至1美元",
+      "topic_id": "2315227a0945289f7efa0c34b27cf55cdbc7f7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "闻到这8种气味请立刻离开",
+      "rank": 2,
+      "title": "闻到这8种气味请立刻离开",
+      "topic_id": "2315222752f4e036104ee67894cc5e55fc7d20"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#解码中国能源安全底气#",
+      "rank": 3,
+      "title": "解码中国能源安全底气",
+      "topic_id": "2315226385e56ae9b82e647689db477422a18e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黄金",
+      "rank": 4,
+      "title": "黄金",
+      "topic_id": "23152211289a9c3dbe0fb8810cf271903fc8ac"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "英雄联盟",
+      "rank": 5,
+      "title": "英雄联盟",
+      "topic_id": "23152254838a6bbae2a14b0fb0c7905f6a070a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美联储加息落地金价跳水",
+      "rank": 6,
+      "title": "美联储加息落地金价跳水",
+      "topic_id": "2315229e4ebbc689c4855b6a9479726acaff5f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云初令首日热度超逐玉#",
+      "rank": 7,
+      "title": "云初令首日热度超逐玉",
+      "topic_id": "2315228c26b62d55e8d21e962a19394a272096"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "美联储 黄金",
+      "rank": 8,
+      "title": "美联储 黄金",
+      "topic_id": "231522d5bb1cbc7440c5ff79b522d552fe162a"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#郭晓婷王天辰微醺吻#",
+      "rank": 9,
+      "title": "郭晓婷王天辰微醺吻",
+      "topic_id": "2315227a1e9a8786d4e24a222bbe6ee3eab842"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "A股稳市政策",
+      "rank": 10,
+      "title": "A股稳市政策",
+      "topic_id": "2315224a5434a271dbbd2d994f09035a46fe42"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "39岁华人女性按摩店被捅77刀",
+      "rank": 11,
+      "title": "39岁华人女性按摩店被捅77刀",
+      "topic_id": "2315221c299950f768213e2db61ea4b7db0ac4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#学生盛饭被批评事件学校诚恳致歉#",
+      "rank": 12,
+      "title": "学生盛饭被批评事件学校诚恳致歉",
+      "topic_id": "23152270bc41aefe5aa0f468aa922ea841e3ae"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "韩国网友解释韩裔为何帮华裔",
+      "rank": 13,
+      "title": "韩国网友解释韩裔为何帮华裔",
+      "topic_id": "231522ed4ca572cffc957002b1d81b6ab59db6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "阿森纳2比4皇马",
+      "rank": 14,
+      "title": "阿森纳2比4皇马",
+      "topic_id": "231522d6877284c0bf823149f62bfea3048fe1"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "黑人博主称美国黑人因嫉妒讨厌亚裔",
+      "rank": 15,
+      "title": "黑人博主称美国黑人因嫉妒讨厌亚裔",
+      "topic_id": "2315221b0c6b94fa755f6b63f6ce1ec61ae13b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "好莱坞对梁杰财遇害集体冷漠",
+      "rank": 16,
+      "title": "好莱坞对梁杰财遇害集体冷漠",
+      "topic_id": "23152251f3a1ff53cb4dcbe12953be65e088e6"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "小罗伯特唐尼发了和刘思慕互动",
+      "rank": 17,
+      "title": "小罗伯特唐尼发了和刘思慕互动",
+      "topic_id": "231522dca3aedd37011860a4f41c223fd2b8fb"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "钟鸿森 Faker",
+      "rank": 18,
+      "title": "钟鸿森 Faker",
+      "topic_id": "2315223dfc3167a7ef2854a10b1af2f63e9de5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "WorkBuddy删完一天工作",
+      "rank": 19,
+      "title": "WorkBuddy删完一天工作",
+      "topic_id": "2315228203a14cc882238a94f92333fff15a9e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#后会友期一副好牌打得稀烂#",
+      "rank": 20,
+      "title": "后会友期一副好牌打得稀烂",
+      "topic_id": "231522d6ccd34188a2fa66691306a9fdd7d9d5"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#后援会回应杨紫浪琴活动取消#",
+      "rank": 21,
+      "title": "后援会回应杨紫浪琴活动取消",
+      "topic_id": "231522f396d37d10c6b14516935d9ad099a6dd"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#刘亦菲三次发声全是逆风局#",
+      "rank": 22,
+      "title": "刘亦菲三次发声全是逆风局",
+      "topic_id": "2315222bd55872b44f331a5aa4bb3e100f847b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财的妻子没在广东#",
+      "rank": 23,
+      "title": "梁杰财的妻子没在广东",
+      "topic_id": "231522c4d95fed3706193515d237dcf2a8d81f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "终于懂为啥有人那么爱妈妈了",
+      "rank": 24,
+      "title": "终于懂为啥有人那么爱妈妈了",
+      "topic_id": "231522789ed60fb4b4044df1a75d16568cff76"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "印度人凌晨排队办中国签证",
+      "rank": 25,
+      "title": "印度人凌晨排队办中国签证",
+      "topic_id": "2315222530abdb11a31af3c12a2b97ed5433f4"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "亿万富翁继承人嫌保姆点龙虾沙拉",
+      "rank": 26,
+      "title": "亿万富翁继承人嫌保姆点龙虾沙拉",
+      "topic_id": "23152208be6f44bf36a9a526fdf73b4c237a39"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#孙千素颜美成这样还会有什么烦恼#",
+      "rank": 27,
+      "title": "孙千素颜美成这样还会有什么烦恼",
+      "topic_id": "231522cf30386479f4f3dd239011a7f73adaca"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云初令首日热度的含金量#",
+      "rank": 28,
+      "title": "云初令首日热度的含金量",
+      "topic_id": "231522fa5fd8a36202e89056ef0b2b3e82fdf7"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美联储今年第二次加息#",
+      "rank": 29,
+      "title": "美联储今年第二次加息",
+      "topic_id": "231522b1c5a3407986108dc7c83361156c9cc9"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#台媒称成毅两京十五日年末最夯陆剧#",
+      "rank": 30,
+      "title": "台媒称成毅两京十五日年末最夯陆剧",
+      "topic_id": "23152268e54aa380a5f9a99bf35841f31a8266"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#梁杰财大部分家人都在海外#",
+      "rank": 31,
+      "title": "梁杰财大部分家人都在海外",
+      "topic_id": "231522ca0eda0ed332d8ac79c0d26f3bfae011"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "伞素",
+      "rank": 32,
+      "title": "伞素",
+      "topic_id": "231522493deed7d0f1dad38538429356050c95"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#入冬第一天27岁小伙一觉起来脑梗死#",
+      "rank": 33,
+      "title": "入冬第一天27岁小伙一觉起来脑梗死",
+      "topic_id": "231522ab7fefc422df7f486fabff7de27be283"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#被捅77刀女工儿子不相信妈妈去世#",
+      "rank": 34,
+      "title": "被捅77刀女工儿子不相信妈妈去世",
+      "topic_id": "231522da8aef82f5e63feb5dc8218746ba9831"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#叶舒华多国语言悼念梁杰财#",
+      "rank": 35,
+      "title": "叶舒华多国语言悼念梁杰财",
+      "topic_id": "2315220792126891cd4ffd4d4b197bf353ac2d"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Suk伞兵互动#",
+      "rank": 36,
+      "title": "Suk伞兵互动",
+      "topic_id": "231522b2994d9534137b061910271d59842b22"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "闺蜜办婚礼花50万老公只占一桌",
+      "rank": 37,
+      "title": "闺蜜办婚礼花50万老公只占一桌",
+      "topic_id": "231522f8a993ad30ea782efc971181cae996de"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#Alan长文致谢#",
+      "rank": 38,
+      "title": "Alan长文致谢",
+      "topic_id": "231522b02f2a24fb2d8cfc65fcc61521206571"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#美主持人怒怼议员别管凶手想啥#",
+      "rank": 39,
+      "title": "美主持人怒怼议员别管凶手想啥",
+      "topic_id": "23152219c42802386a91004cc19c0ca2a9685f"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "自助烤肉蘸料糊成高脂水泥",
+      "rank": 40,
+      "title": "自助烤肉蘸料糊成高脂水泥",
+      "topic_id": "2315220d49bb409b84f07018e7fb024de3e123"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#离职沟通会上手机突然恢复出厂设置#",
+      "rank": 41,
+      "title": "离职沟通会上手机突然恢复出厂设置",
+      "topic_id": "231522b89d61462af8ae439c4b396079d1e20e"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "王楚钦不适应温特防弧",
+      "rank": 42,
+      "title": "王楚钦不适应温特防弧",
+      "topic_id": "231522d04c2ee1da6869592f9760775660d479"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "2026KPL冬季转会期",
+      "rank": 43,
+      "title": "2026KPL冬季转会期",
+      "topic_id": "23152261e9144ae527b18d9c9660e2bc7c3c52"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#布兰妮声援梁杰财#",
+      "rank": 44,
+      "title": "布兰妮声援梁杰财",
+      "topic_id": "2315220babbd5bcae1f4c1864ffb4b1916d249"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#杨有林受贿22.14亿余元#",
+      "rank": 45,
+      "title": "杨有林受贿22.14亿余元",
+      "topic_id": "2315228961b59df245e75b8c7326b8669679a2"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#黄晓明抱麦迪娜跳新疆舞#",
+      "rank": 46,
+      "title": "黄晓明抱麦迪娜跳新疆舞",
+      "topic_id": "231522d8feeddad874c7a7d7a066c4b5848a43"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#云初令拍出了虞书欣的人生镜头#",
+      "rank": 47,
+      "title": "云初令拍出了虞书欣的人生镜头",
+      "topic_id": "23152240d315c2eb72d282e7dde265bcbbc42b"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "#敖瑞鹏王玉雯刚开机就亲上了#",
+      "rank": 48,
+      "title": "敖瑞鹏王玉雯刚开机就亲上了",
+      "topic_id": "231522654ca38642bff9795eed0b81bc229109"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "林一王牌对王牌",
+      "rank": 49,
+      "title": "林一王牌对王牌",
+      "topic_id": "231522e5fa088e4d2928e25c162612f87c6a55"
+    },
+    {
+      "ai": "saved",
+      "metrics": "saved",
+      "posts": "windows",
+      "query": "DeepSeek要买16万颗昇腾",
+      "rank": 50,
+      "title": "DeepSeek要买16万颗昇腾",
+      "topic_id": "231522d10e194b9b791df3039d1c026f1d3e88"
+    }
+  ],
+  "validation": {
+    "failed": [],
+    "rates": {
+      "ai": 1.0,
+      "metrics": 1.0,
+      "posts": 0.0
+    }
+  },
+  "workers": 2
+}
