@@ -1,0 +1,49 @@
+{
+  "already_available": 0,
+  "attempted": 60,
+  "candidate_memberships": 0,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 60,
+      "native_reposts": 0,
+      "records": 60,
+      "with_followers": 60
+    }
+  },
+  "elapsed_seconds": 145.8,
+  "fetched": 58,
+  "finished_at": "2026-12-10T14:52:35+08:00",
+  "hour": "2026/12/10/14",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 7,
+  "missing_attempts": [
+    {
+      "mid": "5373774811890457",
+      "observed_at": "2026-12-10T14:51:34+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5373923057469119",
+      "observed_at": "2026-12-10T14:52:29+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 1412,
+  "reused_archive": 0,
+  "started_at": "2026-12-10T14:50:09+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unresolved": {
+    "no_verified_expansion": 1,
+    "returned_truncated": 1
+  }
+}
