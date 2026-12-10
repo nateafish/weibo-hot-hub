@@ -1,0 +1,86 @@
+{
+  "already_available": 57,
+  "attempted": 20,
+  "attempted_by_priority": {
+    "citation_and_search": 3,
+    "citation_only": 5,
+    "search_only": 12
+  },
+  "candidate_memberships": 1367,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 16,
+      "native_reposts": 0,
+      "records": 16,
+      "with_followers": 16
+    },
+    "reference_maintenance": {
+      "accounts": 158,
+      "native_reposts": 0,
+      "records": 158,
+      "with_followers": 158
+    }
+  },
+  "elapsed_seconds": 102.2,
+  "fetched": 14,
+  "finished_at": "2026-12-10T23:38:00+08:00",
+  "hour": "2026/12/10/23",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 20,
+    "responses": {
+      "200": 20
+    }
+  },
+  "missing": 74,
+  "missing_attempts": [
+    {
+      "mid": "5374687837946217",
+      "observed_at": "2026-12-10T23:37:21+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374691552268976",
+      "observed_at": "2026-12-10T23:37:23+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5374694465210306",
+      "observed_at": "2026-12-10T23:37:25+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374694964334561",
+      "observed_at": "2026-12-10T23:37:27+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374708271027961",
+      "observed_at": "2026-12-10T23:37:29+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374629339726616",
+      "observed_at": "2026-12-10T23:37:42+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 3661,
+  "reused_archive": 43,
+  "reused_pc_reference_cards": 296,
+  "started_at": "2026-12-10T23:36:17+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 4,
+    "returned_truncated": 2
+  }
+}
