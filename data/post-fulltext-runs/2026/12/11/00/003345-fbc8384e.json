@@ -1,0 +1,97 @@
+{
+  "already_available": 20,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_only": 5,
+    "direct_citation": 4,
+    "search_only": 51
+  },
+  "candidate_memberships": 1495,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 52,
+      "native_reposts": 0,
+      "records": 52,
+      "with_followers": 52
+    },
+    "reference_maintenance": {
+      "accounts": 86,
+      "native_reposts": 0,
+      "records": 86,
+      "with_followers": 86
+    }
+  },
+  "elapsed_seconds": 170.3,
+  "fetched": 52,
+  "finished_at": "2026-12-11T00:36:35+08:00",
+  "hour": "2026/12/11/00",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 82,
+  "missing_attempts": [
+    {
+      "mid": "5374717373448664",
+      "observed_at": "2026-12-11T00:34:39+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374723856794306",
+      "observed_at": "2026-12-11T00:34:41+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374726069555669",
+      "observed_at": "2026-12-11T00:34:43+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374713670669431",
+      "observed_at": "2026-12-11T00:34:45+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374713828216890",
+      "observed_at": "2026-12-11T00:34:47+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374714698534630",
+      "observed_at": "2026-12-11T00:34:49+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374725375394644",
+      "observed_at": "2026-12-11T00:34:51+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374727687241771",
+      "observed_at": "2026-12-11T00:34:53+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "pending": 3823,
+  "reused_archive": 24,
+  "reused_pc_reference_cards": 294,
+  "started_at": "2026-12-11T00:33:45+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 8
+  }
+}
