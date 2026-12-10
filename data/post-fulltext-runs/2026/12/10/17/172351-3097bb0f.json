@@ -1,0 +1,93 @@
+{
+  "attempted": 10,
+  "attempted_by_priority": {
+    "citation_only": 10
+  },
+  "credential_role": "independent_supplement",
+  "detail_observations": {},
+  "eligible": 10,
+  "fetched": 0,
+  "finished_at": "2026-12-10T17:24:10+08:00",
+  "hour": "2026/12/10/17",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 10,
+    "responses": {
+      "200": 10
+    }
+  },
+  "missing_attempts": [
+    {
+      "mid": "5374573906495116",
+      "observed_at": "2026-12-10T17:23:52+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374575676231530",
+      "observed_at": "2026-12-10T17:23:54+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374589032729600",
+      "observed_at": "2026-12-10T17:23:56+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374589955738857",
+      "observed_at": "2026-12-10T17:23:58+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374590534553752",
+      "observed_at": "2026-12-10T17:24:00+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374583110369596",
+      "observed_at": "2026-12-10T17:24:02+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374583865869849",
+      "observed_at": "2026-12-10T17:24:04+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374591725995569",
+      "observed_at": "2026-12-10T17:24:06+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374593789068643",
+      "observed_at": "2026-12-10T17:24:08+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374602399712510",
+      "observed_at": "2026-12-10T17:24:10+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "started_at": "2026-12-10T17:23:51+08:00",
+  "stop": "queue_empty",
+  "target_hours": [
+    "2026/12/10/14",
+    "2026/12/10/15",
+    "2026/12/10/16"
+  ],
+  "trigger": "independent_backfill",
+  "unresolved": {
+    "no_detail": 10
+  }
+}
