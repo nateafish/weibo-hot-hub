@@ -122,15 +122,25 @@
       },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
+        "attitudes_count": 0,
         "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-10T04:06:52+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-10T04:06:52+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-10T04:08:59+00:00",
         "raw": {
-          "attitudes_count": "赞",
+          "attitudes_count": 0,
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -146,13 +156,19 @@
       "engagement": {
         "attitudes_count": 1,
         "comments_count": 3,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-10T04:06:52+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-10T04:08:59+00:00",
         "raw": {
           "attitudes_count": "1",
           "comments_count": "3",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -168,13 +184,19 @@
       "engagement": {
         "attitudes_count": 15,
         "comments_count": 2,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-10T04:06:52+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-10T04:08:59+00:00",
         "raw": {
           "attitudes_count": "15",
           "comments_count": "2",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -2733,20 +2755,46 @@
       "mid": "5374359617144446"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-10T12:05:01+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话创作官（陈昊宇超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 74,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-10T04:05:01+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-10T04:05:01+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-10T04:05:01+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-10T04:05:01+00:00",
+        "raw": {
+          "attitudes_count": 74,
+          "comments_count": 0,
+          "reposts_count": 4
+        },
+        "reposts_count": 4,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5374543292271885"
     }
   ],
   "reported_count": 125,
-  "resolved_count": 124
+  "resolved_count": 125
 }
