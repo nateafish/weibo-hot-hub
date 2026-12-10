@@ -344,13 +344,19 @@
       "engagement": {
         "attitudes_count": 172,
         "comments_count": 26,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-10T07:04:55+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-10T07:07:55+00:00",
         "raw": {
           "attitudes_count": "172",
           "comments_count": "26",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -388,31 +394,70 @@
       "engagement": {
         "attitudes_count": 2,
         "comments_count": 1,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-10T07:10:58+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-10T07:07:59+00:00",
         "raw": {
           "attitudes_count": "2",
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5374587382793839"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-10T15:31:30+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 3,
+        "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-10T07:31:30+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-10T07:31:30+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-10T07:31:30+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-10T07:31:30+00:00",
+        "raw": {
+          "attitudes_count": 3,
+          "comments_count": 1,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5374585093488671"
+      "mid": "5374585093488671",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-10T15:31:30+08:00",
+            "started_at": "2026-12-10T15:31:28+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -532,15 +577,29 @@
       },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
+        "attitudes_count": 0,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-10T07:35:07+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-10T07:35:07+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-10T07:35:07+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-10T07:07:55+00:00",
         "raw": {
-          "attitudes_count": "赞",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "attitudes_count": 0,
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -614,5 +673,5 @@
     }
   ],
   "reported_count": 28,
-  "resolved_count": 27
+  "resolved_count": 28
 }
