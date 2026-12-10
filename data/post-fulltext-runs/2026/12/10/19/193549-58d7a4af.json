@@ -1,0 +1,86 @@
+{
+  "already_available": 49,
+  "attempted": 41,
+  "attempted_by_priority": {
+    "citation_and_search": 1,
+    "citation_only": 6,
+    "direct_citation": 1,
+    "search_only": 33
+  },
+  "candidate_memberships": 1426,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 35,
+      "native_reposts": 0,
+      "records": 35,
+      "with_followers": 35
+    },
+    "reference_maintenance": {
+      "accounts": 134,
+      "native_reposts": 0,
+      "records": 134,
+      "with_followers": 134
+    }
+  },
+  "elapsed_seconds": 132.0,
+  "fetched": 35,
+  "finished_at": "2026-12-10T19:38:01+08:00",
+  "hour": "2026/12/10/19",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 41,
+    "responses": {
+      "200": 41
+    }
+  },
+  "missing": 50,
+  "missing_attempts": [
+    {
+      "mid": "5374632233796549",
+      "observed_at": "2026-12-10T19:36:43+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374640161555004",
+      "observed_at": "2026-12-10T19:36:45+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374643135057638",
+      "observed_at": "2026-12-10T19:36:47+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374648863949673",
+      "observed_at": "2026-12-10T19:36:49+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374649015993119",
+      "observed_at": "2026-12-10T19:36:51+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374652823896092",
+      "observed_at": "2026-12-10T19:36:53+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "pending": 2597,
+  "reused_archive": 34,
+  "reused_pc_reference_cards": 237,
+  "started_at": "2026-12-10T19:35:49+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 6
+  }
+}
