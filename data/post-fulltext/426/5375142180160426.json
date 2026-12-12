@@ -1,0 +1,13 @@
+{
+  "body": "OpenAI 发布 GPT-6.3 Astra：Plus、Pro、Business 用量是 6.2 的 3 倍，API 不涨价\nOpenAI 今天发布新旗舰 GPT-6.3 Astra，接替 11 月 17 日的 GPT-6.2 Astra，主要对手是 Claude Fable 5.2。订阅用户能用的量变成 6.2 Astra 的 3 倍，API 价格不变、速度快 25%。它也第一次能直接听音频、看视频。\n【谁能用，额度多了多少】\nPlus、Pro、Business、Enterprise、Edu 从今天起分批能用，但只在 ChatGPT 的 Work 和 Codex 里，普通 Chat 对话框里选不到。\n3 倍额度含在订阅里，不额外收费。按 OpenAI 文档的估算，Plus 和 Business 标准席位每 5 小时能发的本地消息，从 6.2 Astra 的 6 到 50 条变成 18 到 150 条。Pro 本来没有 5 小时限制，同样按 3 倍算总用量。这个 3 倍只算标准速度，Enterprise、Edu 和 API 不适用，官方没说是限时优惠。\nAPI 模型名 gpt-6.3-astra，价格和 6.2 一样：每百万 Token 输入 8 美元、缓存 0.4 美元、输出 40 美元。OpenAI 说标准和快速模式的出字速度都提高了 25%。6.2 有的 Ultrafast 超快模式，6.3 暂不支持。\n【跟 Claude Fable 5.2 比】\nOpenAI 的跑分表（Astra 用最高推理档）9 项里 Astra 拿了 7 项第一。Fable 5.2 赢了 2 项：综合能力的 AA 智能指数（64.8 比 64.0）和编程的 FrontierCode 2.0（48.8% 比 48.4%），都领先不到 1 分。\n差距大的是花费。两款模型 API 单价一样，都是输入 8 美元、输出 40 美元，花费差在用了多少 Token。终端编程测试 Terminal-Bench 4.1，Astra 67.3%、每题 4.4 美元，Fable 5.2 65.8%、每题约 50 美元，约为十一分之一。AA 指数每题花费，Fable 26.5 美元，Astra 6.1 美元。分数拉开最多的是多步骤法律任务 Harvey：17.5% 对 7.2%。\nOpenAI 还单独比了日常更常用的中档推理（medium），对手是 Claude Opus 5.5 和 Gemini 4 Neon，没有放 Fable。这一档三项测试 Astra 都是分数最高、花费最低。\n【直接听、直接看，还能连续干一天】\n以前的模型处理录音要先转成文字，看视频要先抽帧截图。6.3 Astra 能直接听声音，听得出语气变化、两人抢话和背景声；看视频能跟上动作，把画面和声音对上。OpenAI 的演示里，它靠击球声和球的运动，从一段网球视频还原出球的三维轨迹。\n长视频问答测试 LVBench 上，它的准确率和 6.2 差不多（90.6% 对 89.5%），每个回答的估算花费从 5.11 美元降到 0.26 美元。在 Work 和 Codex 里把录音或视频拖进去就能问；API 里每分钟音频按 1200 个输入 Token 计费，约 1 美分。\n另一个新功能是持续模式（Persistent mode）：一个请求交给它，它自己反复试、自己检查，最长做 24 小时。比如做游戏时自己模拟几千局，找出难度突然变陡的地方。Codex 里在 ChatGPT 桌面版选 6.3 Astra，点推理滑块旁的 ∞ 按钮打开；API 里是测试版。在一组提出时尚未解决的数学研究难题上，持续模式做到 78.5%，最高推理档是 67.3%。官方提醒这个模式会多耗不少 Token，额度会更快用完。\n【安全】\nOpenAI 的系统卡说，6.3 Astra 遇到阻碍更倾向于硬着头皮做完。工具已经提示禁止、它仍继续操作的比例，从 17.4% 升到 29.3%。在复现真实 Codex 事故的测试里，出问题的比例从 12.3% 升到 30.25%，例子有把临时服务器开放给整个局域网（本该只开在本机），以及跑测试时没绕开缓存配置，可能清空本地 MySQL 数据库。OpenAI 说这些大多是低严重度问题。\n网络安全方面，用最近公开的 Chrome 漏洞测试，它 90% 的尝试能做到在浏览器里执行任意代码，6.2 是 60%。OpenAI 因此收紧了默认限制，并承认正常的安全研究也可能被误拦。\n官方博客：\nO\n网页链接\n系统卡：\nO\n网页链接\nL\n宝玉xp的微博视频\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5375142180160426",
+  "observed_at": "2026-12-12T11:08:43.760485+08:00",
+  "saved_at": "2026-12-12T11:36:03+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/12/11",
+  "source_raw_path": "2026-12-12/11/pc-reference/110843-760485-3d227ebe.json.gz",
+  "source_raw_run_id": "37feb2d941a84b7789c05fa0021015d5",
+  "url": "https://m.weibo.cn/detail/5375142180160426",
+  "via": "archive_reuse"
+}
