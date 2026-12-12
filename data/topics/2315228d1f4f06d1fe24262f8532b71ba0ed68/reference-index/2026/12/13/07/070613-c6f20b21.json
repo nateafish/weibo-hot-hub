@@ -115,15 +115,41 @@
       "mid": "5375195771568338"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-13T07:08:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "侵华日军南京大屠杀遇难同胞纪念馆官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 148,
+        "comments_count": 19,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-12T23:08:32+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-12T23:08:32+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T23:08:32+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-12T23:08:32+00:00",
+        "raw": {
+          "attitudes_count": 148,
+          "comments_count": 19,
+          "reposts_count": 20
+        },
+        "reposts_count": 20,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5375437364265047"
@@ -328,5 +354,5 @@
     }
   ],
   "reported_count": 15,
-  "resolved_count": 14
+  "resolved_count": 15
 }
