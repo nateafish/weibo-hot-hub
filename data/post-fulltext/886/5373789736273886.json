@@ -1,0 +1,13 @@
+{
+  "body": "#MiniMax正式开源MFlashKV#\n#MFlashKV已适配华为昇腾950DT#\n【MiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%，已适配华为昇腾950DT】财联社12月8日讯，昨日晚间，MiniMax宣布正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。\n据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完整的生产级解决方案，在 PD 分离架构的基础上实现了 Decoding 侧基于 SSD 的动态 KV 加载，既增大了总 KV 缓存容量，也大幅减少了每个请求的平均 HBM 占用量。在高并发的 Agentic 对话场景中，通过更大的运行时请求容量上限，将 Decoding 节点的输出 Token 吞吐上限推至更高。\n官方表示，MFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写。\nO\nMiniMax开源MFlashKV：用国产SSD将KV Cache成本降低约99%\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5373789736273886",
+  "observed_at": "2026-12-13T00:10:35.528777+08:00",
+  "saved_at": "2026-12-13T00:34:57+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/13/00",
+  "source_raw_path": "2026-12-13/00/pc-reference/001035-528777-af0fa407.json.gz",
+  "source_raw_run_id": "26355b56832e4f6584b2424eef77edd2",
+  "url": "https://m.weibo.cn/detail/5373789736273886",
+  "via": "archive_reuse"
+}
