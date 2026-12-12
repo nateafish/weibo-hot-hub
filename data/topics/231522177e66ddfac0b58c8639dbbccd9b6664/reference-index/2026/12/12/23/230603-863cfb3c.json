@@ -145,14 +145,24 @@
       "category": "金橙V",
       "engagement": {
         "attitudes_count": 4,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-12T15:03:23+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:03:23+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-12T15:06:03+00:00",
         "raw": {
           "attitudes_count": "4",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -674,13 +684,19 @@
       "engagement": {
         "attitudes_count": 5,
         "comments_count": 2,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:10:44+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-12T15:06:15+00:00",
         "raw": {
           "attitudes_count": "5",
           "comments_count": "2",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -718,13 +734,19 @@
       "engagement": {
         "attitudes_count": 5,
         "comments_count": 4,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:10:44+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-12T15:06:15+00:00",
         "raw": {
           "attitudes_count": "5",
           "comments_count": "4",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -775,29 +797,90 @@
       "mid": "5375429682928198"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-12T23:30:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "领克汽车官方微博",
+        "verified_type": 2,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 27,
+        "comments_count": 7,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-12T15:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-12T15:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:30:09+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-12T15:30:09+00:00",
+        "raw": {
+          "attitudes_count": 27,
+          "comments_count": 7,
+          "reposts_count": 3
+        },
+        "reposts_count": 3,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5374206661625574"
+      "mid": "5374206661625574",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-12T23:30:09+08:00",
+            "started_at": "2026-12-12T23:30:09+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-12T23:11:42+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博新知博主 汽车博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 10,
+        "comments_count": 2,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-12T15:11:42+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-12T15:11:42+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:11:42+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-12T15:11:42+00:00",
+        "raw": {
+          "attitudes_count": 10,
+          "comments_count": 2,
+          "reposts_count": 1
+        },
+        "reposts_count": 1,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5375411938661349"
@@ -957,46 +1040,151 @@
       "mid": "5375404032134495"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-12T23:30:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话主持人（好的当然要夸超话）",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 19,
+        "comments_count": 3,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-12T15:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-12T15:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:30:11+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-12T15:30:11+00:00",
+        "raw": {
+          "attitudes_count": 19,
+          "comments_count": 3,
+          "reposts_count": 11
+        },
+        "reposts_count": 11,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375088274968965"
+      "mid": "5375088274968965",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-12T23:30:11+08:00",
+            "started_at": "2026-12-12T23:30:09+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-12T23:30:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "宁德时代新能源科技股份有限公司",
+        "verified_type": 2,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 21,
+        "comments_count": 12,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-12T15:30:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-12T15:30:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:30:13+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-12T15:30:13+00:00",
+        "raw": {
+          "attitudes_count": 21,
+          "comments_count": 12,
+          "reposts_count": 12
+        },
+        "reposts_count": 12,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5374936296459169"
+      "mid": "5374936296459169",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-12T23:30:13+08:00",
+            "started_at": "2026-12-12T23:30:11+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-12T23:30:15+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话主持人（朵朵花开花满天超话）",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 20,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-12T15:30:15+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-12T15:30:15+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-12T15:30:15+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-12T15:30:15+00:00",
+        "raw": {
+          "attitudes_count": 20,
+          "comments_count": 0,
+          "reposts_count": 11
+        },
+        "reposts_count": 11,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375085180362515"
+      "mid": "5375085180362515",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-12T23:30:15+08:00",
+            "started_at": "2026-12-12T23:30:13+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1022,5 +1210,5 @@
     }
   ],
   "reported_count": 48,
-  "resolved_count": 43
+  "resolved_count": 48
 }
