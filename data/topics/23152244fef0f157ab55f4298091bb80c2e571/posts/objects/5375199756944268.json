@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "金V",
+    "observed_at": "2026-12-12T08:05:16+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "科技博主 微博原创视频博主",
+    "verified_type": 0,
+    "verified_type_ext": 1
+  },
+  "body": "MiniMax M4在国产芯片上跑出的成绩，确实有点出乎意料。\n单芯片解码吞吐1589 TPS，差不多是英伟达GB300部署Kimi K3.1的三倍，而950DT的HBM容量和算力其实只有GB300的一半和13%。\n这背后的逻辑很有意思。以前我们总觉得国产卡不行是因为硬件参数差一截，但M4通过MSA2稀疏注意力和MFlashKV技术，把原本必须塞进昂贵HBM里的KV缓存，大部分转移到了廉价的SSD上。这种“以空间换时间”的思路，直接绕开了显存瓶颈。\n对于国内产业链来说，这比单纯堆算力更有意义。它证明了在外部封锁下，通过软硬协同的深度优化，国产算力不仅能用，还能在某些特定场景下实现反超。当“拼拿卡能力”变成过去式，接下来就是拼谁更能挖掘国产芯片潜力的硬仗了。\n#MiniMax M4适配国产芯片#",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-12T08:05:14+08:00",
+    "search_body": "MiniMax M4在国产芯片上跑出的成绩，确实有点出乎意料。\n单芯片解码吞吐1589 TPS，差不多是英伟达GB300部署Kimi K3.1的三倍，而950DT的HBM容量和算力其实只有GB300的一半和13%。\n这背后的逻辑很有意思。以前我们总觉得国产卡不行是因为硬件参数差一截，但M4通过MSA2稀疏注意力和MFlashKV技术，把原本 ...\n全文",
+    "search_observed_at": "2026-12-12T08:05:14+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Sat Dec 12 07:15:51 +0800 2026",
+  "mid": "5375199756944268",
+  "uid": "1582297713",
+  "url": "https://m.weibo.cn/detail/5375199756944268",
+  "username": "袁国庆"
+}
