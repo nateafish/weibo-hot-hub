@@ -1,0 +1,13 @@
+{
+  "body": "#MiniMax M4推理超英伟达#\n用「一半显存、一成算力」的国产芯片，跑出超越英伟达旗舰卡的吞吐量——这事确实值得再说一遍。\n📊 这组对比有多反差\n昇腾950DT的HBM容量是GB300的一半、FP4算力仅13%，但MiniMax M4在上面跑出单芯片1589 tokens/s的解码吞吐——追平GB300上的DeepSeek V4-Pro，击败全部GB200基准，吞吐量达到GB300上Kimi K3.1的3倍（SemiAnalysis数据）。\n🔧 怎么做到的\n不是靠芯片硬扛，而是两招「软件瘦身」：MSA2让128个查询头共享一份KV缓存，需求降到1/4；MFlashKV把旧「记忆」存进便宜SSD，贵显存只放热点。硬件差距，被工程效率填掉了大半。\n⚖️ 但要泼三盆冷水\n① 「3倍」是跨模型、跨芯片对比，不能简单理解成同卡快3倍；② 训练仍靠异构集群，国产芯片目前只负责推理，不是全链路；③ 权重和许可证还没发布，部分数据来自官方披露，待第三方复现。\n意义在于：芯片竞争的规则，开始被算法改写。堆卡不再是唯一答案。\n你觉得「软件补短板」这条路能走多远？\n#MiniMax#\n#国产算力#\n#微博AI创作季#\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5373609702852659",
+  "observed_at": "2026-12-12T08:10:06.345313+08:00",
+  "saved_at": "2026-12-12T08:35:38+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/12/08",
+  "source_raw_path": "2026-12-12/08/pc-reference/081006-345313-fb6b9016.json.gz",
+  "source_raw_run_id": "1b162fabaf674a12b582153ab7a2e823",
+  "url": "https://m.weibo.cn/detail/5373609702852659",
+  "via": "archive_reuse"
+}

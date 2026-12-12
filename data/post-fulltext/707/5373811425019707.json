@@ -1,0 +1,13 @@
+{
+  "body": "MiniMax 也开源了——MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%\n它的核心逻辑是——打破大模型推理必须依赖昂贵HBM的物理限制，将KV Cache高效卸载到廉价的国产NVMe SSD上\n“在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖”\n“MFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写”\n结合之前发的DeepSeek宣布开源昇腾平台推理代码，可以看出中国头部 AI 大模型公司DeepSeek、MiniMax正在深度绑定国产算力与国产存储，构建一条不依赖英伟达 HBM 的独立生态链\n不仅是技术上的秀肌肉，更是对整个 AI 推理成本结构的一次“降维打击”，给美国人狠狠上强度\n.\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5373811425019707",
+  "observed_at": "2026-12-12T08:10:04.258912+08:00",
+  "saved_at": "2026-12-12T08:35:38+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/12/08",
+  "source_raw_path": "2026-12-12/08/pc-reference/081004-258912-0399aede.json.gz",
+  "source_raw_run_id": "1b162fabaf674a12b582153ab7a2e823",
+  "url": "https://m.weibo.cn/detail/5373811425019707",
+  "via": "archive_reuse"
+}
