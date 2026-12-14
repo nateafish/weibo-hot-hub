@@ -5,15 +5,41 @@
   "captured_at": "2026-12-15T03:58:30+08:00",
   "posts": [
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T03:03:35+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "大河报官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 221,
+        "comments_count": 47,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-14T19:03:35+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-14T19:03:35+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-14T19:03:35+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-14T19:03:35+00:00",
+        "raw": {
+          "attitudes_count": 221,
+          "comments_count": 47,
+          "reposts_count": 34
+        },
+        "reposts_count": 34,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5376165577491757"
@@ -467,15 +493,39 @@
       "mid": "5376188068661183"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T03:03:35+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-14T19:03:35+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-14T19:03:35+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-14T19:03:35+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-14T19:03:35+00:00",
+        "raw": {
+          "attitudes_count": 1,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5376203307614279"
@@ -678,5 +728,5 @@
     }
   ],
   "reported_count": 48,
-  "resolved_count": 0
+  "resolved_count": 2
 }
