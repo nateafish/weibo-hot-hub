@@ -1,0 +1,11 @@
+{
+  "body": "DeepSeek 最新模型 V4.1 Flash 1017 的评测来了！这次修 bug 的结果有些出乎意料。\n用我司内部私有的 OpenResty Coding Evals 和更难的 Bug-Hunting Evals，对比了一下 1017 更新版和之前的 DeepSeek V4.1 Flash，分别测试了 high 和 max 两档推理强度。\n1. Coding Evals：high 下的质量评分从 75.2% 提升到 79.3%，平均用例延时从 2.7 分钟增加到 2.8 分钟，基本持平；max 下的评分从 75.7% 提升到 81.0%，延时则从 6.3 分钟降到 3.5 分钟。写新代码这边是进步了。\n2. Bug-Hunting Evals 的 high 档：评分从 79.6% 降到 70.2%，掉了 9.4 个百分点；延时从 11.6 分钟降到 4.2 分钟。明显更快了，但质量评分也明显下降、退步了。\n3. Bug-Hunting Evals 的 max 档：评分从 78.5% 降至 78.2%，基本持平；延时却从 11.0 分钟增加到 28.5 分钟，约为原来的 2.6 倍。多花了不少时间，也没拿到更高的分。\n从我们这两套测试看，新版在从零设计算法和写代码方面有所进步，修困难 bug 的表现却没有同步受益。同一次更新，还真得分任务、分推理强度来看呀\n#DeepSeek#\n#大模型评测#\n#AI编程#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-15T22:52:05+08:00",
+  "mid": "5362430238523967",
+  "observed_at": "2026-12-15T22:52:07+08:00",
+  "saved_at": "2026-12-15T22:52:07+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5362430238523967",
+  "via": "fulltext_maintenance"
+}
