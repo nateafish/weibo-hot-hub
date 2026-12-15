@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "蓝V",
+    "observed_at": "2026-12-15T10:01:23+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "鸭梨读书官方微博",
+    "verified_type": 3,
+    "verified_type_ext": 0
+  },
+  "body": "【\n#DeepSeek用国产算力训练#\n】\n#DeepSeek新模型用国产算力训练#\n12月14日，人工智能大模型公司深度求索（DeepSeek）在官方微信公众号发布 V4.1-Flash 的最新迭代版本 V4.1-Flash-1214。\n#DeepSeek新模型发布价格不变#\n公告同时披露，该版本模型为“通过英伟达 GPU 和昇腾 950DT 联合训练”获得。\n11月，DeepSeek宣布开源模型部署系统“DeepInfer”在国产算力设施上的版本，并测得DeepSeek V4.1-Flash在国产算力昇腾950DT上的同负载单卡收益为英伟达B200/GB200的三分之一。\n同期，DeepSeek创始人梁文锋在内部新一轮融资路演中表态下个版本的大模型将在国产芯片上进行训练，并将其称为“豪赌”。\n值得注意的是，DeepSeek还在此次公告中披露了正在使用自递归训练（RSI）来训练下一代模型。该种训练手段采用AI自主生成智能评测集的方式，在今年下半年显著提升了包括Anthropic、OpenAI、谷歌等公司大模型的智力水平。\n同时，在国产算力生态迭代上，DeepSeek颇具创新性地采用了类似RSI的训练思路，对国产算力算子编写进行迭代。\n具体来看，DeepSeek为模型自我训练能力构造了两个内部评测集：Internal-RSI-Infra-Bench 覆盖分布式并行与通信、强化学习基础设施、Agent Harness 开发、容错存储以及大规模集群故障与性能排查；Internal-Ascend-Kernel-Bench 则“专门评测在昇腾 950DT 计算卡上编写复杂算子的能力”。\n公告称，新版本“对算子编写、框架设计等模型自我训练所需的能力进行了增强”。\n公告显示，在代码类任务（DeepSWE v1.1）与长程任务（Terminal-Bench 4.1）上，性能与墙钟时间的帕累托前沿较前代优化；V4.1-Flash-1214 的整体性能“已媲美参数规模为其数倍的其他开源模型”。\n但是DeepSeek也坦承，“仍与海外顶尖模型存在差距”。\n另一方面，DeepSeek称，新版本模型在“Agent 能力全面提升的基础上，着重强化了模型自主使用电脑执行长程复杂任务的CUA能力”。\nDeepSeek还在公告中演示了其“许愿式编程”案例，展示其在Harness工具中执行包括分析需求、挑选商品、自动加购下单，筛选合适岗位、自动投递简历，建模还原一张室内场景照片并设计海报，更换 PPT 视觉主题并增加动效等任务的表现。（21经济）",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-15T10:01:21+08:00",
+    "search_body": "【\n#DeepSeek用国产算力训练#\n】\n#DeepSeek新模型用国产算力训练#\n12月14日，人工智能大模型公司深度求索（DeepSeek）在官方微信公众号发布 V4.1-Flash 的最新迭代版本 V4.1-Flash-1214。\n#DeepSeek新模型发布价格不变#\n公告同时披露，该版本模型为“通过英伟达 GPU 和昇腾 950DT 联合训练”获得。  ...\n全文",
+    "search_observed_at": "2026-12-15T10:01:19+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Tue Dec 15 10:01:01 +0800 2026",
+  "mid": "5376328485572185",
+  "uid": "5967421723",
+  "url": "https://m.weibo.cn/detail/5376328485572185",
+  "username": "鸭梨读书"
+}
