@@ -1,0 +1,13 @@
+{
+  "body": "OpenAI 正在偷偷做两件事\n把 Codex 的「远程控制」从手机控自己电脑，往「手机控任意电脑」的方向推进...\n5 月 14 日，OpenAI 给 ChatGPT 手机 App 加了个功能：\n你在外面坐地铁，手机上可以看自己 Mac 上 Codex 在干嘛、审批它的命令、切换模型、派新任务。\n但有个尴尬的限制 —— Mac 必须是醒着且解锁的状态，因为 Codex 用 Computer Use 来操作 GUI，需要真实看到屏幕、移动光标、敲键盘。\n锁屏一下，整个远程控制就废了\n第一件事：让 Codex 在锁屏状态也能干活\n现在 OpenAI 正在开发的，是让 Computer Use 在 Mac 锁着或睡眠时也能继续操作。这样手机派出去的任务，比如「打开 Xcode 跑个测试」「在模拟器里点几下试试 GUI」「查个数据库」，不用你跑回去解锁电脑就能完成。\n第二件事：手机控的不只是自己的 Mac\n这个更激进\n从泄漏的 UI 看，未来你可以把 Codex App 装在好几台机器上， 比如一台 Mac Mini 当 build 服务器、一台主力 Mac 当工作机，然后从主设备远程连过去操控任何一台。\n而且不走 SSH，任何人都可以用Codex轻松控制任何多个设备...\n组成集群...\n甚至是连接远程项目\n把这两件事拼起来看，OpenAI 在搭一个「Codex 设备网络」：\n你的手机是入口\n你的笔记本、Mac Mini、备用机都是执行节点\n任何一台都能被远程指挥，不需要醒着，不需要 SSH\n这是 AI Agent 从「在一台机器上跑」走向「在你的所有机器上协作跑」的开始。\n甚至可以控制整个公司的机器...\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5299480653467284",
+  "observed_at": "2026-12-15T18:10:52.566643+08:00",
+  "saved_at": "2026-12-15T18:38:01+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/15/18",
+  "source_raw_path": "2026-12-15/18/pc-reference/181052-566643-bd2f0d14.json.gz",
+  "source_raw_run_id": "273e8da07060421bb64d3fbcf813600d",
+  "url": "https://m.weibo.cn/detail/5299480653467284",
+  "via": "archive_reuse"
+}

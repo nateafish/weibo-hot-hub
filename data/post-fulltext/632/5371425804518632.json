@@ -1,0 +1,13 @@
+{
+  "body": "CUA（Computer Use Agents）提供的是一套让现有 Agent 操作电脑的工具。Cua Driver 负责查看并操作原生应用和浏览器，可通过 CLI、MCP 或 SDK 接入，覆盖 macOS、Windows 和 Linux。平台和应用支持时，Driver 可以在后台把输入发给目标应用。原视频里，两路会话分别操作 LibreOffice Calc 和 Inkscape，前台终端依然可用。\n要给 Agent 一套独立的桌面，可以用 Cua Spaces，让人和 Agent 看到同一个环境，并在需要时接手。Spaces 能用本机、其他自有电脑或自己的云环境。Lume 是 Apple Silicon Mac 上的虚拟机工具，适合创建本地 macOS 或 Linux VM。工程团队还可以用 Cua SDK 和 CLI 在代码里创建沙盒、运行命令和读取截图，再用 Cua Bench 把软件任务做成可重复的评测。CUA-S1 是面向表单等操作决策的研究模型，首个研究版本的权重另发在 Hugging Face。\n一个小例子是让 Agent 在独立桌面填好表格，用 Driver 操作，用截图或文件验证结果，再用 Bench 重跑同一类任务。仓库中 Driver、Lume 和 SDK 等采用 MIT，Spaces 和 Cua Driver Bench 使用 FSL-1.1-MIT。附 README 两段原视频，先是 Spaces，再是 Driver，末尾加了四张组件图。GitHub\nO\n网页链接\nL\n贾凡-失落的大蒜的微博视频\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5371425804518632",
+  "observed_at": "2026-12-15T18:10:56.562700+08:00",
+  "saved_at": "2026-12-15T18:38:01+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/15/18",
+  "source_raw_path": "2026-12-15/18/pc-reference/181056-562700-cef2f322.json.gz",
+  "source_raw_run_id": "273e8da07060421bb64d3fbcf813600d",
+  "url": "https://m.weibo.cn/detail/5371425804518632",
+  "via": "archive_reuse"
+}
