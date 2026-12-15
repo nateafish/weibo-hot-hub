@@ -1,0 +1,13 @@
+{
+  "body": "DeepSeek V3: 去年12月26日，中国一家AI公司深度求索发布的 DeepSeek v3 引发了美国AI界轰动。只用了几百万美金，两千张 H800显卡（H100限制带宽版）训练出了性能比肩甚至超过 GTP-4o 的AI模型，成本仅为其他公司的一个零头的零头。我看了一下 DeepSeek  的技术说明 (github.com/deepseek-ai/DeepSeek-V3)，他们在算力受限的情况下采取了各种优化。其基本架构是一个“专家混组”（MoE)，顾明思议，对于一个输入，它不像 LLama 3  那样激活全部参数，而是有个分配器，只激活部分参数。这就大大减少了算力需求。在 KV 缓存方面，他们将 K-V 进行了压缩，这就大大减少了内存需求。在路径分配上，他们也进行了改进，充分利用计算资源。。。如此等等创新，可谓穷则变，变则通。我进行了一些测试，DeepSeek-V3 在编程方面相当强劲，超过 GPT-4o 完全可能。但目前我最常用的是 o1-mini，DeepSeek-V3 则稍逊一筹。用那个可滑动斜面上一个方块滑下的物理题测试，o1-mini 能够正确解答，而 DeepSeek-V3 与 GPT-4o 都未能解决。DeepSeek-V3 最让人鼓舞的是，训练AI模型可能并非遥不可及，虽然马斯克10万张卡、N亿美金没弄出什么结果，但开动脑筋优化算法，几百万美金就能崭露头角。据估计，2025年将是 AI 实现超智慧的一年，到时可能人类顶尖科学家在AI面前如同人类九段围棋高手面对 AlphaGo。但计算机这些发展导致最先失去工作的可能是大量的码农。\n#人工智能#",
+  "evidence": "source_confirmed",
+  "mid": "5118388475791285",
+  "observed_at": "2026-12-15T04:04:15+08:00",
+  "saved_at": "2026-12-15T05:30:07+08:00",
+  "source": "m.weibo.cn/detail",
+  "source_batch_id": "5d01c60888ea4d4e9740e3d116a45034",
+  "source_capture_hour": "2026/12/15/04",
+  "source_path": "data/topics/231522d604e03de3839bf61fcec8c2b032178e/posts/objects/5118388475791285.json",
+  "url": "https://m.weibo.cn/detail/5118388475791285",
+  "via": "archive_reuse"
+}
