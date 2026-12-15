@@ -1,0 +1,86 @@
+{
+  "already_available": 20,
+  "archive_candidates_deferred": 24731,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_only": 59,
+    "direct_citation": 1
+  },
+  "candidate_memberships": 1231,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 57,
+      "native_reposts": 0,
+      "records": 57,
+      "with_followers": 57
+    },
+    "reference_maintenance": {
+      "accounts": 146,
+      "native_reposts": 0,
+      "records": 146,
+      "with_followers": 146
+    }
+  },
+  "elapsed_seconds": 143.5,
+  "fetched": 54,
+  "finished_at": "2026-12-16T01:37:59+08:00",
+  "hour": "2026/12/16/01",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 594,
+  "missing_attempts": [
+    {
+      "mid": "5376552373848527",
+      "observed_at": "2026-12-16T01:36:03+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5376553322285174",
+      "observed_at": "2026-12-16T01:36:05+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5376134399396637",
+      "observed_at": "2026-12-16T01:36:17+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5376178747608847",
+      "observed_at": "2026-12-16T01:36:21+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5338438565626388",
+      "observed_at": "2026-12-16T01:37:39+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5352944775992687",
+      "observed_at": "2026-12-16T01:37:57+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    }
+  ],
+  "pending": 25176,
+  "reused_archive": 27,
+  "reused_pc_reference_cards": 162,
+  "started_at": "2026-12-16T01:35:36+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 3,
+    "no_verified_expansion": 3
+  }
+}
