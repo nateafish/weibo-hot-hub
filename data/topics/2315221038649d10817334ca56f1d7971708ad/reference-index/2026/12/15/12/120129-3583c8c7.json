@@ -159,18 +159,53 @@
       "mid": "5376278761047906"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T12:30:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "环球网微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 607,
+        "comments_count": 36,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-15T04:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-15T04:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-15T04:30:11+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-15T04:30:11+00:00",
+        "raw": {
+          "attitudes_count": 607,
+          "comments_count": 36,
+          "reposts_count": 76
+        },
+        "reposts_count": 76,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375954392189106"
+      "mid": "5375954392189106",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-15T12:30:11+08:00",
+            "started_at": "2026-12-15T12:30:09+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -240,5 +275,5 @@
     }
   ],
   "reported_count": 11,
-  "resolved_count": 10
+  "resolved_count": 11
 }
