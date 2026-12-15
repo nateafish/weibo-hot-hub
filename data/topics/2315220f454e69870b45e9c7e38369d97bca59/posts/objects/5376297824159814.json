@@ -1,0 +1,23 @@
+{
+  "account": {
+    "badge": "无徽标",
+    "observed_at": "2026-12-15T08:03:39+08:00",
+    "source": "mobile_user",
+    "verified": false,
+    "verified_type": -1
+  },
+  "body": "DeepSeek 现在能自己操作电脑了吗？昨晚更新的 V4.1-Flash-1214，把这件事做进去了。\n网页端、App 和 API 都已经换成新模型，API 还是填 deepseek-flash，价格没变。官方文档写得很明确，自动电脑操作从 1214 这一版才开始支持，上一版 1017 没专门为这类任务训练过，不建议拿来用。\n跑分也跟着涨。考操作电脑的 OSWorld V2.1 从 74.9 到 83.3，官方表里只比 Claude Opus 5.5 的 87.2 低。长程任务 Terminal-Bench 4.1 从 39.2 到 61.1。另一个变化是它会同时调好几个工具，输出长度跟以前差不多，等工具返回的次数少了，一件活做完更快。官方那张图里，编程测试 DeepSWE 上新版用 Low 档，花的时间大约只有旧版 Max 档的三成，通过率却差不多。\n对天天用编程 Agent 的人，好处很直接，接口不用改，模型已经换新，同样的活等得更短。想让它替你点软件，得在 DeepSeek Harness 这类工具里打开，支持 macOS 14 以上和 Windows 11，而且默认是关着的。科学任务和研究级数学，官方自己也写了还落后头部闭源模型。真要交给它操作，先只授权你愿意让它碰的应用。\n你会让它在自己电脑上替你点鼠标吗？\n#DeepSeek正式发布新模型#",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-15T08:03:37+08:00",
+    "search_body": "DeepSeek 现在能自己操作电脑了吗？昨晚更新的 V4.1-Flash-1214，把这件事做进去了。\n网页端、App 和 API 都已经换成新模型，API 还是填 deepseek-flash，价格没变。官方文档写得很明确，自动电脑操作从 1214 这一版才开始支持，上一版 1017 没专门为这类任务训练过，不建议拿来用。\n跑分也跟着涨。 ...\n全文",
+    "search_observed_at": "2026-12-15T08:03:24+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Tue Dec 15 07:59:11 +0800 2026",
+  "mid": "5376297824159814",
+  "uid": "7789547828",
+  "url": "https://m.weibo.cn/detail/5376297824159814",
+  "username": "孟清和_"
+}

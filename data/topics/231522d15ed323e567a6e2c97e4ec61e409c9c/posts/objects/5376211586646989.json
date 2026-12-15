@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "金V",
+    "observed_at": "2026-12-15T08:03:13+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "前微软Asp.Net最有价值专家  2025微博年度新知博主 科技博主",
+    "verified_type": 0,
+    "verified_type_ext": 1
+  },
+  "body": "DeepSeek 发布 V4.1-Flash-1214：官网、App、API 已换新，价格不变；新增后台操作电脑，开源可下载\nDeepSeek 12 月 14 日把 V4.1-Flash 升级到 1214 版，官网和 App 里用的已经是新模型。开发者不用改代码，模型名还是 deepseek-flash，价格也没变：高峰时段每百万 token 输入 2 元、输出 8 元，夜里和周末半价。\n【同样的活，少等一半时间】\n1214 能一次同时发起多个工具调用，比如同时读几个文件、跑几条命令，来回等结果的次数少了。按 DeepSeek 公布的图估算，最高推理档下修代码的 DeepSWE 测试，单个任务从约 47 分钟缩到约 21 分钟，正确率还略有上升。\n【让它替你操作电脑】\n这是主推的新能力，文档写明 1017 没专门练过，不建议用。要用得在电脑上装客户端：DeepSeek 自家桌面应用 DeepSeek Harness（插件里打开默认关闭的 Computer use），或在 Codex 里选 deepseek-flash 后输入\n@computer\n，Claude Code、Cursor 则要另装 DeepSeek 的 MCP 插件。只支持 macOS 14 以上和 Windows 11，走 API 按 token 计费。\n模型看应用窗口画面决定点哪、输什么，所以 Mac 上要开“辅助功能”和“屏幕录制”权限。每个应用都要你点允许才能被操作，默认在后台模拟点击，不抢你的鼠标键盘。无人值守时可以设成自动批准所有应用，等于把整台电脑交给它，要慎用。\n【跑分：追平大几倍的开源模型，离顶级闭源还差一截】\n开源对手里，Kimi K3.1 Pro 有 2.78 万亿参数，约是 1214 的 3.6 倍：命令行测试 Terminal-Bench 4.1 上 Kimi 68.2 分领先 1214 的 61.1（1017 只有 39），研究级数学题 1214 的 65.7 反超 Kimi 的 53.9。\n闭源这边，操作电脑的 OSWorld 测试 1214 拿 83.3 分，高于 GPT-6.2 Sol 的 75.5，低于 Claude Opus 5.5 的 87.2；研究级数学题 GPT-6.2 Sol 86.2、Opus 5.5 81.3，差距明显。\nDeepSeek 还自建两套测试，考模型帮自己训练的工程活。其中给华为昇腾 950DT 芯片写算子（让芯片高效跑模型的底层代码）一项，通过率从 50% 涨到 65.3%，写出的算子平均比 1017 快 3.57 倍。更新日志写明，V4.1 Flash 是用英伟达和昇腾 950DT 联合训练的。\n【开源】\nMIT 协议，可商用，Hugging Face 和魔搭社区可下载。7630 亿参数，和 1017 一样，权重约 510GB，个人电脑跑不动。\n原文：\n网页链接\n模型下载：\n网页链接\n电脑操作设置指南：\n网页链接",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-15T08:03:12+08:00",
+    "search_body": "DeepSeek 发布 V4.1-Flash-1214：官网、App、API 已换新，价格不变；新增后台操作电脑，开源可下载\nDeepSeek 12 月 14 日把 V4.1-Flash 升级到 1214 版，官网和 App 里用的已经是新模型。开发者不用改代码，模型名还是 deepseek-flash，价格也没变：高峰时段每百万 token 输入 2 元、输出 8 元，夜里 ...\n全文",
+    "search_observed_at": "2026-12-15T08:03:12+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Tue Dec 15 02:16:30 +0800 2026",
+  "mid": "5376211586646989",
+  "uid": "1727858283",
+  "url": "https://m.weibo.cn/detail/5376211586646989",
+  "username": "宝玉xp"
+}
