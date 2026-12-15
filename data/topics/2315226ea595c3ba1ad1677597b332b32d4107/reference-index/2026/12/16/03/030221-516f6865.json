@@ -137,18 +137,53 @@
       "mid": "5376209166795604"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-16T03:30:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中华人民共和国外交部",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 139,
+        "comments_count": 6,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-15T19:30:06+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-15T19:30:06+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-15T19:30:06+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-15T19:30:06+00:00",
+        "raw": {
+          "attitudes_count": 139,
+          "comments_count": 6,
+          "reposts_count": 19
+        },
+        "reposts_count": 19,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5374958360334729"
+      "mid": "5374958360334729",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T03:30:06+08:00",
+            "started_at": "2026-12-16T03:30:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -548,5 +583,5 @@
     }
   ],
   "reported_count": 25,
-  "resolved_count": 24
+  "resolved_count": 25
 }
