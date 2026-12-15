@@ -5,15 +5,41 @@
   "captured_at": "2026-12-15T08:57:31+08:00",
   "posts": [
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T08:00:48+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新华社法人微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 714,
+        "comments_count": 24,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-15T00:00:48+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-15T00:00:48+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-15T00:00:48+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-15T00:00:48+00:00",
+        "raw": {
+          "attitudes_count": 714,
+          "comments_count": 24,
+          "reposts_count": 76
+        },
+        "reposts_count": 76,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5376202561029532"
@@ -160,5 +186,5 @@
     }
   ],
   "reported_count": 11,
-  "resolved_count": 0
+  "resolved_count": 1
 }
