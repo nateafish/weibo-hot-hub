@@ -1,0 +1,976 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 534,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 9,
+    "pages_per_topic_min": 1,
+    "posts": 4675,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-17T03:00:00+08:00",
+  "collector": {
+    "batch_id": "2f22647aa4004bb9ada093c12b6bd5bb",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 929,
+    "eligible_mids": 50,
+    "expanded_observations": 4,
+    "requests": 4,
+    "reused_observations": {
+      "archive_reuse": 37,
+      "pc_reference_raw": 8
+    },
+    "stop": "request_limit"
+  },
+  "elapsed_seconds": 1170.2,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 4675,
+        "zero": 1773
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 4675,
+        "zero": 2644
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 4675,
+        "zero": 3962
+      },
+      "views_count": {
+        "null": 4675,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 4675
+  },
+  "finished_at": "2026-12-17T03:19:32+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 199,
+    "reused": 6
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-17T03:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 534,
+    "pages_attempted": 631,
+    "posts": 4675,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:00:36+08:00",
+      "last_observed_at": "2026-12-17T03:00:36+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#习近平圆满结束出席G20峰会#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "习近平圆满结束出席G20峰会",
+      "topic_id": "23152297408c523ea5584539fce3dc6864bbe9",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:00:26+08:00",
+      "last_observed_at": "2026-12-17T03:17:49+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#外卖员回应雪天别点外卖#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "外卖员回应雪天别点外卖",
+      "topic_id": "2315222c784b3f7a8be93b6628f27c85795705",
+      "unique_posts": 159
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:00:42+08:00",
+      "last_observed_at": "2026-12-17T03:18:52+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#民航局回应充电宝新规#",
+      "rank": 2,
+      "stop": "page_limit",
+      "title": "民航局回应充电宝新规",
+      "topic_id": "2315220a2d9337d6c4f780c34b04d20d31ad59",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:00:41+08:00",
+      "last_observed_at": "2026-12-17T03:00:41+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#两场峰会中国主张如一#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "两场峰会中国主张如一",
+      "topic_id": "231522cef85a9d0e5873244f95a7cf749c2f29",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:00:52+08:00",
+      "last_observed_at": "2026-12-17T03:18:54+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "复联5 滥用死亡",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "复联5 滥用死亡",
+      "topic_id": "23152221e48c3a00d5137335c8a147c96e7ac6",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:00:53+08:00",
+      "last_observed_at": "2026-12-17T03:18:55+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "体坛超话",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "体坛超话",
+      "topic_id": "2315224d842719f4106c95812fcf5be26ad241",
+      "unique_posts": 154
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:00:59+08:00",
+      "last_observed_at": "2026-12-17T03:07:38+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#李雪琴脸没什么变化只有身体瘦了#",
+      "rank": 6,
+      "stop": "consecutive_empty_pages",
+      "title": "李雪琴脸没什么变化只有身体瘦了",
+      "topic_id": "231522e4402c718c932753034e88bd77e5e09e",
+      "unique_posts": 39
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:01:05+08:00",
+      "last_observed_at": "2026-12-17T03:18:57+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#关晓彤被李佳琦的狗震惊了#",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "关晓彤被李佳琦的狗震惊了",
+      "topic_id": "2315224213d5785399e9460a77e528836a2db2",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:07+08:00",
+      "last_observed_at": "2026-12-17T03:07:41+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#复仇者联盟5真是塑料感满满#",
+      "rank": 8,
+      "stop": "consecutive_empty_pages",
+      "title": "复仇者联盟5真是塑料感满满",
+      "topic_id": "2315228992be9f660320b42a7d09d9aaf678a0",
+      "unique_posts": 31
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:12+08:00",
+      "last_observed_at": "2026-12-17T03:05:13+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#甲亢哥弟弟沉迷中式零食吃不停#",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "甲亢哥弟弟沉迷中式零食吃不停",
+      "topic_id": "23152225dcbee15417a546631bd43560db47c2",
+      "unique_posts": 15
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:01:16+08:00",
+      "last_observed_at": "2026-12-17T03:18:57+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#TEC无缘刺激杯决赛#",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "TEC无缘刺激杯决赛",
+      "topic_id": "23152254a20c2377d47dc741d9145e007e6fee",
+      "unique_posts": 168
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:16+08:00",
+      "last_observed_at": "2026-12-17T03:13:56+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "#33svan回应#",
+      "rank": 11,
+      "stop": "consecutive_empty_pages",
+      "title": "33svan回应",
+      "topic_id": "231522f878a8da5a8e9177a5d8694b55c59a0d",
+      "unique_posts": 91
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:01:36+08:00",
+      "last_observed_at": "2026-12-17T03:19:00+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#女子带狗吃自助火锅门店永久关停#",
+      "rank": 12,
+      "stop": "page_limit",
+      "title": "女子带狗吃自助火锅门店永久关停",
+      "topic_id": "231522909369fe36356deac407b206c6468d59",
+      "unique_posts": 184
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:28+08:00",
+      "last_observed_at": "2026-12-17T03:17:58+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#博主晒百万捐款截图实际捐一毛#",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "博主晒百万捐款截图实际捐一毛",
+      "topic_id": "2315224c56541eca8ed915f277199ed2f977c9",
+      "unique_posts": 160
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:31+08:00",
+      "last_observed_at": "2026-12-17T03:01:31+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#RSG积分#",
+      "rank": 14,
+      "stop": "consecutive_empty_pages",
+      "title": "RSG积分",
+      "topic_id": "231522abc4ff7ebc48c5e6ed6a70a9b56ba34c",
+      "unique_posts": 9
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:38+08:00",
+      "last_observed_at": "2026-12-17T03:01:38+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#刺激杯青稚看白小纯#",
+      "rank": 15,
+      "stop": "consecutive_empty_pages",
+      "title": "刺激杯青稚看白小纯",
+      "topic_id": "2315221fddfc7355656bba5f2774d6475cdd41",
+      "unique_posts": 6
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:01:49+08:00",
+      "last_observed_at": "2026-12-17T03:19:03+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#Suk回应TEC无缘刺激杯决赛#",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "Suk回应TEC无缘刺激杯决赛",
+      "topic_id": "2315229d0b745161ff5de09a30deca8853738d",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:47+08:00",
+      "last_observed_at": "2026-12-17T03:13:21+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#李雪琴张月的身形#",
+      "rank": 17,
+      "stop": "consecutive_empty_pages",
+      "title": "李雪琴张月的身形",
+      "topic_id": "2315227e1f54465ae6124ec4a24fc752fb8d49",
+      "unique_posts": 94
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:01:49+08:00",
+      "last_observed_at": "2026-12-17T03:06:40+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#咚咚状态#",
+      "rank": 18,
+      "stop": "consecutive_empty_pages",
+      "title": "咚咚状态",
+      "topic_id": "2315222c9472a6333786b48c355c71d9c1b907",
+      "unique_posts": 23
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:01:54+08:00",
+      "last_observed_at": "2026-12-17T03:19:03+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "纯稚",
+      "rank": 19,
+      "stop": "page_limit",
+      "title": "纯稚",
+      "topic_id": "2315222a1ffa04e45b2a875640324b04f7ec03",
+      "unique_posts": 166
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:02:03+08:00",
+      "last_observed_at": "2026-12-17T03:11:05+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#台独遭当头暴击#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "台独遭当头暴击",
+      "topic_id": "231522aa2a55f53063325763acffd8163efdd7",
+      "unique_posts": 68
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:02:02+08:00",
+      "last_observed_at": "2026-12-17T03:19:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "3纯",
+      "rank": 21,
+      "stop": "page_limit",
+      "title": "3纯",
+      "topic_id": "231522238862571b7168eb6d48a430a4b5783b",
+      "unique_posts": 170
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:02:19+08:00",
+      "last_observed_at": "2026-12-17T03:19:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#手握5部以上爆剧的演员#",
+      "rank": 22,
+      "stop": "page_limit",
+      "title": "手握5部以上爆剧的演员",
+      "topic_id": "231522386b3a3ddca59230c6256c484c891a99",
+      "unique_posts": 167
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:02:11+08:00",
+      "last_observed_at": "2026-12-17T03:08:02+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "章莹颖父母仍在小红书直播带货",
+      "rank": 23,
+      "stop": "consecutive_empty_pages",
+      "title": "章莹颖父母仍在小红书直播带货",
+      "topic_id": "2315228f60efea1904628816ba52b62d926da1",
+      "unique_posts": 34
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:02:18+08:00",
+      "last_observed_at": "2026-12-17T03:09:13+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#白小纯咚咚最后一把连追14分#",
+      "rank": 24,
+      "stop": "consecutive_empty_pages",
+      "title": "白小纯咚咚最后一把连追14分",
+      "topic_id": "2315226ec68daf77f0599aea04cd168dad1e5b",
+      "unique_posts": 45
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:02:40+08:00",
+      "last_observed_at": "2026-12-17T03:19:09+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#看似在控糖实则巨升糖的食物#",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "看似在控糖实则巨升糖的食物",
+      "topic_id": "231522133c2e69e8a6aec0dd8d4b880fe19bcc",
+      "unique_posts": 176
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:02:27+08:00",
+      "last_observed_at": "2026-12-17T03:06:52+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "男子捉奸连捅情夫12刀获刑14年",
+      "rank": 26,
+      "stop": "consecutive_empty_pages",
+      "title": "男子捉奸连捅情夫12刀获刑14年",
+      "topic_id": "2315228ad865a50536ee1ec792772eb68f7da9",
+      "unique_posts": 25
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:02:48+08:00",
+      "last_observed_at": "2026-12-17T03:12:46+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#脂肪肝发展到肝癌只有4步#",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "脂肪肝发展到肝癌只有4步",
+      "topic_id": "231522ca12817695eb08208cbd6a6459cf9cd2",
+      "unique_posts": 86
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:02:42+08:00",
+      "last_observed_at": "2026-12-17T03:10:21+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#曝我家那小子合租季嘉宾#",
+      "rank": 28,
+      "stop": "consecutive_empty_pages",
+      "title": "曝我家那小子合租季嘉宾",
+      "topic_id": "23152258477b6d16c88c45439657785737d117",
+      "unique_posts": 47
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:05+08:00",
+      "last_observed_at": "2026-12-17T03:13:30+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#妻子出轨被捉奸第三者携子上门寻衅#",
+      "rank": 29,
+      "stop": "consecutive_empty_pages",
+      "title": "妻子出轨被捉奸第三者携子上门寻衅",
+      "topic_id": "231522e4236d24dcb84043bbc6a45c2c12a882",
+      "unique_posts": 93
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:06+08:00",
+      "last_observed_at": "2026-12-17T03:10:24+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#关注甘肃会宁地震救援#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "关注甘肃会宁地震救援",
+      "topic_id": "231522bb98f1cba0813e7cfaa834068f98ab6f",
+      "unique_posts": 56
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:15+08:00",
+      "last_observed_at": "2026-12-17T03:05:44+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "TEC粉丝要求33下首发",
+      "rank": 31,
+      "stop": "consecutive_empty_pages",
+      "title": "TEC粉丝要求33下首发",
+      "topic_id": "231522c420efd94ec421a5619274555096b9b3",
+      "unique_posts": 18
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:11+08:00",
+      "last_observed_at": "2026-12-17T03:09:25+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#青稚被夺取淘汰次数最多#",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "青稚被夺取淘汰次数最多",
+      "topic_id": "2315227c5fdc0bebe7980c8cf692c231f30d64",
+      "unique_posts": 40
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:36+08:00",
+      "last_observed_at": "2026-12-17T03:05:47+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#华春莹再度出任外交部新闻发言人#",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "华春莹再度出任外交部新闻发言人",
+      "topic_id": "231522027112ea0907f2280e40860be6b0f725",
+      "unique_posts": 13
+    },
+    {
+      "empty_pages": {
+        "17": "no_new_results",
+        "20": "no_new_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:32+08:00",
+      "last_observed_at": "2026-12-17T03:18:39+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#广东加入全国下雪群聊#",
+      "rank": 34,
+      "stop": "page_limit",
+      "title": "广东加入全国下雪群聊",
+      "topic_id": "231522110fc81ec35b538f8af29255ecfd77fd",
+      "unique_posts": 161
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:38+08:00",
+      "last_observed_at": "2026-12-17T03:03:38+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#向太透露霍启山娜然婚礼有几千人去#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "向太透露霍启山娜然婚礼有几千人去",
+      "topic_id": "2315227dd8bb16809942648a213a0f40838566",
+      "unique_posts": 15
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:03:45+08:00",
+      "last_observed_at": "2026-12-17T03:19:11+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "瑞幸",
+      "rank": 36,
+      "stop": "page_limit",
+      "title": "瑞幸",
+      "topic_id": "2315225fc6544e33238feaed99287363e1a82a",
+      "unique_posts": 161
+    },
+    {
+      "empty_pages": {
+        "15": "no_new_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:45+08:00",
+      "last_observed_at": "2026-12-17T03:19:12+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "体坛",
+      "rank": 37,
+      "stop": "page_limit",
+      "title": "体坛",
+      "topic_id": "23152230455d8805869dd4ab45b10500897d81",
+      "unique_posts": 157
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:03:50+08:00",
+      "last_observed_at": "2026-12-17T03:05:54+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#镜头转到董洁的时候#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "镜头转到董洁的时候",
+      "topic_id": "2315222e8dfe136482942a66285152b35fec7c",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:04:03+08:00",
+      "last_observed_at": "2026-12-17T03:19:14+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#1米63女子花39万断骨增高后坐轮椅#",
+      "rank": 39,
+      "stop": "page_limit",
+      "title": "1米63女子花39万断骨增高后坐轮椅",
+      "topic_id": "231522793a98e2e347c4f67b3fac496e3172ff",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:04:08+08:00",
+      "last_observed_at": "2026-12-17T03:19:15+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "父母用孩子身份证买一等座自己坐",
+      "rank": 40,
+      "stop": "page_limit",
+      "title": "父母用孩子身份证买一等座自己坐",
+      "topic_id": "231522de164d588ea8e532f76937775dcff7d7",
+      "unique_posts": 186
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:14+08:00",
+      "last_observed_at": "2026-12-17T03:04:14+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#高市早苗被35分钟日美会谈泼冷水#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "高市早苗被35分钟日美会谈泼冷水",
+      "topic_id": "231522e862f39900846ae04af52d2183317660",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:04:23+08:00",
+      "last_observed_at": "2026-12-17T03:19:17+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#向太回应没去霍启山娜然婚礼酒会#",
+      "rank": 42,
+      "stop": "page_limit",
+      "title": "向太回应没去霍启山娜然婚礼酒会",
+      "topic_id": "231522fa0deaea82f0721f41dee4457a1373e4",
+      "unique_posts": 187
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:04:26+08:00",
+      "last_observed_at": "2026-12-17T03:19:17+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#王一博已续签乐华独家经纪合约#",
+      "rank": 43,
+      "stop": "page_limit",
+      "title": "王一博已续签乐华独家经纪合约",
+      "topic_id": "2315224c83680aa5edaf0165627f3f12dbacf8",
+      "unique_posts": 176
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-17T03:04:28+08:00",
+      "last_observed_at": "2026-12-17T03:19:20+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "花花直播",
+      "rank": 44,
+      "stop": "page_limit",
+      "title": "花花直播",
+      "topic_id": "2315224177a6f24376c624f9ae27e57a4c5240",
+      "unique_posts": 172
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:29+08:00",
+      "last_observed_at": "2026-12-17T03:06:03+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#花花直播热度攀升#",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "花花直播热度攀升",
+      "topic_id": "23152205949a7ae4ce425eae1f5cff0fb6f81c",
+      "unique_posts": 15
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:44+08:00",
+      "last_observed_at": "2026-12-17T03:06:06+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#45岁前患脂肪肝的人多年后患癌风险更高#",
+      "rank": 46,
+      "stop": "consecutive_empty_pages",
+      "title": "45岁前患脂肪肝的人多年后患癌风险更高",
+      "topic_id": "231522b787349459ad229525ea3b06e91634a4",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:35+08:00",
+      "last_observed_at": "2026-12-17T03:04:35+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#复联5吐槽#",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "复联5吐槽",
+      "topic_id": "23152267af01a5d37fe7cadf865f18c89ff25f",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:48+08:00",
+      "last_observed_at": "2026-12-17T03:14:22+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "DeepSeek心理医生让我崩溃",
+      "rank": 48,
+      "stop": "consecutive_empty_pages",
+      "title": "DeepSeek心理医生让我崩溃",
+      "topic_id": "231522d6fc600f0d68a515278a960a08971ce3",
+      "unique_posts": 104
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:53+08:00",
+      "last_observed_at": "2026-12-17T03:04:53+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#巴基斯坦拥有歼35意味着什么#",
+      "rank": 49,
+      "stop": "consecutive_empty_pages",
+      "title": "巴基斯坦拥有歼35意味着什么",
+      "topic_id": "231522e391a87e86640be94f33b0e7c3589af2",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {
+        "4": "no_new_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-17T03:04:57+08:00",
+      "last_observed_at": "2026-12-17T03:07:27+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#On抽到了Viper#",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "On抽到了Viper",
+      "topic_id": "231522c7dc25c83f40d424826db8fef120e44c",
+      "unique_posts": 30
+    }
+  ],
+  "unresolved_topics": []
+}
