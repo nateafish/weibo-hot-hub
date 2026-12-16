@@ -189,14 +189,24 @@
       "category": "金橙V",
       "engagement": {
         "attitudes_count": 13,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-16T00:04:12+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:04:12+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:44+00:00",
         "raw": {
           "attitudes_count": "13",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -210,15 +220,25 @@
       },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
+        "attitudes_count": 0,
         "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:04:12+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:04:12+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:30+00:00",
         "raw": {
-          "attitudes_count": "赞",
+          "attitudes_count": 0,
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -921,15 +941,39 @@
       "mid": "5375891859308560"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-16T08:04:10+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 9,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:04:10+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:04:10+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:04:10+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:04:10+00:00",
+        "raw": {
+          "attitudes_count": 9,
+          "comments_count": 0,
+          "reposts_count": 1
+        },
+        "reposts_count": 1,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5376595206340996"
@@ -1331,18 +1375,53 @@
       "mid": "5375840030557175"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-16T08:30:47+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话主持人（娱小冰超话） 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 71,
+        "comments_count": 4,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:47+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:47+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:47+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:47+00:00",
+        "raw": {
+          "attitudes_count": 71,
+          "comments_count": 4,
+          "reposts_count": 2
+        },
+        "reposts_count": 2,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5354710827794858"
+      "mid": "5354710827794858",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:47+08:00",
+            "started_at": "2026-12-16T08:30:45+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1389,32 +1468,102 @@
       "mid": "5273432305436066"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-16T08:30:49+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1375,
+        "comments_count": 94,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:49+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:49+00:00",
+        "raw": {
+          "attitudes_count": 1375,
+          "comments_count": 94,
+          "reposts_count": 5
+        },
+        "reposts_count": 5,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375720575468361"
+      "mid": "5375720575468361",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:49+08:00",
+            "started_at": "2026-12-16T08:30:47+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-16T08:30:51+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话创作官（云熠星河超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 2030,
+        "comments_count": 122,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:51+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:51+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:51+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:51+00:00",
+        "raw": {
+          "attitudes_count": 2030,
+          "comments_count": 122,
+          "reposts_count": 11
+        },
+        "reposts_count": 11,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5364497565881387"
+      "mid": "5364497565881387",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:51+08:00",
+            "started_at": "2026-12-16T08:30:49+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1439,18 +1588,53 @@
       "mid": "5375750111757383"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-16T08:30:53+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 68,
+        "comments_count": 13,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:53+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:53+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:53+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:53+00:00",
+        "raw": {
+          "attitudes_count": 68,
+          "comments_count": 13,
+          "reposts_count": 5
+        },
+        "reposts_count": 5,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5376425184207550"
+      "mid": "5376425184207550",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:53+08:00",
+            "started_at": "2026-12-16T08:30:51+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1475,60 +1659,200 @@
       "mid": "5375799138191298"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-16T08:30:55+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 104,
+        "comments_count": 17,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:55+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:55+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:55+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:55+00:00",
+        "raw": {
+          "attitudes_count": 104,
+          "comments_count": 17,
+          "reposts_count": 1
+        },
+        "reposts_count": 1,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375722787177873"
+      "mid": "5375722787177873",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:55+08:00",
+            "started_at": "2026-12-16T08:30:53+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-16T08:30:57+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主 微博原创视频博主 微博搞笑博主  游戏评测团成员 超话粉丝大咖（王者荣耀超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 179,
+        "comments_count": 32,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:57+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:57+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:57+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:57+00:00",
+        "raw": {
+          "attitudes_count": 179,
+          "comments_count": 32,
+          "reposts_count": 24
+        },
+        "reposts_count": 24,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375797657340727"
+      "mid": "5375797657340727",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:57+08:00",
+            "started_at": "2026-12-16T08:30:55+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-16T08:30:59+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电竞博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 52,
+        "comments_count": 24,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:30:59+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:30:59+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:30:59+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:30:59+00:00",
+        "raw": {
+          "attitudes_count": 52,
+          "comments_count": 24,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5376335486911517"
+      "mid": "5376335486911517",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:30:59+08:00",
+            "started_at": "2026-12-16T08:30:57+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-16T08:31:01+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "数码博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 50,
+        "comments_count": 5,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:31:01+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:31:01+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:31:01+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:31:01+00:00",
+        "raw": {
+          "attitudes_count": 50,
+          "comments_count": 5,
+          "reposts_count": 4
+        },
+        "reposts_count": 4,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375333408966710"
+      "mid": "5375333408966710",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:31:01+08:00",
+            "started_at": "2026-12-16T08:30:59+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1575,18 +1899,53 @@
       "mid": "5376344261133925"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-16T08:31:03+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "丽水网www.lsnews.com.cn官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 58,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:31:03+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:31:03+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:31:03+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:31:03+00:00",
+        "raw": {
+          "attitudes_count": 58,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5376350657708965"
+      "mid": "5376350657708965",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:31:03+08:00",
+            "started_at": "2026-12-16T08:31:01+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1620,28 +1979,58 @@
       "engagement": {
         "attitudes_count": 1,
         "comments_count": 3,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:06:13+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:44+00:00",
         "raw": {
           "attitudes_count": "1",
           "comments_count": "3",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5376649735962974"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-16T08:07:28+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 4,
+        "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:07:28+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:07:28+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:07:28+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:07:28+00:00",
+        "raw": {
+          "attitudes_count": 4,
+          "comments_count": 1,
+          "reposts_count": 1
+        },
+        "reposts_count": 1,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5376637090660967"
@@ -1677,11 +2066,17 @@
       "category": "金橙V",
       "engagement": {
         "attitudes_count": 3,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-16T00:06:13+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:44+00:00",
         "raw": {
           "attitudes_count": "3",
-          "comments_count": "评论",
+          "comments_count": 0,
           "reposts_count": "1"
         },
         "reposts_count": 1,
@@ -1700,13 +2095,19 @@
       "engagement": {
         "attitudes_count": 5,
         "comments_count": 4,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:12:37+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:44+00:00",
         "raw": {
           "attitudes_count": "5",
           "comments_count": "4",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -1823,18 +2224,53 @@
       "mid": "5376555895229099"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-16T08:31:05+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 6,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:31:05+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:31:05+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:31:05+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:31:05+00:00",
+        "raw": {
+          "attitudes_count": 6,
+          "comments_count": 0,
+          "reposts_count": 1
+        },
+        "reposts_count": 1,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5375936021398249"
+      "mid": "5375936021398249",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:31:05+08:00",
+            "started_at": "2026-12-16T08:31:03+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1912,13 +2348,19 @@
       "engagement": {
         "attitudes_count": 11,
         "comments_count": 2,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:08:40+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:46+00:00",
         "raw": {
           "attitudes_count": "11",
           "comments_count": "2",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -1933,14 +2375,24 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 3,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-16T00:14:40+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:14:40+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:14+00:00",
         "raw": {
           "attitudes_count": "3",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -1956,13 +2408,19 @@
       "engagement": {
         "attitudes_count": 3,
         "comments_count": 1,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:09:49+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:46+00:00",
         "raw": {
           "attitudes_count": "3",
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -2109,11 +2567,17 @@
       "category": "金橙V",
       "engagement": {
         "attitudes_count": 4,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-16T00:12:37+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:48+00:00",
         "raw": {
           "attitudes_count": "4",
-          "comments_count": "评论",
+          "comments_count": 0,
           "reposts_count": "1"
         },
         "reposts_count": 1,
@@ -2197,14 +2661,24 @@
       "category": "金橙V",
       "engagement": {
         "attitudes_count": 7,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-16T00:06:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:06:13+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:48+00:00",
         "raw": {
           "attitudes_count": "7",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -2285,14 +2759,24 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 3,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-16T00:14:12+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:14:12+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:48+00:00",
         "raw": {
           "attitudes_count": "3",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -2506,33 +2990,74 @@
       "engagement": {
         "attitudes_count": 10,
         "comments_count": 3,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:08:40+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-16T00:08:50+00:00",
         "raw": {
           "attitudes_count": "10",
           "comments_count": "3",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5376619445223560"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-16T08:31:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "综艺博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1257,
+        "comments_count": 89,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-16T00:31:07+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-16T00:31:07+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-16T00:31:07+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-16T00:31:07+00:00",
+        "raw": {
+          "attitudes_count": 1257,
+          "comments_count": 89,
+          "reposts_count": 11
+        },
+        "reposts_count": 11,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5376319865228308"
+      "mid": "5376319865228308",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-16T08:31:07+08:00",
+            "started_at": "2026-12-16T08:31:05+08:00"
+          }
+        }
+      }
     }
   ],
   "reported_count": 120,
-  "resolved_count": 106
+  "resolved_count": 119
 }
