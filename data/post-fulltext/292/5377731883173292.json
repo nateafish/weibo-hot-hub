@@ -1,0 +1,13 @@
+{
+  "body": "「Gemini Helium 发布：少用四成输出 token，把高频任务成本打下来」\n谷歌刚发布了新模型 Gemini Helium，定位很明确：面向高频、多步骤、对延迟和成本敏感的日常与工程任务。此前谷歌在 11 月刚推过 Gemini Hydrogen 和 Neon，这次 Helium 的核心卖点在于“更省、更快、更稳”。官方公布的数据里，最直观的是输出效率：在保持高智力水平的前提下，它比 Gemini Hydrogen 少用超过 40% 的输出 token，实时编程场景下的成本最多能降 30%。定价方面，API 为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，支持 100 万 token 的上下文窗口。\n从官方放出的几个演示和基准测试看，Helium 的提速降本不是只停留在纸面参数上。在游戏生成平台 Google Playground 里，单条提示词生成三座 3D 空岛竞技场，Helium 比 Hydrogen 少花了 36.1% 的总时间，输入 token 少了 56.7%。在考验视觉决策的 3D 华容道测试 Parking Bench 中，它完全依赖实时俯视图快照完成五道关卡，速度提升 15.9%，总 token 消耗降低 30.2%。另外在第三方综合指标上，官方称它是目前速度第二快的模型，能用竞争对手大型模型大约一半的中位成本（每任务 1.25 美元对 2.42 美元）达到相近表现。\n落地场景上，谷歌这次把 Helium 直接塞进了整条产品线。除了 Gemini API、Google AI Studio 和面向开发者的 Google Antigravity，普通用户在 Gemini App 里也能用到（免费账号通过自动路由调用）。Google AI Pro 和 Ultra 订阅者还能在搜索的 AI Mode 以及 Docs、Sheets、Slides 和 Apps Script 等 Workspace 组件里体验到。比较有意思的是机器人方向：配合 Antigravity 的 Robotics & Hardware Engineering 插件，Helium 在实时机械臂抓取控制任务上比上一代方案快了 55%，token 消耗少了 58%，还能把视觉标定和逆运动学流程打包成可离线运行的 Python 脚本。而在代码仓库分析这类工程任务里，Antigravity 支持通过 `/swarm` 并行拉起四个 Helium 子智能体同时梳理工作流，再汇总生成带引用的交接文档。\n不过从社区的讨论来看，开发者社区对谷歌的产品线命名颇有微词。短短一两个月里接连冒出 Argon、Hydrogen、Neon、Titanium、Helium 等一系列元素周期表命名，不少人吐槽已经记不清哪个模型对应哪一档能力，甚至开玩笑说以后要靠专门的路由模型去决定把提示词发给谁。另外也有开发者指出，每百万输出 token 7.50 美元的价格放在“轻量高效档”里其实不算便宜，和 Anthropic Haiku 这类主打极致低价的模型相比仍有差距。\n整体看，Gemini Helium 解决的不是“能不能做出更强推理”的问题，而是智能体工作流跑起来之后，长上下文、多轮工具调用和高并发子任务带来的账单与延迟压力。如果你正在搭建需要频繁调用子智能体、处理大量文档交叉核对或自动化编程的流程，它是一个值得优先测一下的选项；但如果是纯粹追求单价最低的简单分类或轻量文本任务，还是得先算好 token 账。\nblog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5377731883173292",
+  "observed_at": "2026-12-19T09:04:11.461477+08:00",
+  "saved_at": "2026-12-19T09:36:33+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/19/09",
+  "source_raw_path": "2026-12-19/09/pc-reference/090411-461477-4c14db54.json.gz",
+  "source_raw_run_id": "82f93b9882894078967abeec46e9b1b4",
+  "url": "https://m.weibo.cn/detail/5377731883173292",
+  "via": "archive_reuse"
+}

@@ -1,0 +1,13 @@
+{
+  "body": "Google 发布 Gemini Helium 接替 Hydrogen：API 价格不变、分数更高、Token 更省，Gemini App 免费用户也能用到\nGoogle 12 月 18 日发布 Gemini Helium，接替一个多月前的 Gemini 4 Hydrogen，定位还是 Gemini 家族里便宜、快、适合大批量调用的那一档。Google 发布时拿来比的是 Claude Sonnet 5.5 和 GPT-6.1 Terra。\n自家分工照旧是“大模型规划、小模型干活”：Neon 或 Carbon 负责拆任务、定方案，Helium 负责改代码、跑测试，或者当并行的子 agent 去查资料、翻文件。只做分类、路由这类简单高频活的，Google 建议继续用 3.5 Flash-Lite。\n【多少钱、谁能用】\nAPI 每百万 Token 输入 1.5 美元、输出 7.5 美元，和 Hydrogen 一样；批量和 Flex 档半价，缓存命中的输入 0.075 美元，免费层也能调。对手的价格：Sonnet 5.5 是 2 / 10 美元，Terra 是 1 / 5 美元。\n单价没变，实际花费会降。Google 说 Helium 用默认档就能拿到 Hydrogen 最高档的分数，输出 Token 少 40% 以上；在 Google 内部的编程测试里，medium 档的预估成本低 20% 到 30%。\nGemini App 里，模型列表上的 Hydrogen 已经换成 Helium。免费用户不能手选，自动模式会在 Helium 和一款轻量模型之间分配，Tasks 用的是 Helium；Plus、Pro、Ultra 可以手选。本周一上线的新版 Gemini agent，默认模型也换成了 Helium。Google 搜索的 AI Mode 只给 Pro 和 Ultra 订阅用户。\n开发者今天就能在 Gemini API 和 AI Studio 里用。Antigravity 的桌面 App、命令行和 IDE 插件对所有用户开放，Orchestrator 可以让 Neon 或 Carbon 规划、Helium 执行。企业通过 Gemini for business 的 API 使用。\n【强在哪】\nGoogle 跑分表里，Artificial Analysis 综合指数 v5.1 上 Helium 最高档 55 分，Hydrogen 50，Sonnet 5.5 52，Terra 47。表里 11 项评测 Helium 拿了 10 项第一，只有命令行任务 Terminal-Bench 4.1 输给 Sonnet 5.5（60.0% 对 63.9%）。\n进步最大的是超长材料。GraphWalks 测的是在 25.6 万到 100 万 Token 的内容里顺着线索来回查找，Helium 86.8%，Hydrogen 只有 58.5%，Sonnet 5.5 是 77.9%。把几百页的合同或一整个代码仓库丢进去、要它前后对照着找东西，Helium 比 Hydrogen 强了一大截。\n能在第三方网站核对的一项：Zapier 的办公自动化测试 AutomationBench v1.5，Helium 最高档 52%，排第三，前两名是 Neon 的两档；GPT-6.3 Astra、Claude Fable 5.2 都是 45%。Helium 每个任务花 0.83 美元，Neon 最高档要 2.15 美元。\n改代码也更守规矩。Google 内部评测里，跟 Hydrogen 比，Helium 做没被要求的操作少了一半以上，编造的说法少了近一半，重复读同一个文件少 54%，开发者撤销或回滚它改动的次数少 40%。遇到网页、文件里藏的恶意指令（提示词注入），Gray Swan 测试中攻击成功率 1.3%，Hydrogen 是 3.7%。\nAPI 还加回了 minimal 档，几乎不思考、延迟最低，方便把原来跑在 Flash 上的高频小任务迁过来。\n来源：\nGoogle 官方博客《Introducing Gemini Helium》（Koray Kavukcuoglu，2026-12-18）\nO\n网页链接\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5377643631345851",
+  "observed_at": "2026-12-19T09:04:11.461477+08:00",
+  "saved_at": "2026-12-19T09:36:33+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/19/09",
+  "source_raw_path": "2026-12-19/09/pc-reference/090411-461477-4c14db54.json.gz",
+  "source_raw_run_id": "82f93b9882894078967abeec46e9b1b4",
+  "url": "https://m.weibo.cn/detail/5377643631345851",
+  "via": "archive_reuse"
+}
