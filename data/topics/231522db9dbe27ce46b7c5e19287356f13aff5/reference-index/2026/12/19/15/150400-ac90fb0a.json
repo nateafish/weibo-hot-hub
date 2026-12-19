@@ -731,15 +731,41 @@
       "mid": "5377786856606311"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-19T15:10:49+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "iBeta尝鲜派创始人、Pasty 水印相机作者、无派科技 CEO",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 4918,
+        "comments_count": 489,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-19T07:10:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-19T07:10:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-19T07:10:49+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-19T07:10:49+00:00",
+        "raw": {
+          "attitudes_count": 4918,
+          "comments_count": 489,
+          "reposts_count": 1683
+        },
+        "reposts_count": 1683,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5377782878046814"
@@ -1142,5 +1168,5 @@
     }
   ],
   "reported_count": 52,
-  "resolved_count": 51
+  "resolved_count": 52
 }
