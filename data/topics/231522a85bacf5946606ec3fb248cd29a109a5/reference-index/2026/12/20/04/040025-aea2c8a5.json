@@ -225,18 +225,53 @@
       "mid": "5375584471351634"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-20T04:30:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "解放军新闻传播中心网络部",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 11,
+        "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-19T20:30:17+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-19T20:30:17+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-19T20:30:17+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-19T20:30:17+00:00",
+        "raw": {
+          "attitudes_count": 11,
+          "comments_count": 1,
+          "reposts_count": 5
+        },
+        "reposts_count": 5,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5376668510454297"
+      "mid": "5376668510454297",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-20T04:30:17+08:00",
+            "started_at": "2026-12-20T04:30:15+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -554,15 +589,29 @@
       },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
+        "attitudes_count": 0,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-19T20:31:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-19T20:31:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-19T20:31:49+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-19T20:00:34+00:00",
         "raw": {
-          "attitudes_count": "赞",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "attitudes_count": 0,
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -614,5 +663,5 @@
     }
   ],
   "reported_count": 28,
-  "resolved_count": 27
+  "resolved_count": 28
 }
