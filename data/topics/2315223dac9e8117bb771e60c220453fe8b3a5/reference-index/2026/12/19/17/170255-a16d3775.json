@@ -49,15 +49,41 @@
       "mid": "5377826167456994"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-19T17:09:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新浪新闻",
+        "verified_type": 3,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 95,
+        "comments_count": 4,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-19T09:09:17+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-19T09:09:17+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-19T09:09:17+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-19T09:09:17+00:00",
+        "raw": {
+          "attitudes_count": 95,
+          "comments_count": 4,
+          "reposts_count": 39
+        },
+        "reposts_count": 39,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5377852520271168"
@@ -196,5 +222,5 @@
     }
   ],
   "reported_count": 9,
-  "resolved_count": 8
+  "resolved_count": 9
 }
