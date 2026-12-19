@@ -1,0 +1,13 @@
+{
+  "body": "Google DeepMind 刚发布了新模型 Gemini Helium（Gemini 4 Hydrogen 继任者）：AA 综合智能指数追平 Claude Opus 5.5，但单任务成本只有后者的约三分之一。\n- 综合分全档位跃升，性价比突出：在 Intelligence Index v5.1 中，Helium（xhigh）拿下 55 分，领先前代 Hydrogen（xhigh，50 分）5 分、领先 GPT-6.2 Sol（max，54 分）1 分，追平 Claude Opus 5.5（max，55 分）；单任务成本 $3.80，仅为 Opus 5.5（$11.99）的约 32%（不过 GPT-6.2 Sol 成本更低，为 $1.14）。默认 high 档拿下 50 分、成本 $2.28，直接追平前代 xhigh 且省了约 37%（$3.61）；medium（40 分 / $0.91）和 low（25 分 / $0.21）同样比前代同档高 3–4 分，Token 单价和输出量保持不变（xhigh 单任务约 166K vs 169K）。\n- Agent 办公与排版视觉拿第一：在 Agent 知识工作评测 AA-Briefcase 中，Helium（xhigh）得分 1753 Elo，领先前代 190 分（1563），与 GPT-6.3 Astra（max，1751）持平，略低于 Claude Opus 5.5（max，1789）。其中衡量 PDF 报告、PPT 等交付物视觉质量的 Presentation 项拿下 1884 Elo，登顶全行业第一，领先 GPT-6.3 Astra（1802）82 分、领先 Gemini 4 Neon（1764）120 分；即便降到 high（1827）或 medium（1750）档位，呈现质量依然保持在第一梯队。\n- 终端与科研 Agent 能力提升最大：相比前代，Helium（xhigh）在 Terminal-Bench 4.1 提升 7 个百分点至 62%（领先 Opus 5.5 的 59%，落后于 Kimi K3.1 Pro 的 68%），在 Terminal-Bench-Science 提升 9 个百分点至 59%（追平 Opus 5.5，落后于 GPT-6.3 Astra 的 83%）。\n- 幻觉率有所回退，但仍远低于主流竞品：前代 Gemini 4 系列以极低幻觉率著称（Hydrogen 8%、Carbon 11%、Neon 14%），而 Helium（xhigh）在 AA-Omniscience 上的幻觉率翻倍至 18%，换来 6 个百分点的准确率提升（56% vs 50%），且低档位进一步升至 30%（low）和 59%（minimal）。不过 xhigh 档的 18% 仍大幅优于 Claude Opus 5.5（50%）、GPT-6.2 Sol（55%）和 GPT-6.3 Astra（64%）。\n模型核心参数与开放信息（6 张评测详情见配图，含 v5.1 全部 9 项子测试明细）：\n- 上下文窗口：1M tokens\n- 多模态输入：支持文本、图像、视频与语音输入，文本输出\n- 推理档位：5 档（minimal / low / medium / high / xhigh），默认 high，新增超低档 minimal（21 分 / $0.15）\n- API 定价：输入 $1.50 / 百万 tokens，输出 $7.50 / 百万 tokens（与前代持平），缓存输入享 95% 折扣（$0.075）\n- 开放渠道：即日起上线 Gemini API、Google AI Studio 和 Google Antigravity，并陆续向 Gemini App 全体用户及 Search AI Mode（Google AI Pro / Ultra 订阅用户）推送\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5377771746625608",
+  "observed_at": "2026-12-19T10:04:08.337689+08:00",
+  "saved_at": "2026-12-19T10:34:43+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/19/10",
+  "source_raw_path": "2026-12-19/10/pc-reference/100408-337689-5f32907d.json.gz",
+  "source_raw_run_id": "2fd3af54aeb743778b7237a42a136e4e",
+  "url": "https://m.weibo.cn/detail/5377771746625608",
+  "via": "archive_reuse"
+}
