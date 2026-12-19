@@ -1,0 +1,998 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 557,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 10,
+    "pages_per_topic_min": 1,
+    "posts": 4511,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-19T23:00:00+08:00",
+  "collector": {
+    "batch_id": "d507f44438584d11959e667dad27a95d",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 866,
+    "eligible_mids": 39,
+    "expanded_observations": 1,
+    "requests": 1,
+    "reused_observations": {
+      "archive_reuse": 19,
+      "pc_reference_raw": 24
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1204.6,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 4511,
+        "zero": 2020
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 4511,
+        "zero": 2676
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 4511,
+        "zero": 3751
+      },
+      "views_count": {
+        "null": 4511,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 4511
+  },
+  "finished_at": "2026-12-19T23:20:07+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 183,
+    "reused": 57
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-19T23:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 557,
+    "pages_attempted": 670,
+    "posts": 4511,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:00:24+08:00",
+      "last_observed_at": "2026-12-19T23:10:38+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#习近平再次同这些领导人握手交流#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "习近平再次同这些领导人握手交流",
+      "topic_id": "2315225c2b22b30ce9a232fde87ea7288814bf",
+      "unique_posts": 60
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results",
+        "11": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:00:25+08:00",
+      "last_observed_at": "2026-12-19T23:19:37+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#青稚单挑王晋级#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "青稚单挑王晋级",
+      "topic_id": "231522c4a19b3c6930856f149c0c20618eabe5",
+      "unique_posts": 101
+    },
+    {
+      "empty_pages": {
+        "15": "no_new_results",
+        "16": "no_new_results",
+        "5": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:00:34+08:00",
+      "last_observed_at": "2026-12-19T23:19:37+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#兰香如故一晚拿了8个奖#",
+      "rank": 2,
+      "stop": "page_limit",
+      "title": "兰香如故一晚拿了8个奖",
+      "topic_id": "23152220e04014081cdba841c967d4a6d38ba3",
+      "unique_posts": 102
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:00:51+08:00",
+      "last_observed_at": "2026-12-19T23:04:50+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#中央农村工作会议三大信号#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "中央农村工作会议三大信号",
+      "topic_id": "2315225fb8474f0058cafe7bd9ced5f7c91520",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:00:44+08:00",
+      "last_observed_at": "2026-12-19T23:19:40+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "奶奶床上铺了32层床单",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "奶奶床上铺了32层床单",
+      "topic_id": "231522fcdddbecc5e27f7a11633c9a73ab84a0",
+      "unique_posts": 171
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:01:01+08:00",
+      "last_observed_at": "2026-12-19T23:18:40+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#笔记本电脑价格涨疯了商家愁死了#",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "笔记本电脑价格涨疯了商家愁死了",
+      "topic_id": "2315221a238d357373a4065f095f9287f5eeb7",
+      "unique_posts": 132
+    },
+    {
+      "empty_pages": {
+        "16": "no_more_results",
+        "17": "no_more_results",
+        "18": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:00:58+08:00",
+      "last_observed_at": "2026-12-19T23:17:04+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 18,
+      "query": "#玛莎拉蒂跌破35万元#",
+      "rank": 6,
+      "stop": "consecutive_empty_pages",
+      "title": "玛莎拉蒂跌破35万元",
+      "topic_id": "23152226cf70723184973fa01ae5f766326b6b",
+      "unique_posts": 117
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:12+08:00",
+      "last_observed_at": "2026-12-19T23:19:42+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "骄阳似我",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "骄阳似我",
+      "topic_id": "231522da0241c53ed63df491d2dff5fe9097f9",
+      "unique_posts": 141
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:01:10+08:00",
+      "last_observed_at": "2026-12-19T23:08:42+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#男子坠亡与赛格商场经营行为无关#",
+      "rank": 8,
+      "stop": "consecutive_empty_pages",
+      "title": "男子坠亡与赛格商场经营行为无关",
+      "topic_id": "231522b37afaf764b683163ee0e18296a924e7",
+      "unique_posts": 44
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "7": "no_new_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:01:22+08:00",
+      "last_observed_at": "2026-12-19T23:09:49+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 9,
+      "query": "#1999年12月20日0时0分0秒#",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "1999年12月20日0时0分0秒",
+      "topic_id": "231522fa732cad16c323a828593e81571540bc",
+      "unique_posts": 44
+    },
+    {
+      "empty_pages": {
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:01:27+08:00",
+      "last_observed_at": "2026-12-19T23:19:44+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "单挑王",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "单挑王",
+      "topic_id": "231522ce41bc549ab4296b181800d1853936c9",
+      "unique_posts": 134
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:28+08:00",
+      "last_observed_at": "2026-12-19T23:19:45+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "唐艺昕瘦成这样了礼服还勒",
+      "rank": 11,
+      "stop": "page_limit",
+      "title": "唐艺昕瘦成这样了礼服还勒",
+      "topic_id": "231522727167a29012a611e94517fb7d9a521f",
+      "unique_posts": 114
+    },
+    {
+      "empty_pages": {
+        "16": "no_new_results",
+        "17": "no_more_results",
+        "18": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:01:42+08:00",
+      "last_observed_at": "2026-12-19T23:17:10+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 18,
+      "query": "#特朗普说不卖给中国芯片相当荒唐#",
+      "rank": 12,
+      "stop": "consecutive_empty_pages",
+      "title": "特朗普说不卖给中国芯片相当荒唐",
+      "topic_id": "231522cfcf05602934fcee06a6f047ea288a58",
+      "unique_posts": 134
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:33+08:00",
+      "last_observed_at": "2026-12-19T23:19:47+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "蔚来et5t",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "蔚来et5t",
+      "topic_id": "231522353a89c0821a5f1e21c858437545fd9c",
+      "unique_posts": 154
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:01:41+08:00",
+      "last_observed_at": "2026-12-19T23:19:48+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "青稚直播",
+      "rank": 14,
+      "stop": "page_limit",
+      "title": "青稚直播",
+      "topic_id": "23152280c40176027e49f512f2f86ef8ee1d3c",
+      "unique_posts": 137
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:48+08:00",
+      "last_observed_at": "2026-12-19T23:19:49+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#白小纯下去吧不打了#",
+      "rank": 15,
+      "stop": "page_limit",
+      "title": "白小纯下去吧不打了",
+      "topic_id": "23152268eadab66f3470bce6635cfca39cb2dd",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:49+08:00",
+      "last_observed_at": "2026-12-19T23:19:51+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "王楚然丞磊否认恋情",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "王楚然丞磊否认恋情",
+      "topic_id": "231522e857ef193866a633838ee2b520596459",
+      "unique_posts": 165
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:55+08:00",
+      "last_observed_at": "2026-12-19T23:19:53+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#腾讯年度剧集给了兰香如故#",
+      "rank": 17,
+      "stop": "page_limit",
+      "title": "腾讯年度剧集给了兰香如故",
+      "topic_id": "231522b98ef94498acfc3356b11719e00c593e",
+      "unique_posts": 168
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:01:59+08:00",
+      "last_observed_at": "2026-12-19T23:19:54+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#孩子偷拿12700元买手机家长退费遭拒#",
+      "rank": 18,
+      "stop": "page_limit",
+      "title": "孩子偷拿12700元买手机家长退费遭拒",
+      "topic_id": "2315225441729321ed3e6dc97651129a8269ad",
+      "unique_posts": 178
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:07+08:00",
+      "last_observed_at": "2026-12-19T23:02:07+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "监控AI思考只剩3到12个月",
+      "rank": 19,
+      "stop": "consecutive_empty_pages",
+      "title": "监控AI思考只剩3到12个月",
+      "topic_id": "231522ccb6d63310c7cf3e5c8e16555d04a654",
+      "unique_posts": 9
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:02+08:00",
+      "last_observed_at": "2026-12-19T23:02:02+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#特朗普说和中国交好是好事#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "特朗普说和中国交好是好事",
+      "topic_id": "231522ee84647a43132316da53244dbc198956",
+      "unique_posts": 6
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:31+08:00",
+      "last_observed_at": "2026-12-19T23:06:31+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#甜品店借国家公祭日营销被罚#",
+      "rank": 21,
+      "stop": "consecutive_empty_pages",
+      "title": "甜品店借国家公祭日营销被罚",
+      "topic_id": "2315222355f72326cdcf2aa0cece659f487026",
+      "unique_posts": 28
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:27+08:00",
+      "last_observed_at": "2026-12-19T23:16:44+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#ET5T引领旅行车黄金时代#",
+      "rank": 22,
+      "stop": "consecutive_empty_pages",
+      "title": "ET5T引领旅行车黄金时代",
+      "topic_id": "231522203ef94ef1c80066b063a6ff395e0006",
+      "unique_posts": 124
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results",
+        "13": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:32+08:00",
+      "last_observed_at": "2026-12-19T23:19:56+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#宋亚轩刘耀文又去滑雪了#",
+      "rank": 23,
+      "stop": "page_limit",
+      "title": "宋亚轩刘耀文又去滑雪了",
+      "topic_id": "2315221e8880179a616c693ee7e54dc9e441f0",
+      "unique_posts": 150
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:43+08:00",
+      "last_observed_at": "2026-12-19T23:13:49+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "40.9%员工自费买AI工具",
+      "rank": 24,
+      "stop": "consecutive_empty_pages",
+      "title": "40.9%员工自费买AI工具",
+      "topic_id": "23152265bac154b7d44f7f3a2d02eaf9fec6ce",
+      "unique_posts": 92
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:42+08:00",
+      "last_observed_at": "2026-12-19T23:13:49+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#广东人已冷成广冻人#",
+      "rank": 25,
+      "stop": "consecutive_empty_pages",
+      "title": "广东人已冷成广冻人",
+      "topic_id": "2315228c4165cdcd876517d792745575b94953",
+      "unique_posts": 73
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:57+08:00",
+      "last_observed_at": "2026-12-19T23:13:01+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#霍启山娜然婚后首次现身#",
+      "rank": 26,
+      "stop": "consecutive_empty_pages",
+      "title": "霍启山娜然婚后首次现身",
+      "topic_id": "231522b8e824b26ab24f535f2672541d57f449",
+      "unique_posts": 80
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:54+08:00",
+      "last_observed_at": "2026-12-19T23:11:11+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "男朋友说一上来就索取很反感",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "男朋友说一上来就索取很反感",
+      "topic_id": "2315222403b1c333576050b2274b8e719d15d3",
+      "unique_posts": 60
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:02:59+08:00",
+      "last_observed_at": "2026-12-19T23:09:08+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#许飞的香水是青稚白小纯买的#",
+      "rank": 28,
+      "stop": "consecutive_empty_pages",
+      "title": "许飞的香水是青稚白小纯买的",
+      "topic_id": "23152261a8f987e40646eeac296f9adcebf34b",
+      "unique_posts": 45
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:06+08:00",
+      "last_observed_at": "2026-12-19T23:06:42+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#王俊凯给董子健的生日祝福#",
+      "rank": 29,
+      "stop": "consecutive_empty_pages",
+      "title": "王俊凯给董子健的生日祝福",
+      "topic_id": "23152281961d7a2a508c1d663cc86ed821dc9a",
+      "unique_posts": 24
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:14+08:00",
+      "last_observed_at": "2026-12-19T23:14:41+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "#王菲几乎零宣发拿下年度卓越歌手#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "王菲几乎零宣发拿下年度卓越歌手",
+      "topic_id": "23152286155fe88ff70abe595feaae263f4594",
+      "unique_posts": 92
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:10+08:00",
+      "last_observed_at": "2026-12-19T23:03:10+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#蔡磊形容身体像在受水刑#",
+      "rank": 31,
+      "stop": "consecutive_empty_pages",
+      "title": "蔡磊形容身体像在受水刑",
+      "topic_id": "231522a4cf8430eede95bad9bdfbacced3751f",
+      "unique_posts": 11
+    },
+    {
+      "empty_pages": {
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "7": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:28+08:00",
+      "last_observed_at": "2026-12-19T23:17:55+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 19,
+      "query": "#蔚来全新ET5T比SUV还能装#",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "蔚来全新ET5T比SUV还能装",
+      "topic_id": "231522ff6b796efbd95fd737625b0b6b01d9f9",
+      "unique_posts": 133
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:25+08:00",
+      "last_observed_at": "2026-12-19T23:05:34+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "中国博主伦敦遭种族歧视辱骂",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "中国博主伦敦遭种族歧视辱骂",
+      "topic_id": "231522ccbceb4a28de2bafaca86655309c968a",
+      "unique_posts": 20
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:33+08:00",
+      "last_observed_at": "2026-12-19T23:05:36+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#刺激杯单挑王16进8#",
+      "rank": 34,
+      "stop": "consecutive_empty_pages",
+      "title": "刺激杯单挑王16进8",
+      "topic_id": "2315225620eb827c0ce09b0f04fd4f114f498f",
+      "unique_posts": 11
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:33+08:00",
+      "last_observed_at": "2026-12-19T23:13:07+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#陈钰琪怀孕风波后首次活动状态#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "陈钰琪怀孕风波后首次活动状态",
+      "topic_id": "231522fa5cf3a7c7c0ac2a7db6a49e988b1b3a",
+      "unique_posts": 80
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:41+08:00",
+      "last_observed_at": "2026-12-19T23:13:57+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#腾讯今年四部赚钱大剧#",
+      "rank": 36,
+      "stop": "consecutive_empty_pages",
+      "title": "腾讯今年四部赚钱大剧",
+      "topic_id": "2315220cd1862b413913174bfcef23a972128d",
+      "unique_posts": 84
+    },
+    {
+      "empty_pages": {
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:41+08:00",
+      "last_observed_at": "2026-12-19T23:19:57+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "吴青峰怎么了",
+      "rank": 37,
+      "stop": "page_limit",
+      "title": "吴青峰怎么了",
+      "topic_id": "23152264fd14991f61446416d1a2cee56dadc5",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:03:51+08:00",
+      "last_observed_at": "2026-12-19T23:03:51+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "资助4年恩人竟是同学父亲",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "资助4年恩人竟是同学父亲",
+      "topic_id": "23152226c185c59761d5014b0d7e2709bc510d",
+      "unique_posts": 14
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:03:58+08:00",
+      "last_observed_at": "2026-12-19T23:19:58+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#新聊斋陆判睁眼太聊斋了#",
+      "rank": 39,
+      "stop": "page_limit",
+      "title": "新聊斋陆判睁眼太聊斋了",
+      "topic_id": "23152273a85a8b4ae5532e07b2e993739636fc",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:05+08:00",
+      "last_observed_at": "2026-12-19T23:04:05+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#广东人骑2小时摩托就为追一场雪#",
+      "rank": 40,
+      "stop": "consecutive_empty_pages",
+      "title": "广东人骑2小时摩托就为追一场雪",
+      "topic_id": "231522f39e347b978260d7e7f91656e7db5e38",
+      "unique_posts": 5
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:09+08:00",
+      "last_observed_at": "2026-12-19T23:07:00+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#90后金融从业者改行做捏捏月入百万#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "90后金融从业者改行做捏捏月入百万",
+      "topic_id": "231522484e77ffb843626d27443c8dae6cba75",
+      "unique_posts": 23
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:09+08:00",
+      "last_observed_at": "2026-12-19T23:05:47+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#朱志鑫梓渝肖战星光人物TOP3#",
+      "rank": 42,
+      "stop": "consecutive_empty_pages",
+      "title": "朱志鑫梓渝肖战星光人物TOP3",
+      "topic_id": "231522475506de9b8d10ff83bae179dcda9a05",
+      "unique_posts": 20
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:21+08:00",
+      "last_observed_at": "2026-12-19T23:12:19+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "#近六年腾讯年度剧集#",
+      "rank": 43,
+      "stop": "consecutive_empty_pages",
+      "title": "近六年腾讯年度剧集",
+      "topic_id": "2315220f3b22d4bbdbcd6cd9b9ee5c34893368",
+      "unique_posts": 68
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:17+08:00",
+      "last_observed_at": "2026-12-19T23:11:24+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#PEL刺激杯单挑王8强#",
+      "rank": 44,
+      "stop": "consecutive_empty_pages",
+      "title": "PEL刺激杯单挑王8强",
+      "topic_id": "2315221da696248fb3f2d3c032194e08769d68",
+      "unique_posts": 64
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:25+08:00",
+      "last_observed_at": "2026-12-19T23:14:06+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "两个6寸披萨只有12寸一半",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "两个6寸披萨只有12寸一半",
+      "topic_id": "2315223644a26c1fdbb59367d5ad4ccb00f1e4",
+      "unique_posts": 88
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:04:27+08:00",
+      "last_observed_at": "2026-12-19T23:20:00+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "刘宪华发微博全是拼音",
+      "rank": 46,
+      "stop": "page_limit",
+      "title": "刘宪华发微博全是拼音",
+      "topic_id": "231522614c0a2e6f6f9c016a7881793787c547",
+      "unique_posts": 170
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:34+08:00",
+      "last_observed_at": "2026-12-19T23:12:25+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "上海女生说有房月生活费3000够",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "上海女生说有房月生活费3000够",
+      "topic_id": "23152214635cde08de2dd4d70f1d45292bf892",
+      "unique_posts": 79
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-19T23:04:38+08:00",
+      "last_observed_at": "2026-12-19T23:20:01+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "原来男女肠道有很多信息差",
+      "rank": 48,
+      "stop": "page_limit",
+      "title": "原来男女肠道有很多信息差",
+      "topic_id": "23152208b38a6e7646f54b093da176c32f9b06",
+      "unique_posts": 184
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:44+08:00",
+      "last_observed_at": "2026-12-19T23:09:35+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#特朗普涉华最新表态#",
+      "rank": 49,
+      "stop": "consecutive_empty_pages",
+      "title": "特朗普涉华最新表态",
+      "topic_id": "231522d6ea279baef8f19b2a4bd2c01d80e486",
+      "unique_posts": 48
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-19T23:04:42+08:00",
+      "last_observed_at": "2026-12-19T23:05:58+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#李勒优忙活一上午没饭吃#",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "李勒优忙活一上午没饭吃",
+      "topic_id": "2315228acc516a50be995205006bd6dade4153",
+      "unique_posts": 13
+    }
+  ],
+  "unresolved_topics": []
+}
