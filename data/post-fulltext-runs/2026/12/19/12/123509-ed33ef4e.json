@@ -1,0 +1,86 @@
+{
+  "already_available": 58,
+  "archive_candidates_deferred": 33774,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_and_search": 4,
+    "citation_only": 6,
+    "search_only": 50
+  },
+  "candidate_memberships": 1714,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 54,
+      "native_reposts": 1,
+      "records": 54,
+      "with_followers": 54
+    },
+    "reference_maintenance": {
+      "accounts": 135,
+      "native_reposts": 0,
+      "records": 135,
+      "with_followers": 135
+    }
+  },
+  "elapsed_seconds": 144.3,
+  "fetched": 54,
+  "finished_at": "2026-12-19T12:37:33+08:00",
+  "hour": "2026/12/19/12",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 1024,
+  "missing_attempts": [
+    {
+      "mid": "5377793158549680",
+      "observed_at": "2026-12-19T12:35:34+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5377795066692702",
+      "observed_at": "2026-12-19T12:35:36+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5377795710518932",
+      "observed_at": "2026-12-19T12:35:38+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5377798334056669",
+      "observed_at": "2026-12-19T12:35:40+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5377803774067219",
+      "observed_at": "2026-12-19T12:35:42+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5377806295106238",
+      "observed_at": "2026-12-19T12:35:45+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "pending": 33771,
+  "reused_archive": 45,
+  "reused_pc_reference_cards": 288,
+  "started_at": "2026-12-19T12:35:09+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 6
+  }
+}
