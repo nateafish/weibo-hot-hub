@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "橙V",
+    "observed_at": "2026-12-20T16:03:20+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "科技博主",
+    "verified_type": 0,
+    "verified_type_ext": 2
+  },
+  "body": "#魅族前高管称烧Token能写出鸿蒙系统#\n简单科普一个技术知识。\n大模型基于Transformer架构，其中最重要的部分是attention（注意力）模块。\n它需要计算序列中所有Token两两之间的注意力关系，因此计算量和中间结果存储通常都是O(N²)。\n举个简单例子，稠密attention处理1K和1M长度的Token，计算量相差不是1000倍，而是约50万倍。\n这对超长上下文显然无法接受。\n工程实现中通常有两种办法：\n1）几乎所有大模型都会采用稀疏注意力，只让最新Token与部分历史Token计算相关性。这是当前大模型支持百万级上下文的基础，但上下文越长，模型能力会无可避免的下降，容易产生幻觉。\n2）多数Agent框架会提供上下文压缩功能。上下文过长时，会筛选重要信息，将原上下文替换为更短且信息密度相近的内容，但同样会牺牲模型能力。\n因此，现有大模型要从零重写操作系统这类大型框架，仍然存在明显困难。\n如果只拿大模型写一些小工具，小应用，简化demo，或者玩具代码，就容易忽略掉这一点。",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-20T16:03:18+08:00",
+    "search_body": "#魅族前高管称烧Token能写出鸿蒙系统#\n简单科普一个技术知识。\n大模型基于Transformer架构，其中最重要的部分是attention（注意力）模块。\n它需要计算序列中所有Token两两之间的注意力关系，因此计算量和中间结果存储通常都是O(N²)。\n举个简单例子，稠密attention处理1K和1M长度的Token，计算量相 ...\n全文",
+    "search_observed_at": "2026-12-20T16:03:12+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Sun Dec 20 15:59:07 +0800 2026",
+  "mid": "5378230543977039",
+  "uid": "5893625947",
+  "url": "https://m.weibo.cn/detail/5378230543977039",
+  "username": "盐可乐可乐"
+}
