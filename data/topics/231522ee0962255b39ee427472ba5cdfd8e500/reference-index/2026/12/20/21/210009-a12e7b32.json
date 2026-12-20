@@ -58,13 +58,19 @@
       "engagement": {
         "attitudes_count": 106,
         "comments_count": 6,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-20T13:00:25+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-20T13:00:10+00:00",
         "raw": {
           "attitudes_count": "106",
           "comments_count": "6",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -203,18 +209,53 @@
       "mid": "5378303592500948"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-20T21:33:00+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1876,
+        "comments_count": 78,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-20T13:33:00+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-20T13:33:00+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-20T13:33:00+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-20T13:33:00+00:00",
+        "raw": {
+          "attitudes_count": 1876,
+          "comments_count": 78,
+          "reposts_count": 210
+        },
+        "reposts_count": 210,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5378303831838014"
+      "mid": "5378303831838014",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-20T21:33:00+08:00",
+            "started_at": "2026-12-20T21:32:58+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -856,5 +897,5 @@
     }
   ],
   "reported_count": 39,
-  "resolved_count": 38
+  "resolved_count": 39
 }
