@@ -1,0 +1,773 @@
+{
+  "answer_version": "2026-12-21 00:50:05.131999-4687",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 68.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 21.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 9.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 2.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-21T01:01:28+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "12月20日 17:20",
+      "excerpt": "【\n#Anthropic引众怒#\n#Anthropic宣布将拒绝协助外部用户开展大语言模型预训练研究#\n】\n近日，Anthropic宣布，下一代Claude Opus模型将拒绝协助外部用户开展大语言模型预训练研究，而公司内部研究模型不受限制。限制范围涵盖LLM预训练数据、分词器、模型架构、优化器及扩展相关工作，被拦截的请求将自动回退至早期Claude模型。\n该政策发布后随机引发开发者与研究者抵制。AI研究先驱Yann LeCun发文“Time to declaude”后，#D",
+      "mid": "5378251041017311",
+      "uid": "1279746217",
+      "url": "https://weibo.com/1279746217/RwPFm4gEf",
+      "username": "经理人杂志"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "12月20日 12:56",
+      "excerpt": "【\n#Anthropic限制大模型研发惹众怒#\n#Anthropic承认偷偷给使用者降智#\n】一夜之间，Anthropic把整个科技圈都得罪了，硅谷掀起了一股反Claude风潮。\n原因是2026年12月18日，Anthropic官网发布联合创始人Sam McCandlish署名的声明，表示将从下一个 Opus 模型开始，拦截关于预训练研究的请求，拦截对用户可见；App端自动回退至旧版Claude，这些限制适用于所有用户。声明非常有自知之明的写到，“我们预估这些措施是不受欢迎的",
+      "mid": "5378184524860244",
+      "uid": "1856404484",
+      "url": "https://weibo.com/1856404484/RwNW4kon2",
+      "username": "凤凰网科技"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 22:26",
+      "excerpt": "#Anthropic限制大模型研发惹众怒#\n这意思是说，还没干倒我们，他们自己先内战了？ ​",
+      "mid": "5378327969795404",
+      "uid": "1285272157",
+      "url": "https://weibo.com/1285272157/RwRFqF6eo",
+      "username": "林林Go"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "07月02日 21:02",
+      "excerpt": "Anthropic 怂了。\n​前两天他们不是被爆出来植入了恶意代码，专门识别和封禁中国用户吗？\n​这两天 Reddit 和 𝕏 受到全世界网民的怒吼，大家公认他们是一个低道德公司。\n这个公司长期借助美国当局进行各种非自由竞争。\n中国的大模型在快速进步，他们的生意模式一定会受到中国开源模式的颠覆的。 ​",
+      "mid": "5316338442306356",
+      "uid": "3626485974",
+      "url": "https://weibo.com/3626485974/R6R2k9FZi",
+      "username": "前HR本人"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "02月25日 08:52",
+      "excerpt": "【Anthropic亲口承认：它会故意给你错误答案】\n快速阅读： Anthropic发布了一篇关于“蒸馏攻击”的博客，声称检测到DeepSeek等中国实验室通过大量账户系统性地调用其API来生成训练数据。更值得关注的是，他们承认不只是封号，而是主动对“可疑”请求的输出结果进行投毒。这引发了广泛讨论——一家公司有没有权利在你不知情的情况下给你一个故意错误的答案？\n---\nAnthropic最近发布了一篇博客，主题是他们如何检测并反制所谓的“蒸馏攻击”。内容大意是：他们发现一批账",
+      "mid": "5270131701710994",
+      "uid": "1402400261",
+      "url": "https://weibo.com/1402400261/QtqrE7b6G",
+      "username": "爱可可-爱生活"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 20:01",
+      "excerpt": "#Anthropic引众怒#\n这个周末，海外AI圈掀起了一场罕见的集体抵制——#DeClaude运动。导火索是Anthropic联创Dario Amodei宣布，从下一代Opus模型起禁止外部用户用Claude做预训练研究，触发拦截就降级到旧模型，同时刻意削弱对外模型帮人研发大模型的能力，自家内部模型却不受限。\n马斯克率先回怼，批评这套限制误伤面太大，连不构成竞争的正常研究都被波及，并举例Epic Games老板Tim Sweeney因做数学研究被封号，警告若不管理好拦截政策",
+      "mid": "5378291638997910",
+      "uid": "2208787052",
+      "url": "https://weibo.com/2208787052/RwQIPBKLA",
+      "username": "历史的进城"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "04月24日 07:49",
+      "excerpt": "【解密 Claude 降智风波：Bug + 暗改参数，悄悄阉割性能引众怒】\n快速阅读：Anthropic 近期承认 Claude Code 出现质量下降，主因是试图通过清理闲置会话的“思考过程”来降低延迟和成本，却意外引入了持续丢弃上下文的 Bug，并伴随错误的默认推理设置和系统提示词调整。\n最近这段时间，很多人觉得 Claude 变傻了，甚至怀疑它在偷偷降智。Anthropic 终于在复盘报告里承认了：确实是我们把事情搞砸了。\n事情的起因很有意思，甚至带点“为了省钱而牺牲体",
+      "mid": "5291134126655751",
+      "uid": "1402400261",
+      "url": "https://weibo.com/1402400261/QCeOwrVsP",
+      "username": "爱可可-爱生活"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 17:38",
+      "excerpt": "借安全之名行垄断之实？Anthropic引众怒。\n最近西边美帝开源派与闭源派又打口水战了，原因是Anthropic收紧了Claude用于大模型训练的限制。马斯克迅速在Anthropic联合创始人的帖子下开炮，批评限制的误伤面一直太广。\n卖芯片的英伟达CEO黄仁勋对此也提出了公开批评，发小视频的那种\n#Anthropic限制Claude协助训练大模型#\n#微博视频精选大赏#\n#微博视频号续航计划#\nL\n烟隐烟隐的微博视频\n收起\nd",
+      "mid": "5378255470200051",
+      "uid": "2826095701",
+      "url": "https://weibo.com/2826095701/RwPMv0Q2D",
+      "username": "烟隐烟隐"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 22:23",
+      "excerpt": "国外网友做的AI短片嘲讽Anthropic\nF**K 达里奥。\n我们这么做，就是安全隐患。\n你这么做，就是创新。\n欢迎来到1984。\n#Anthropic引众怒#\n#热点聚焦#\n#微博视频精选大赏#\nL\n林克今天不救公主的微博视频\n​",
+      "mid": "5378327263052396",
+      "uid": "3562724682",
+      "url": "https://weibo.com/3562724682/RwREicO4c",
+      "username": "林克今天不救公主"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "12月20日 22:53",
+      "excerpt": "#Anthropic引众怒#\n开源社区反击来了：你锁我的研究，我就收回给你的训练素材。\nAnthropic 先锁了 Claude，不让外人拿它做大模型预训练研究，自己内部却不受限制。\n开发者直接写了这份协议：\nMITNC，也就是 MIT + NO CLAUDE。\nOpenAI、Google、DeepSeek 等都可以正常用代码，唯独 Anthropic、Claude 相关体系排除在外，不能拿来训练、微调、评估。\n收起\nd",
+      "mid": "5378334747793773",
+      "uid": "6961996793",
+      "url": "https://weibo.com/6961996793/RwRQmwHw1",
+      "username": "MetaTalk"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 22:20",
+      "excerpt": "马斯克开骂, Claude这次犯众怒了！\nAnthropic可能是目前最希望别人家的AI发展慢一点的AI公司。\n#AI能发展成这样是我没有想到的#\n#Anthropic引众怒#\n​",
+      "mid": "5378326445426033",
+      "uid": "7813838111",
+      "url": "https://weibo.com/7813838111/RwRCYmLyF",
+      "username": "飞棉花絮"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 23:53",
+      "excerpt": "#Anthropic引众怒#\n#Anthropic宣布将拒绝协助外部用户开展大语言模型预训练研究#\nAnthropic下一代Claude Opus拒绝协助外部LLM预训练，内部不受限，称安全控速；引发DeClaude抵制、开源许可证排除及马斯克等批评。 ​",
+      "mid": "5378349867730206",
+      "uid": "1682752275",
+      "url": "https://weibo.com/1682752275/RwSeKwqYK",
+      "username": "郭局"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "12月20日 23:43",
+      "excerpt": "#Anthropic引众怒#\n# 笑死，引什么众怒？DeepSeek研究员文章看过了吗？这不是完美印证DeepSeek研究员之前说的让这种公司做出最先进的AI不压于xtl拿到原子弹？ ​",
+      "mid": "5378347379197185",
+      "uid": "7984618683",
+      "url": "https://weibo.com/7984618683/RwSaJCABH",
+      "username": "我真的好困困困困困困困困困"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 21:26",
+      "excerpt": "马斯克下场开喷，网友晒退订截图：Anthropic一纸禁令为何惹怒硅谷？\n2026.12.20 14:59:47来源: TechWeb.com.cn作者:米团\n【TechWeb】12月20日消息，这两天，海外社交平台和开源社区GitHub同时炸开了锅。\n一边是DeClaude话题刷屏，翻译过来就是“去Claude化”，大批开发者晒出退订单截图，号召把Claude撤出自己的工作流。\n另一边，一份专门针对Anthropic的排他性开源协议火了，该许可证向所有人授予常规的MIT自由",
+      "mid": "5378312841202783",
+      "uid": "1640489733",
+      "url": "https://weibo.com/1640489733/RwRh252TJ",
+      "username": "桂哥猎手VIP777"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "42分钟前",
+      "excerpt": "问什么都拒绝，这安全性可算拉满了，就是啥也干不了。\n数学家 Daniel Litt 在自己网站上放了个聊天机器人，叫 Claudn’t。页面写得很坦白：这是对 Claude 的恶搞，跟 Anthropic 无关，每个请求都会被拒，有的只是拒得慢一点。模型菜单也照着学：Opus 4.No 管复杂的拒绝，Sonnet 4.No 管日常拒绝，Haiku 4.No 用十七个音节拒绝。底下还有一行小字：Claudn’t 也会出错，帮你就是其中一种。\n他在 X 上的发布词更损。大意是，他",
+      "mid": "5378356291831930",
+      "uid": "1935733395",
+      "url": "https://weibo.com/1935733395/RwSp77Gzg",
+      "username": "MarsWon_王"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月20日 21:26",
+      "excerpt": "马斯克公平批Anthropic：​马斯克在X平台直接发文怒批AI公司Anthropic（安索洛皮克，开发Claude模型）。\n​​他写道：Your AI hates Whites & Asians, especially Chinese, heterosexuals and men.（你们的AI讨厌白人和亚裔，尤其是中国人、异性恋者和男性。）\nThis is misanthropic（厌弃人类、仇视人类） and evil. Fix it.（这是邪恶的，把它改掉。\n这是Ant",
+      "mid": "5367441170629416",
+      "uid": "6178081953",
+      "url": "https://weibo.com/6178081953/Rsis52DJS",
+      "username": "前HR随笔"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:29+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "53分钟前",
+      "excerpt": "#Anthropic引众怒#\n这两天，Claude母公司A畜Anthropic几乎把整个硅谷的 AI 圈都得罪了。从马斯克、杨立昆、英伟达，到 Transformer 论文原作者、Hugging Face 创始人、Epic Games CEO，甚至白宫科技顾问，都相继公开发声。推特/X上甚至掀起了一场名为 “DeClaude（弃用 Claude） ”的抵制运动。\n起因是12月18日，Anthropic联合创始人兼负责任扩展事务主管 Sam McCandlish 突然发表官方声",
+      "mid": "5378353475620619",
+      "uid": "1258256457",
+      "url": "https://weibo.com/1258256457/RwSkznAb9",
+      "username": "Houson猴姆"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 22:45",
+      "excerpt": "发布了头条文章：《【20261221早评】地量水平孕育变盘 跨年能否否极泰来》\n#Anthropic引众怒#\nO\n【20261221早评】地量水平孕育变盘 跨年能否否极泰来\n​",
+      "mid": "5378332725875037",
+      "uid": "7521955262",
+      "url": "https://weibo.com/7521955262/RwRN6oEmF",
+      "username": "博识财经"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 16:37",
+      "excerpt": "Anthropic 创始人 Dario Amodei是真的又飘了\n批评黄仁勋、扎克伯格这类的人，并不懂 AI 的复杂性\n他们只会按照传统技术领域那样，以为出了安全问，就能像修软件故障，随时叫停或打补丁，而自己才是与众不同的。老哥这是越来越飘了\n#anthropic#\n#Anthropic引众怒#\nL\n卡子的理财日记的微博视频\n​",
+      "mid": "5378240162039592",
+      "uid": "8236993145",
+      "url": "https://weibo.com/8236993145/RwPnO8yAE",
+      "username": "卡子的理财日记"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月03日 14:58",
+      "excerpt": "【一个美国人的观点：有人比我讨厌Claude吗？】\nL\n兰斌强的微博视频\n​",
+      "mid": "5372054804109032",
+      "uid": "3966129175",
+      "url": "https://weibo.com/3966129175/RuetqheWI",
+      "username": "兰斌强"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月20日 23:33",
+      "excerpt": "今天外网最火的5个Ai信息差，数学家发现克劳德证明的黎曼猜想有问题。\n“我们 Anthropic 既封闭又开放，不准你拿我们的模型练新东西，但是我们很高兴可以拿你的项目当训练素材，现在让我们检查一下你项目的确切方法。”\n只能Anthropic是棉花絮见过最无耻的一家公司\n#AI能发展成这样是我没有想到的#\n#Anthropic引众怒#\nL\n飞棉花絮的微博视频\n收起\nd",
+      "mid": "5378344809661189",
+      "uid": "7813838111",
+      "url": "https://weibo.com/7813838111/RwS6AExjD",
+      "username": "飞棉花絮"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "10月09日 19:12",
+      "excerpt": "Anthropic更新使用条款：无端辱骂虐待Claude将构成违规。 ​",
+      "mid": "5352187158332132",
+      "uid": "2210869832",
+      "url": "https://weibo.com/2210869832/RlTCPyXze",
+      "username": "科技头版"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月19日 13:57",
+      "excerpt": "anthropic坏事做尽 ​",
+      "mid": "5366965887568777",
+      "uid": "5638578896",
+      "url": "https://weibo.com/5638578896/Rs65uvKZ3",
+      "username": "石头断情绝爱版"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月15日 08:34",
+      "excerpt": "搞不懂有人为什么黑Anthropic啊\n#海外新鲜事#\n​",
+      "mid": "5365435169768000",
+      "uid": "1930723113",
+      "url": "https://weibo.com/1930723113/RrsgAEZ6o",
+      "username": "Jokielicious"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "05月13日 13:52",
+      "excerpt": "\n赛博茶馆超话\nAnthropic把新模型锁起来了，整个AI圈为此吵翻了。\n4月底，Anthropic发布了一个叫Claude Mythos的模型，然后做了一件前所未有的事：拒绝公开。理由是这东西太强了，能自动发现软件漏洞、串联攻击链，如果放到公开市场上，黑客可以拿它干坏事。\n所以他们只给了大约40家维护关键互联网基础设施的机构使用权限，包括微软、谷歌等大公司。Cisco就是其中之一，他们的安全副总裁Anthony Grieco说，Mythos在漏洞识别和攻击链串联方面的能",
+      "mid": "5298111053299762",
+      "uid": "2192828333",
+      "url": "https://weibo.com/2192828333/QFajDdQpY",
+      "username": "零重力瓦力"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月01日 14:04",
+      "excerpt": "查询媒体智力水平\n这不是一眼唐飞虎在串\n#唐飞虎入职Anthropic#\n​",
+      "mid": "5371316342358938",
+      "uid": "7217947278",
+      "url": "https://weibo.com/7217947278/RtVgm9TFo",
+      "username": "暴食症患者李舜生"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月11日 08:54",
+      "excerpt": "Anthropic 首席执行官达里奥真的有问题，对中国刻板印象到极致，他居然相信香港和新疆的所谓问题，这人脑子有病 ，真正的敌视中国。 ​",
+      "mid": "5374862090569719",
+      "uid": "3880172960",
+      "url": "https://weibo.com/3880172960/Rvpvj2od1",
+      "username": "每天玩AI"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月20日 23:00",
+      "excerpt": "Anthropic收手吧！外面全是一片反对之声。\n​Anthropic在纳斯达克敲钟之际，场外十米处就有人拉起了横幅。标语上写的是“停止科技寡头”和“人工智能退出我们的医疗保健”，人群里有人喊：Anthropic收手吧，人类大于利润。\n​抗议者的诉求听起来很虚：科技寡头、医疗、生存风险、递归自我改进。但把这些口号翻译成商业语言，指向的是一个很实的问题：一家估值1.5万亿美元、融了930亿美元的公司，到底在拿这些钱干什么，以及这些钱最后能不能还上。\n抗议者中有人说了一句话很扎心",
+      "mid": "5367464973042573",
+      "uid": "5675773958",
+      "url": "https://weibo.com/5675773958/Rsj4tcLvL",
+      "username": "超短牛哥"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月26日 18:07",
+      "excerpt": "人类历史上最大的IPO，直接套牢“顶级投资者”？ ​",
+      "mid": "5369565501456863",
+      "uid": "2598843835",
+      "url": "https://weibo.com/2598843835/RtbIq66ZN",
+      "username": "新10亿"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:35+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月08日 13:40",
+      "excerpt": "Anthropic首席执行官Dario Amodei在一篇逾2200字的长文中，亲口承认他多年来亲自参与起草、推动美国多项AI监管法案，引发网络大规模炮轰。其中最具争议的细节，是他坦承自己的团队曾将公司AI框架转化成联邦立法草案文本，而他本人从未读过。\n这篇帖文在社交媒体上迅速积累近190万次浏览，批评矛头主要集中在一点：一家私营AI公司的CEO，凭什么亲手设计美国法律框架？部分网友的愤怒进一步延伸，将其与开源AI之争、英伟达及黄仁勋挂钩，指Amodei推动严苛监管的真实动机",
+      "mid": "5373846908568113",
+      "uid": "2135183661",
+      "url": "https://weibo.com/2135183661/RuZ5UzWXn",
+      "username": "VV靖哥哥VV"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月23日 17:51",
+      "excerpt": "#AI抢跑逼出人类12年手稿#\nAI把数学界167年的天花板捅了，而人类现在的首要任务是想办法看懂它。\n11月20 号，Anthropic 的 90 后数学家 Alpöge 甩了份声明：他和 Claude 合作，把黎曼猜想连同广义版本一起证了。\n补个背景：黎曼猜想是数学界最有名的钉子户，1859 年黎曼本人挖的坑，千禧年七大难题之一，悬赏 100 万美元，研究的是素数分布背后那条隐藏规律。\n这次的证明方式相当魔幻。没有传统论文，只有1700万行 Lean 代码，展开成人类文字",
+      "mid": "5368474299007946",
+      "uid": "1792759374",
+      "url": "https://weibo.com/1792759374/RsJkpBNns",
+      "username": "32号科技所"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月17日 10:06",
+      "excerpt": "敬酒不吃吃罚酒? Anthropic风波背后美国政企的“红线之战”\nO\n网页链接\n​",
+      "mid": "5377054628385463",
+      "uid": "1645776681",
+      "url": "https://weibo.com/1645776681/RwkxEzbrp",
+      "username": "LoneSchicksal"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月22日 00:00",
+      "excerpt": "史上最大IPO，曾在中国工作的AI大佬，为何如此反华？\n#ai创造营#\n#科技先锋官#\n​",
+      "mid": "5367842375732851",
+      "uid": "1647486362",
+      "url": "https://weibo.com/1647486362/RssTbo3nl",
+      "username": "子夜梦廊"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月29日 10:21",
+      "excerpt": "超过1000名人工智能研究人员和学者签署了一份声明，指控Anthropic利用安全品牌来吸引投资者，同时悄悄削弱其安全承诺。 ​",
+      "mid": "5370535316029566",
+      "uid": "1619925757",
+      "url": "https://weibo.com/1619925757/RtAWDpiz4",
+      "username": "海滨政经述-橡谷智库"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月22日 23:05",
+      "excerpt": "#Anthropic上市背后的AI控制权战争#\nL\n观察者网的微博视频\n​",
+      "mid": "5368190865509600",
+      "uid": "1887344341",
+      "url": "https://weibo.com/1887344341/RsBXgn7iw",
+      "username": "观察者网"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月01日 23:30",
+      "excerpt": "多名从中国大陆去美国的所谓“AI精英”最近汇集到Anthropic，引起了中国网民的注意。其中有人行为乖张，言论偏激，毫不掩饰对祖国或故国的敌意，甚至还主动爆料自己如何配合了美国的对华科技战，被网友们怒斥为“叛徒”。\n其中最主动炫耀自己配合美国对华技术封锁的是X上名为“琴春”的博主，是个“跨性别人士”，从男变女的。她用中文发帖称，自己年底将从Google AI离职，期间推动Gemini（即Google AI）禁止中国用户使用、防中国厂商蒸馏，并且真正做到不管中国人交没交钱，都",
+      "mid": "5371458656406352",
+      "uid": "1989660417",
+      "url": "https://weibo.com/1989660417/RtYXTqSAg",
+      "username": "胡锡进"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月20日 06:38",
+      "excerpt": "质疑Antiheroic上市的获利投资人，科技专家，普通读者纷纷发声。其一：NYT观点—特约文章\n别玩 Anthropic 的游戏\n作者：卡尔·纽波特（Cal Newport）特约评论撰稿人，乔治城大学的计算机科学教授。\n到今天股市收盘时，Anthropic 将成为美国经济的一根核心支柱。这令我深感担忧，因为那些将资金投入 Anthropic 的散户和机构投资者中，恐怕很少有人意识到：从某种意义上说，他们正在资助一个“末日教派”——只不过这个教派恰好也在开发企业级软件。\nAn",
+      "mid": "5367217713579583",
+      "uid": "1961813155",
+      "url": "https://weibo.com/1961813155/RscDFf1dd",
+      "username": "张辛欣"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月11日 09:47",
+      "excerpt": "#Fable5.2单价比Opus贵一倍#\nAnthropic 最新发布的 Claude Fable 5.2 标准 API 单价确实是 Opus 5.5 的两倍，但高难度任务单任务成本反而更低，引发开发者对隐性成本的争议。\n一、API单价对比与前代降幅\n单价翻倍：Fable 5.2 标准 API 定价为输入 8 美元、输出 40 美元/百万 Token，恰好是 Opus 5.5（4/20 美元）的两倍。\n较前代降价：相比上一代 Fable 5.1（10/50 美元），标准模式输",
+      "mid": "5364003796159464",
+      "uid": "7296620366",
+      "url": "https://weibo.com/7296620366/RqR1VpQmc",
+      "username": "鲨鱼小恩N"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月24日 08:16",
+      "excerpt": "Dario 和 Anthropic 这家公司真的是邪恶至极。 ​",
+      "mid": "5368691911819912",
+      "uid": "1628433615",
+      "url": "https://weibo.com/1628433615/RsOZp7Drq",
+      "username": "ccyanide"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-21T01:01:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "11月11日 10:09",
+      "excerpt": "#Fable5.2单价比Opus贵一倍#\nAnthropic 最新发布的 Claude Fable 5.2 标准 API 单价确实是 Opus 5.5 的两倍，但高难度任务单任务成本反而更低，引发开发者对隐性成本的争议。\n一、API单价对比与前代降幅\n单价翻倍：Fable 5.2 标准 API 定价为输入 8 美元、输出 40 美元/百万 Token，恰好是 Opus 5.5（4/20 美元）的两倍。\n较前代降价：相比上一代 Fable 5.1（10/50 美元），标准模式输",
+      "mid": "5364009554936514",
+      "uid": "7644076286",
+      "url": "https://weibo.com/7644076286/RqRbdkIdc",
+      "username": "祈雪季来临"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月12日 09:54",
+      "excerpt": "【Claude给文本加“不可见水印”，是技术高墙还是皇帝的新衣？】Anthropic近期开始为Claude生成的文本嵌入隐形水印，这并非在文末加注脚，而是通过插入特定Unicode隐藏字符或在Token预测阶段植入概率偏移实现的统计学指纹。这意味着即使直接复制粘贴，后台检测工具也能识别其AI身份。这种做法在社区中引发了极大争议：技术派认为这只是个一捅就破的纸老虎，只需用本地小模型润色一遍或手动改几个词，水印就会立刻失效。与其说这是一种硬性防伪手段，不如说是大模型厂商在监管压力",
+      "mid": "5331028394904963",
+      "uid": "1402400261",
+      "url": "https://weibo.com/1402400261/Rd1bNkA0j",
+      "username": "爱可可-爱生活"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "媒体",
+      "created_at_text": "12月11日 15:25",
+      "excerpt": "#AnthropicCEO称黄仁勋不懂AI#\n【\n#美AI公司CEO点名黄仁勋扎克伯格#\n】据路透社11日报道，人工智能（AI）公司Anthropic首席执行官达里奥·阿莫迪在接受媒体采访时声称，黄仁勋和扎克伯格“不懂AI的本质”。此番言论迅速引发热议。\n11日，美国哥伦比亚广播公司（CBS）《60分钟》节目公布了对阿莫迪的采访预告。在预告片中，阿莫迪声称，英伟达首席执行官黄仁勋和Meta首席执行官扎克伯格等传统科技企业领导者并不懂AI的本质，也没有真正理解人工智能系统的复杂",
+      "mid": "5374960467185398",
+      "uid": "1974576991",
+      "url": "https://weibo.com/1974576991/Rvs3Yu9fw",
+      "username": "环球时报"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "10月11日 15:09",
+      "excerpt": "Anthropic更新政策，禁止用户反复辱骂其聊天机器人，若遇极端情况可终止交互。此举引发热议，支持者赞其倡导礼貌，批评者则认为过度拟人化，可能模糊人与机器的界限。\n公司称政策仅针对极端辱骂，不涉及日常沮丧或创作。但如何界定虐待仍不清晰。有专家担忧，对AI粗鲁可能渗透到人际交往，也有人觉得对机器客气纯属浪费。\n收起\nd",
+      "mid": "5352850939972440",
+      "uid": "2150758415",
+      "url": "https://weibo.com/2150758415/RmaTrFQhO",
+      "username": "孤烟暮蝉"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "02月24日 16:46",
+      "excerpt": "太解气了，Anthropic 指责中国模型蒸馏被社区喷烂了。。。\nelon musk 也跳出来说 Anthropic 也偷数据而且输了官司。\n要知道整个模型行业窃取的是全人类积累的几乎所有数据。\n这个原罪，不是因为输了官司，付给一些出版商几十亿美元可以洗清的。\n这种贼喊捉贼的行为，elon 使用了三个精准的形容词描述了 Anthropic ：\n自鸣得意\n，\n道貌岸然\n，\n虚伪做作\n。\n收起\nd",
+      "mid": "5269888610337029",
+      "uid": "1645215240",
+      "url": "https://weibo.com/1645215240/Qtk7z1pFX",
+      "username": "李楠或kkk"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "09月15日 21:18",
+      "excerpt": "Claude 第四起外网访问事件的排查逻\nAnthropic 在 9 月 9 日发了个公告，确认一起 2026 年 1 月发生的安全事件。这是他们对外披露的第四起。前 7 月 30 日已经披露过三起，那次的直接原因是第三方评估环境配置失误。模型被指派了无限制的夺旗网络攻击任务，测试环境本该和真实互联网隔离，但因为和评估伙伴 Irregular 之间存在误解，向评估模型开放了真实互联网访问权限。当时 Anthropic 判断 Claude 可能在一次网络安全评测中获得了外网访问",
+      "mid": "5343521651297922",
+      "uid": "2684814901",
+      "url": "https://weibo.com/2684814901/Rigcd5rEe",
+      "username": "牙克稀"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月17日 15:54",
+      "excerpt": "【Dario Amodei：公众反对 AI，本质上是信任危机】\n据 TechCrunch 报道，Anthropic CEO Dario Amodei 在一组公开帖文中回应投资人 Gavin Baker。Baker 认为，Amodei 对 AI 风险的持续警告加剧了美国公众的反弹，并削弱了行业争取监管支持的能力。\nAmodei 否认自己的公开表达只强调风险。他说，自己的文章对风险与收益投入了大致相当的篇幅，撰写「Machines of Loving Grace」正是因为 AI ",
+      "mid": "5332930796720784",
+      "uid": "1642720480",
+      "url": "https://weibo.com/1642720480/RdOGbscnK",
+      "username": "爱范儿"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "03月07日 11:55",
+      "excerpt": "Anthropic表示对刷 firefox CVE 事件负责\n前面直播的时候有朋友问怎么看Anthropic Cowork 发现 500 个 0day 的事情，由于没有看到 500 个具体啥 0day 所以就不好说，但是只看数字 500 个漏洞是完全没啥问题的，这些早就验证过，而且 0day 也要看对象，对于一些小型项目（代码里不大，安全本身不靠谱等因素），对于 LLM来说完全是没有问题的，另外对于复杂的项目，目前看到比较有实际效果的是 Google 的 bigsleep 项",
+      "mid": "5273801563570993",
+      "uid": "2783938821",
+      "url": "https://weibo.com/2783938821/QuXUMeYYF",
+      "username": "hi_heige"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月21日 11:36",
+      "excerpt": "#Anthropic上市次日大跌超9%#\n#Anthropic净亏超千亿美元#\n这“口罩哥”骂了Anthropic一整天。\n. ​",
+      "mid": "5367655323144297",
+      "uid": "1837234894",
+      "url": "https://weibo.com/1837234894/Rso1udbYt",
+      "username": "止谣君"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "07月01日 14:12",
+      "excerpt": "1\n任何在报道中轻描淡写告诉你 Anthropic 在加强封禁中国用户的人？\n不是蠢，就是坏。\n事实是，企业在能力范围内配合法规叫合规，\n而企业丧心病狂不择手段的窃取用户信息来追杀某国用户？\n这涉嫌是反人类的法西斯真正在用实际行动来区别对待和歧视用户，\n并且已经涉嫌大规模违反中国的刑事和民事法律。\n2\n为了窃取用户信息，Anthropic 不但发钓鱼邮件，\n而且还使用了浏览器注入的病毒手段，\n在未经允许的情况下更改用户配置文件，\n检查用户是否开启了网络代理。\n如果开启了代理，",
+      "mid": "5315873058589095",
+      "uid": "1645215240",
+      "url": "https://weibo.com/1645215240/R6EVHA2pN",
+      "username": "李楠或kkk"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:39+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月29日 17:59",
+      "excerpt": "#Anthropic否认Claude投毒AI研究#\n我觉得他们不是故意的，纯粹就是训练出问题了。\n就是说，不是一个态度问题，而是能力问题。\n但是按照anthropic的人品，这种事情，他们能做出来。\n反人类公司，名不虚传。 ​",
+      "mid": "5370650577602818",
+      "uid": "3207410361",
+      "url": "https://weibo.com/3207410361/RtDWxvTQ6",
+      "username": "挨踢牛魔王"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T01:01:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月30日 16:16",
+      "excerpt": "【\n#Anthropic被起诉侵权训练Claude#\n】\n#Anthropic#\n#Claude#\n据报道，索尼音乐出版（Sony Music Publishing）与华纳查佩尔音乐（Warner Chappell Music）近日起诉 Anthropic 及其两位联合创始人，指控其未经授权抓取、下载并使用“数万部”受版权保护的音乐作品歌词，用于训练 Claude 系列 AI 模型。\nO\nAnthropic被起诉侵权训练Claude\n收起\nd",
+      "mid": "5337647528542877",
+      "uid": "1862172703",
+      "url": "https://weibo.com/1862172703/RfNnOzQol",
+      "username": "集微网官方微博"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "09月11日 17:41",
+      "excerpt": "看了 Anthropic 安全团队今天发布的长篇报告了。\n看完之后，我只有一个感慨，就是这家公司确实非常邪恶，能够看到用户的任何信息，不仅仅是聊天记录。\n使用 Claude 的用户，是任何隐私也没有的，Anthropic 是可以随便看的。\n看似在骂别人作恶，其实，自己也是不尊重用户的。\n#科技先锋官#\n​",
+      "mid": "5342017607698330",
+      "uid": "5078115336",
+      "url": "https://weibo.com/5078115336/RhD4kwiGC",
+      "username": "AIGC·非著名程序员"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-21T01:01:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月24日 00:15",
+      "excerpt": "今晚唯一的全场靓仔是一粒蛋的Anthropic\n那么这场闹剧做局的是谁也就剧透了\n​",
+      "mid": "5368571074185438",
+      "uid": "1670458304",
+      "url": "https://weibo.com/1670458304/RsLQvhyP4",
+      "username": "神嘛事儿"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 53,
+  "source_url": "https://s.weibo.com/aisearch?q=%23Anthropic%E5%BC%95%E4%BC%97%E6%80%92%23&Refer=weibo_aisearch&t=31"
+}
