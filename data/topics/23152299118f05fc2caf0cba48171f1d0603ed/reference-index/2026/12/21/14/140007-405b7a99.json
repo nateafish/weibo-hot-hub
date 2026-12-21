@@ -57,11 +57,17 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 20,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-21T06:00:30+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:13+00:00",
         "raw": {
           "attitudes_count": "20",
-          "comments_count": "评论",
+          "comments_count": 0,
           "reposts_count": "1"
         },
         "reposts_count": 1,
@@ -79,14 +85,24 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 12,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-21T06:00:31+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:00:31+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:07+00:00",
         "raw": {
           "attitudes_count": "12",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -101,14 +117,24 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 1,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-21T06:05:57+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:05:57+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:07+00:00",
         "raw": {
           "attitudes_count": "1",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -146,13 +172,19 @@
       "engagement": {
         "attitudes_count": 2,
         "comments_count": 2,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:00:26+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:07+00:00",
         "raw": {
           "attitudes_count": "2",
           "comments_count": "2",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -167,14 +199,24 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 4,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-21T06:05:57+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:05:57+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:07+00:00",
         "raw": {
           "attitudes_count": "4",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -203,32 +245,102 @@
       "mid": "5366011500958558"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T14:30:05+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "党史网官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 9,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-21T06:30:05+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-21T06:30:05+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:30:05+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-21T06:30:05+00:00",
+        "raw": {
+          "attitudes_count": 9,
+          "comments_count": 0,
+          "reposts_count": 6
+        },
+        "reposts_count": 6,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5336483185821297"
+      "mid": "5336483185821297",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-21T14:30:05+08:00",
+            "started_at": "2026-12-21T14:30:03+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-21T14:30:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "人民日报数字传播有数青年工作室官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 32,
+        "comments_count": 37,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-21T06:30:07+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-21T06:30:07+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:30:07+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-21T06:30:07+00:00",
+        "raw": {
+          "attitudes_count": 32,
+          "comments_count": 37,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5173345726497271"
+      "mid": "5173345726497271",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-21T14:30:07+08:00",
+            "started_at": "2026-12-21T14:30:05+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -283,32 +395,77 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 5,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-21T06:00:24+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:00:24+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:13+00:00",
         "raw": {
           "attitudes_count": "5",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5378547855131098"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T14:30:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "广东省妇女联合会官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 51
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-21T06:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-21T06:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:30:09+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-21T06:30:09+00:00",
+        "raw": {
+          "attitudes_count": 1,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5378551681124535"
+      "mid": "5378551681124535",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-21T14:30:09+08:00",
+            "started_at": "2026-12-21T14:30:07+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -319,14 +476,24 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 11,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-21T06:00:22+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:00:22+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-21T06:00:13+00:00",
         "raw": {
           "attitudes_count": "11",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -355,18 +522,53 @@
       "mid": "5378517656143578"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-21T14:30:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中共安徽省六安市委、六安市人民政府官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 0,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-21T06:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-21T06:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-21T06:30:11+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-21T06:30:11+00:00",
+        "raw": {
+          "attitudes_count": 0,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5378537768882218"
+      "mid": "5378537768882218",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-21T14:30:11+08:00",
+            "started_at": "2026-12-21T14:30:09+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -502,5 +704,5 @@
     }
   ],
   "reported_count": 24,
-  "resolved_count": 20
+  "resolved_count": 24
 }
