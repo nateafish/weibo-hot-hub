@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "金V",
+    "observed_at": "2026-12-21T10:06:19+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "Angry Miao创始人  财经观察官",
+    "verified_type": 0,
+    "verified_type_ext": 1
+  },
+  "body": "必须承认，我说几万美金可以重写鸿蒙这事情，我错了。。。\n这数字其实破绽很大，是我纯拍脑袋蒙的。\n但是整整一天，卷入了大量粉丝，可是从来没有一个人有能力客观的，定量的分析过这个金额是否靠谱，以至于对我的攻击都停留在菜市场大妈撕逼级别的低水平。。。\n我真的非常非常的失望。。。\n于是我让 Gemini Neon 拉到最高开始攻击我。\n首先，虽然不可能知道目前鸿蒙仓库的代码量，但是开源鸿蒙是可以统计的。（大概是几千万行，因为早期华为开发的头说过，1.5亿是纯扯的，包含了大量开源项目）。\n于是 Gemini 找到了项目执行了这个命令统计非第三方项目的鸿蒙自己的代码量：\ncloc . --exclude-dir=third_party,toolchain,prebuilts,out,.repo --not-match-d='kernel/linux'\n报告很有意思，你们可以自己试一下，但是结论很清楚：\n纯 OS 本体核心 3,515 万 – 4,016 万行。文档，测试等等合计，9000 万行。\n考虑性价比，沿用微软生产级重写的 GPT-6.2 Sol 实测单价（含单测口径 $0.024/行 ~ 纯生产口径 $0.038/行）：\n整条命令全量 9,209 万行需要消耗的 Token 费用。。。\n大约 221 万美元。",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-21T10:06:16+08:00",
+    "search_body": "必须承认，我说几万美金可以重写鸿蒙这事情，我错了。。。\n这数字其实破绽很大，是我纯拍脑袋蒙的。\n但是整整一天，卷入了大量粉丝，可是从来没有一个人有能力客观的，定量的分析过这个金额是否靠谱，以至于对我的攻击都停留在菜市场大妈撕逼级别的低水平。。。\n我真的非常非常的失望。。。 ...\n全文",
+    "search_observed_at": "2026-12-21T10:06:14+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Sun Dec 20 00:18:57 +0800 2026",
+  "mid": "5377993941978890",
+  "uid": "1645215240",
+  "url": "https://m.weibo.cn/detail/5377993941978890",
+  "username": "李楠或kkk"
+}
