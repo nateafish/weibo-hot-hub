@@ -1,0 +1,13 @@
+{
+  "body": "谷歌、OpenAI、Anthropic，再加上英伟达——过去 24 小时的重磅消息都在这儿了。\n下面是 AI 圈此刻正在发生的 6 件事。\n#微博视频号续航计划#\n1. NSA 要把密码学研究收进抽屉\n路透社 12 月 6 日报道，NSA 拟对 AI 企业的密码学研究推出大范围限制：从业者要持安全许可，商用 AI 不准去搜寻加密漏洞，重大发现还得先交 NSA 审阅。\n谷歌、OpenAI 和 Anthropic 已经暂停了相关研究。\n企业和专家都在问同一句话：这套管控，真的管得住吗？\n2. Claude 开始在聊天框里画图了\nAnthropic 开发者关系的 Ado Kukic 讲了 Claude 聊天内交互式可视化的用法：不是套模板，是 Claude 根据你的问题从零写出来的 HTML。\n图里的元素能点，点一下就能触发下一步提示；你也可以直接要求“画成图”“加个滑块”，或者上传 CSV 让它出图。\n以前是让模型解释数据，现在是让模型把数据做成能上手的界面。\n3. /goal 不是许愿，是监工\nClaude Code 的 /goal，底层是会话级的 Stop prompt hook。\nAdo Kukic 实测：检查器读取你的目标、读取整段对话，条件没达成就拒绝停下，每一次拒绝还附上引导下一轮的理由。\n目标只要写得能被对话记录验证，它就一直盯着你，直到条件真的达成。\n4. Hugging Face 的 CEO 上了 CBS，却没时间聊开源\nClément Delangue 转了自己在 CBS《Face the Nation》接受 Margaret Brennan 采访的视频。他说采访时间太短，开源 AI 这些重要话题根本没聊到。\n更关键的是引用里的那句：Hugging Face 是一家人工智能公司，正处于被英伟达收购的过程中。\n开源旗手站上全国电视，谈的却不是开源，这件事本身就够说明问题了。\n5. Artifacts 自己会调 Claude 了，连 API key 都不用\nAdvent of Claude 第 5 天，Artifacts 能直接调用 Claude 本身。\n你只要一个游戏、一个导师或者一个教练，生成的页面就能回应用户输入、动态调整，全程不用碰 API key，也不需要任何托管。\n换句话说，一个网页自己就带了个 Claude。\n6. Chollet：256 bit 及以下，别再当安全线\n把第 1 条翻过来看。François Chollet 转引 Anthropic 和 OpenAI 的联合声明，直接说 ECC 已经被破解或削弱。\n他的判断很硬：256 bit 及以下都该视为不安全，用相当有限的算力就能破解，不是理论可行，是现实可操作。\n一边是 NSA 想把发现锁进抽屉，一边是密码学家说锁已经不结实了。\n#科技先锋官#\nL\nAIGC·非著名程序员的微博视频\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5373409731022053",
+  "observed_at": "2026-12-21T08:04:36.755245+08:00",
+  "saved_at": "2026-12-21T08:34:03+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/21/08",
+  "source_raw_path": "2026-12-21/08/pc-reference/080436-755245-74587e77.json.gz",
+  "source_raw_run_id": "6fb515e9bd5b43cb91934241d7f7aeed",
+  "url": "https://m.weibo.cn/detail/5373409731022053",
+  "via": "archive_reuse"
+}
