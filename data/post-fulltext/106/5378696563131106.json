@@ -1,0 +1,11 @@
+{
+  "body": "【\n#OpenAI新模型GPTAda能设计芯片#\n#GPTAda设计芯片吞吐量达参考核5倍#\n】OpenAI 官网今日发布 Voyager 计划介绍，该公司披露了首个模型 GPT-Ada 在芯片设计与 GPU 内核优化方向的早期内部成果；相关评估基于专有芯片设计与基准测试，模型尚未公开发布。\n在 RISC-V CPU 核设计评估中，GPT-Ada 依据书面规格从零设计一个高性能 64 位 RISC-V CPU 核，目标是在固定芯片面积上限内性能超过乱序执行参考核。在最高推理强度下，模型生成的设计中有 90% 满足全部三项标准，并在每个留出测试工作负载上超越参考核。\n吞吐量测算方面，合格设计平均估算吞吐量达到参考核的 5.0 倍；作为对照，GPT-6.3 Astra 合格设计平均为 2.1 倍，GPT-6.2 Astra 为 1.6 倍。仿真中，GPT-Ada 设计的 RISC-V 核启动了 Linux 并通过内存测试。\n在 SemiAnalysis 开发的 GDPx 基准测试芯片设计部分，GPT-Ada 持续模式得分 37.1，Claude Fable 5.2 得分为 15.6。\n内核优化方面，据官方公布信息，一个使用 GPT-Ada 的智能体团队在延迟相近的情况下，将 Codex 中 GPT-6.3 Astra 的吞吐量提高 30% 以上。该工作流程还被应用于在 NVIDIA GB300 NVL72（每机架 72 块 GPU）和 AMD Instinct MI355X（每服务器 8 块 GPU）上运行的 Moonshot AI Kimi K3.1-Pro，代码与最高效公开实现按 AgentX 1.0 基准比较。\n经 SemiAnalysis 验证的基准测试显示，处理相同流量时，GPT-Ada 编写的软件有望将 1 亿美元（IT之家注：现汇率约合 6.71 亿元人民币）硬件支出降至最低 2,800 万美元（现汇率约合 1.88 亿元人民币），具体取决于目标生成速度。官方称目前正在训练下一代模型，为 AMD MI455X 与 NVIDIA Vera Rubin 平台编写内核。（IT之家）",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-22T09:51:08+08:00",
+  "mid": "5378696563131106",
+  "observed_at": "2026-12-22T09:51:10+08:00",
+  "saved_at": "2026-12-22T09:51:10+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5378696563131106",
+  "via": "fulltext_maintenance"
+}
