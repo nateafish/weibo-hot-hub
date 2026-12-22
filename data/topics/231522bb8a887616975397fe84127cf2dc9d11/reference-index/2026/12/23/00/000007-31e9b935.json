@@ -115,18 +115,53 @@
       "mid": "5376111991328542"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-23T00:30:27+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中国共产党垫江县委员会宣传部官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 28,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-22T16:30:27+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-22T16:30:27+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-22T16:30:27+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-22T16:30:27+00:00",
+        "raw": {
+          "attitudes_count": 28,
+          "comments_count": 0,
+          "reposts_count": 39
+        },
+        "reposts_count": 39,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5378956362519772"
+      "mid": "5378956362519772",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-23T00:30:27+08:00",
+            "started_at": "2026-12-23T00:30:25+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -723,18 +758,53 @@
       "mid": "5376331925161889"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-23T00:30:29+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中华人民共和国应急管理部官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 8,
+        "comments_count": 1,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-22T16:30:29+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-22T16:30:29+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-22T16:30:29+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-22T16:30:29+00:00",
+        "raw": {
+          "attitudes_count": 8,
+          "comments_count": 1,
+          "reposts_count": 10
+        },
+        "reposts_count": 10,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5378591775000144"
+      "mid": "5378591775000144",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-23T00:30:29+08:00",
+            "started_at": "2026-12-23T00:30:27+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -848,5 +918,5 @@
     }
   ],
   "reported_count": 39,
-  "resolved_count": 37
+  "resolved_count": 39
 }
