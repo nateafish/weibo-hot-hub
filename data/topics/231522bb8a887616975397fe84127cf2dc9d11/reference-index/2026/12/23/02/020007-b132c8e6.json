@@ -379,18 +379,53 @@
       "mid": "5377776833007247"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-23T02:30:25+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中华人民共和国应急管理部官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 47,
+        "comments_count": 8,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-22T18:30:25+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-22T18:30:25+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-22T18:30:25+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-22T18:30:25+00:00",
+        "raw": {
+          "attitudes_count": 47,
+          "comments_count": 8,
+          "reposts_count": 22
+        },
+        "reposts_count": 22,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5377037905953045"
+      "mid": "5377037905953045",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-23T02:30:25+08:00",
+            "started_at": "2026-12-23T02:30:23+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -856,5 +891,5 @@
     }
   ],
   "reported_count": 39,
-  "resolved_count": 38
+  "resolved_count": 39
 }
