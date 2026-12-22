@@ -1,0 +1,13 @@
+{
+  "body": "英特尔正在为下一代 Xe3P 图形架构完善 Linux 开源图形驱动支持。\n据 Phoronix 报道，相关代码已经合并至 Mesa 27.0 开发分支，涉及英特尔 Iris OpenGL 驱动和 ANV Vulkan 驱动。此次更新还将 HF8、BF8 浮点类型接入英特尔着色器编译器，为新架构提供相应的软件支持。\n英特尔最新合并至 Mesa 27.0 的代码已经加入原生 FP8 浮点运算支持，同时扩展了 HF8 和 BF8 两种低精度浮点格式。这也是英特尔首次在 Mesa 图形驱动栈中公开启用 Xe3P 架构的原生 FP8 支持。\n此次更新主要面向英特尔未来的 Xe3P 产品，包括 Nova Lake-P 处理器的集显，以及代号为 Crescent Island 的数据中心 GPU。\n英特尔此前公布的 Crescent Island 已采用 Xe3P 架构，后续以 Arc D 系列为名推出。其中，D270 配备 32 个 Xe 核心和 256 个 XMX AI 引擎，FP8 峰值算力最高可达 1.3 PFLOPS，整卡功耗为 350W。\n在内存方面，英特尔官方公布的 D270 参考配置搭载 160GB LPDDR5X 内存，合作厂商定制方案的内存容量最高可扩展至 480GB。该产品主要面向 AI 推理负载，支持从 FP4 到 FP64 的多种数值精度，旨在兼顾低精度 AI 计算和高精度科学计算需求。\nIT之家注：FP8 是一种 8 位浮点数格式，相比 FP16 和 FP32，可以使用更少的数据位表示数值，有助于降低模型推理过程中的内存占用和数据传输需求。HF8 和 BF8 则是两种不同的 8 位浮点数格式，支持这些格式能够为开发者提供更多数值表示和计算方式的选择。\n除了 Mesa，英特尔也在完善其他软件组件的适配工作。Intel Graphics Compiler 和 Intel Compute Runtime 已经加入针对 FP8、HF8 等格式的相关改动，为 Xe3P 架构的计算软件生态做准备。\n按照目前的开发进度，Mesa 27.0 稳定版预计于 2027 年第一季度发布，Linux 7.5 稳定版则预计在 2027 年 2 月底前后推出。\n#王鸥变样了#\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5379073439958430",
+  "observed_at": "2026-12-23T00:02:56.599767+08:00",
+  "saved_at": "2026-12-23T00:34:53+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/23/00",
+  "source_raw_path": "2026-12-23/00/pc-reference/000256-599767-86d01c68.json.gz",
+  "source_raw_run_id": "7eb6338f37bf4048a59e0c6f8017ed08",
+  "url": "https://m.weibo.cn/detail/5379073439958430",
+  "via": "archive_reuse"
+}
