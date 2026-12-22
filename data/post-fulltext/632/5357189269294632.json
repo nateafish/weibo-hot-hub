@@ -1,0 +1,13 @@
+{
+  "body": "不知何故 John Carmack 开始看机器人了，今天他提了一个甚至都排不进前十的机器人问题，但实际上如果要量产，是一个非常重要的最终得被解决的问题。\n今天机器人领域大部分关键都是 50 Hz，而视频采集是 60 Hz，这里是有一些明显的偏差。评论区有说，这种偏差在没有打通感知-规控-执行闭环的时候是隐形的，一旦闭环打通，就会成为非常棘手的问题。\nxAI 联创 Toby Pohlen 转发说，特斯拉之前也遇到了类似的问题，最终和供应商重新设计了电路板以进行匹配。\nFSD 的视频输入其实是 36 Hz，控制输出是 18 Hz，这个确实是只有严肃考虑量产的玩家才会把重视程度提到比较高优先级的那类问题。\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5357189269294632",
+  "observed_at": "2026-12-22T14:11:14.150581+08:00",
+  "saved_at": "2026-12-22T14:34:00+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/22/14",
+  "source_raw_path": "2026-12-22/14/pc-reference/141114-150581-bc30d307.json.gz",
+  "source_raw_run_id": "63309f15455f464bb72bc82ae8af6137",
+  "url": "https://m.weibo.cn/detail/5357189269294632",
+  "via": "archive_reuse"
+}
