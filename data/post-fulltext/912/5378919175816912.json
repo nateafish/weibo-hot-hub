@@ -1,0 +1,13 @@
+{
+  "body": "【\n#OpenAI攻破英伟达CUDA护城河#\n】12月22日消息，知名半导体分析机构SemiAnalysis今日发文称，OpenAI刚刚公布的新模型GPT-Ada，已经能够通过AI智能体自主编写和优化GPU底层软件，大幅提升现有硬件的推理效率。\n测试显示，经过GPT-Ada优化后，AMD Instinct MI355X每美元能够生成的Token数量，最高达到英伟达GB300 NVL72公开最佳方案的2.09倍。\n换句话说，在特定推理场景下，花同样的钱，经过AI优化的AMD GPU能够生成两倍以上的Token。\n值得一提的是，此次OpenAI用来测试两大芯片厂商GPU推理效率的，是国产大模型月之暗面Kimi K3.1-Pro。据OpenAI介绍，此次测试分别在搭载72块GPU的英伟达GB300 NVL72机架，以及搭载8块GPU的AMD MI355X服务器上进行，采用SemiAnalysis的AgentX 1.0基准进行评估。\n而在整个优化过程中，针对每个硬件平台，OpenAI均由一名工程师为Codex提供GPU访问权限，并给出一条简单的指令，要求在保持模型质量的前提下，提高现有代码的运行速度。\n随后，GPT-Ada便自行协调多个AI智能体并行开展实验，重写GPU计算内核，并调整计算任务在多块GPU之间的调度方式。\n不过，GPT-Ada带来的性能红利，英伟达同样是受益者。\n令人意外的是，经过AI优化的上一代Blackwell架构GPU，甚至在部分推理场景下实现了对新一代Vera Rubin的反超。\nOpenAI公布的测试结果显示，当每名用户每秒生成的Token数量超过300个时，经过GPT-Ada优化的GB300 NVL72，在推理性价比上便超过了现有公开最佳Vera Rubin NVL72方案。\nSemiAnalysis进一步披露，在每名用户每秒生成500个Token的条件下，经过GPT-Ada优化的GB300，其单卡吞吐量达到公开最佳GB300方案的4.64倍。\n在相同生成速度下，优化后的GB300 NVL72每美元生成的Token数量，达到Vera Rubin NVL72公开最佳方案的2.14倍。\n如此大幅度的推理效率提升，也意味着AI企业有望省下一笔相当可观的硬件采购费用。\n按照OpenAI的估算，根据目标生成速度的不同，在承载相同推理流量的情况下，原本需要投入1亿美元的硬件成本，最低有望降至2800万美元，降幅高达72%。\n长期以来，以CUDA为核心的软件生态一直被视为英伟达最坚固的护城河之一，也是其他AI芯片厂商难以追赶的重要原因。\n而GPT-Ada此次展示出的能力，意味着未来AI有望自主完成更多底层软件的重写与跨平台适配工作，从而削弱英伟达长期建立的软件生态壁垒。\n据了解，当地时间12月21日，OpenAI正式公布Voyager计划，GPT-Ada是该计划首个对外提供的模型，主要面向企业和科研人员，帮助解决复杂的科学与工程问题。（快科技）\n@密度新闻\n#OpenAI新模型GPTAda能设计芯片#\n#OpenAI发布GPTAda#\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5378919175816912",
+  "observed_at": "2026-12-22T21:11:14.472732+08:00",
+  "saved_at": "2026-12-22T21:35:37+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/22/21",
+  "source_raw_path": "2026-12-22/21/pc-reference/211114-472732-f2fc6b44.json.gz",
+  "source_raw_run_id": "931f2efd00e54a378e70488c57d4f55f",
+  "url": "https://m.weibo.cn/detail/5378919175816912",
+  "via": "archive_reuse"
+}
