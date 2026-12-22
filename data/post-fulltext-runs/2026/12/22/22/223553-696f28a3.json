@@ -1,0 +1,88 @@
+{
+  "already_available": 26,
+  "archive_candidates_deferred": 45313,
+  "attempted": 49,
+  "attempted_by_priority": {
+    "citation_and_search": 3,
+    "citation_only": 5,
+    "direct_citation": 1,
+    "search_only": 40
+  },
+  "candidate_memberships": 1349,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 43,
+      "native_reposts": 0,
+      "records": 43,
+      "with_followers": 43
+    },
+    "reference_maintenance": {
+      "accounts": 147,
+      "native_reposts": 0,
+      "records": 147,
+      "save_failed": 1,
+      "with_followers": 147
+    }
+  },
+  "elapsed_seconds": 128.0,
+  "fetched": 43,
+  "finished_at": "2026-12-22T22:38:01+08:00",
+  "hour": "2026/12/22/22",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 49,
+    "responses": {
+      "200": 49
+    }
+  },
+  "missing": 1459,
+  "missing_attempts": [
+    {
+      "mid": "5379041571636837",
+      "observed_at": "2026-12-22T22:36:24+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5378988329404293",
+      "observed_at": "2026-12-22T22:36:26+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5378997827668207",
+      "observed_at": "2026-12-22T22:36:28+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379002009387983",
+      "observed_at": "2026-12-22T22:36:30+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379042660581565",
+      "observed_at": "2026-12-22T22:36:32+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379042767277282",
+      "observed_at": "2026-12-22T22:36:34+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "pending": 44910,
+  "reused_archive": 21,
+  "reused_pc_reference_cards": 232,
+  "started_at": "2026-12-22T22:35:53+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 6
+  }
+}

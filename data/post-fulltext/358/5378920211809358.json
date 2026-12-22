@@ -1,0 +1,13 @@
+{
+  "body": "【\n#OpenAI攻破英伟达软件护城河#\n，GPU竞争逻辑变了？】当地时间12月21日，OpenAI宣布推出“Voyager计划”，向部分公司和研究人员提供尚未向公众开放的前沿AI模型，而首个放出的模型为GPT-Ada模型。根据OpenAI官网显示，GPT-Ada能力涵盖芯片设计、内核优化、动画与游戏开发、机器人技术等。其中芯片设计位列首位，GPT-Ada最新成果表明，AI从零设计日益复杂的芯片的能力，已经迎来了转折点。\nSemiAnalysis测评显示，GPT-Ada芯片设计能力大幅提升，其自主编写的软件栈成功绕过了英伟达大部分“软件护城河”，在这套软件栈加持下，GB300的表现已超过运行英伟达自有软件栈的Rubin芯片。以下是一些更为直观的数据：以tokens/$计算，GPT-Ada让AMD MI355X的表现最高达到英伟达目前公开最佳GB300 NVL72部署方案的2.09倍。\n在500tok/s/user的单用户输出速度下，GPT-Ada让每块GPU的吞吐量达到目前公开的最佳GB300方案的4.64倍；在tokens/$指标上，其表现甚至比目前公开的最佳Vera Rubin NVL72软件栈高出2.14倍。OpenAI估算，在处理相同流量时，GPT-Ada编写的软件有望将1亿美元的硬件支出降至最低2800万美元，具体取决于目标生成速度。此外，SemiAnalysis对OpenAI公布的Kimi K3.1 Pro测试结果进行了基准测试和验证。\n根据总拥有成本（TCO）模型，MI355X每块GPU每小时的成本为1.50美元，低于GB300的2.31美元。这也意味着，即使AMD单块GPU的吞吐量比英伟达低35%，在tokens/$指标上仍然能够实现盈亏平衡。在单用户输出速度超过300tok/s/user时，运行OpenAI软件栈的GB300 NVL72，在tokens/$指标上已超过目前公开的最佳Vera Rubin NVL72实现方案。\n在500tok/s/user速度下，Blackwell的tokens/$比Rubin高出2.14倍。即使剔除TCO方面的优势——GB300每GPU小时成本为2.31美元，Rubin为3.61美元——在相同交互性能下，Blackwell的单GPU吞吐量仍然高出37%。换言之，GPT-Ada通过重写GPU底层代码，让GPU跑出了媲美下一代硬件的性价比。（财联社）\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5378920211809358",
+  "observed_at": "2026-12-22T22:11:29.826279+08:00",
+  "saved_at": "2026-12-22T22:35:56+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/22/22",
+  "source_raw_path": "2026-12-22/22/pc-reference/221129-826279-add37b84.json.gz",
+  "source_raw_run_id": "9da1691255754124b9ba0202720c4c0c",
+  "url": "https://m.weibo.cn/detail/5378920211809358",
+  "via": "archive_reuse"
+}
