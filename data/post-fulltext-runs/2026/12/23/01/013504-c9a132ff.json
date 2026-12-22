@@ -1,0 +1,88 @@
+{
+  "already_available": 26,
+  "archive_candidates_deferred": 45651,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_and_search": 1,
+    "citation_only": 2,
+    "search_only": 57
+  },
+  "candidate_memberships": 1319,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 58,
+      "native_reposts": 0,
+      "records": 58,
+      "with_followers": 58
+    },
+    "reference_maintenance": {
+      "accounts": 147,
+      "native_reposts": 0,
+      "records": 147,
+      "with_followers": 147
+    }
+  },
+  "elapsed_seconds": 149.0,
+  "fetched": 54,
+  "finished_at": "2026-12-23T01:37:33+08:00",
+  "hour": "2026/12/23/01",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 1490,
+  "missing_attempts": [
+    {
+      "mid": "5379088741040695",
+      "observed_at": "2026-12-23T01:35:34+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379089454073967",
+      "observed_at": "2026-12-23T01:35:36+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5378559330747960",
+      "observed_at": "2026-12-23T01:35:38+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5363635390253278",
+      "observed_at": "2026-12-23T01:35:46+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5368068983227704",
+      "observed_at": "2026-12-23T01:35:49+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5378259116361266",
+      "observed_at": "2026-12-23T01:35:52+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 45205,
+  "reused_archive": 22,
+  "reused_pc_reference_cards": 162,
+  "started_at": "2026-12-23T01:35:04+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 2,
+    "no_verified_expansion": 1,
+    "returned_truncated": 3
+  }
+}
