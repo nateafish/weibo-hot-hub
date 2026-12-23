@@ -1,0 +1,89 @@
+{
+  "already_available": 17,
+  "archive_candidates_deferred": 47300,
+  "attempted": 54,
+  "attempted_by_priority": {
+    "citation_and_search": 5,
+    "citation_only": 2,
+    "direct_citation": 1,
+    "search_only": 46
+  },
+  "candidate_memberships": 1222,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 51,
+      "native_reposts": 0,
+      "records": 51,
+      "with_followers": 51
+    },
+    "reference_maintenance": {
+      "accounts": 153,
+      "native_reposts": 0,
+      "records": 153,
+      "with_followers": 153
+    }
+  },
+  "elapsed_seconds": 136.1,
+  "fetched": 48,
+  "finished_at": "2026-12-23T18:38:01+08:00",
+  "hour": "2026/12/23/18",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 54,
+    "responses": {
+      "200": 54
+    }
+  },
+  "missing": 1596,
+  "missing_attempts": [
+    {
+      "mid": "5379338524428417",
+      "observed_at": "2026-12-23T18:36:15+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379337001372834",
+      "observed_at": "2026-12-23T18:36:17+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379343402665216",
+      "observed_at": "2026-12-23T18:36:19+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379343171979981",
+      "observed_at": "2026-12-23T18:36:27+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5379332831712255",
+      "observed_at": "2026-12-23T18:36:29+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5379313550754533",
+      "observed_at": "2026-12-23T18:37:07+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    }
+  ],
+  "pending": 46746,
+  "reused_archive": 30,
+  "reused_pc_reference_cards": 268,
+  "started_at": "2026-12-23T18:35:45+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 3,
+    "no_verified_expansion": 2,
+    "returned_truncated": 1
+  }
+}
