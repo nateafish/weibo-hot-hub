@@ -69,11 +69,41 @@
   "stop": "page_limit",
   "summary": {
     "page_retries": 0,
-    "pages": 617,
-    "pages_attempted": 706,
-    "posts": 5051,
+    "pages": 623,
+    "pages_attempted": 713,
+    "posts": 5091,
     "topics_with_posts": 51
   },
+  "supplemental_observations": [
+    {
+      "finished_at": "2026-12-24T10:41:15+08:00",
+      "new_unique_posts": 40,
+      "requested_pages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "source": "dedicated_windows_posts_session",
+      "started_at": "2026-12-24T10:40:55+08:00",
+      "stop_page": 18,
+      "stop_reason": "ParseError",
+      "successful_pages": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "title": "羽绒服千万别送去干洗",
+      "topic_id": "2315228d471e7ce089acfbc5cb394eb1de8484",
+      "type": "topic_page_recovery"
+    }
+  ],
   "topics": [
     {
       "empty_pages": {
@@ -826,17 +856,45 @@
     {
       "empty_pages": {},
       "first_observed_at": "2026-12-24T10:05:00+08:00",
-      "last_observed_at": "2026-12-24T10:16:19+08:00",
+      "last_observed_at": "2026-12-24T10:41:15+08:00",
       "page_retries": 0,
-      "pages": 11,
+      "pages": 17,
       "pages_at_30_minutes": 11,
-      "pages_attempted": 12,
+      "pages_attempted": 19,
       "query": "#羽绒服千万别送去干洗#",
       "rank": 43,
       "stop": "MemoryError",
+      "supplemental_observations": [
+        {
+          "finished_at": "2026-12-24T10:41:15+08:00",
+          "new_unique_posts": 40,
+          "requested_pages": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "source": "dedicated_windows_posts_session",
+          "started_at": "2026-12-24T10:40:55+08:00",
+          "stop_page": 18,
+          "stop_reason": "ParseError",
+          "successful_pages": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "type": "topic_page_recovery"
+        }
+      ],
       "title": "羽绒服千万别送去干洗",
       "topic_id": "2315228d471e7ce089acfbc5cb394eb1de8484",
-      "unique_posts": 98
+      "unique_posts": 138
     },
     {
       "empty_pages": {},
