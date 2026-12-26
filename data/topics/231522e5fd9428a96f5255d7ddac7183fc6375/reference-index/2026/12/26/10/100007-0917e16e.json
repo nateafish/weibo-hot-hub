@@ -101,11 +101,17 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 7,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-26T02:00:30+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-26T02:00:09+00:00",
         "raw": {
           "attitudes_count": "7",
-          "comments_count": "评论",
+          "comments_count": 0,
           "reposts_count": "5"
         },
         "reposts_count": 5,
@@ -211,14 +217,24 @@
       "category": "媒体",
       "engagement": {
         "attitudes_count": 3,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-26T02:06:23+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-26T02:06:23+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-26T02:00:09+00:00",
         "raw": {
           "attitudes_count": "3",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
@@ -233,46 +249,126 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 2,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-26T02:06:23+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-26T02:06:23+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-26T02:00:09+00:00",
         "raw": {
           "attitudes_count": "2",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5380270258915074"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-26T10:30:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "兴化市融媒体中心官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-26T02:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-26T02:30:09+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-26T02:30:09+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-26T02:30:09+00:00",
+        "raw": {
+          "attitudes_count": 1,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5380302178354067"
+      "mid": "5380302178354067",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-26T10:30:09+08:00",
+            "started_at": "2026-12-26T10:30:07+08:00"
+          }
+        }
+      }
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-26T10:30:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "民政部新闻办官方微博",
+        "verified_type": 1,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 3,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-26T02:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-26T02:30:11+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-26T02:30:11+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-26T02:30:11+00:00",
+        "raw": {
+          "attitudes_count": 3,
+          "comments_count": 0,
+          "reposts_count": 1
+        },
+        "reposts_count": 1,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5380097676676959"
+      "mid": "5380097676676959",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-26T10:30:11+08:00",
+            "started_at": "2026-12-26T10:30:09+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -283,11 +379,17 @@
       "category": "认证用户",
       "engagement": {
         "attitudes_count": 8,
-        "comments_count": null,
+        "comments_count": 0,
+        "field_observations": {
+          "comments_count": {
+            "observed_at": "2026-12-26T02:07:41+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-26T02:00:09+00:00",
         "raw": {
           "attitudes_count": "8",
-          "comments_count": "评论",
+          "comments_count": 0,
           "reposts_count": "4"
         },
         "reposts_count": 4,
@@ -297,18 +399,53 @@
       "mid": "5380043633332585"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-26T10:30:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中国环境报官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 0,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-26T02:30:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-26T02:30:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-26T02:30:13+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-26T02:30:13+00:00",
+        "raw": {
+          "attitudes_count": 0,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5380301622608868"
+      "mid": "5380301622608868",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-26T10:30:13+08:00",
+            "started_at": "2026-12-26T10:30:11+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -598,5 +735,5 @@
     }
   ],
   "reported_count": 28,
-  "resolved_count": 25
+  "resolved_count": 28
 }
