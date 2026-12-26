@@ -5,15 +5,41 @@
   "captured_at": "2026-12-26T01:59:28+08:00",
   "posts": [
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-26T01:04:49+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中新经纬官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 102,
+        "comments_count": 36,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-25T17:04:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-25T17:04:49+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-25T17:04:49+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-25T17:04:49+00:00",
+        "raw": {
+          "attitudes_count": 102,
+          "comments_count": 36,
+          "reposts_count": 2
+        },
+        "reposts_count": 2,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5380097742996757"
@@ -1042,5 +1068,5 @@
     }
   ],
   "reported_count": 74,
-  "resolved_count": 0
+  "resolved_count": 1
 }
