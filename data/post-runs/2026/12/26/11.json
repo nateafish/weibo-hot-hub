@@ -1,0 +1,984 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 608,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 14,
+    "pages_per_topic_min": 1,
+    "posts": 4927,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-26T11:00:00+08:00",
+  "collector": {
+    "batch_id": "983855b59b0241d0bcb9657b8fe475c6",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 880,
+    "eligible_mids": 75,
+    "expanded_observations": 3,
+    "requests": 3,
+    "reused_observations": {
+      "archive_reuse": 34,
+      "pc_reference_raw": 41
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1315.4,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 4927,
+        "zero": 2079
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 4927,
+        "zero": 2458
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 4927,
+        "zero": 3997
+      },
+      "views_count": {
+        "null": 4927,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 4927
+  },
+  "finished_at": "2026-12-26T11:21:58+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 231,
+    "reused": 77
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-26T11:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 608,
+    "pages_attempted": 710,
+    "posts": 4927,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:00:39+08:00",
+      "last_observed_at": "2026-12-26T11:21:13+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#以实际行动迎接党的二十一大胜利召开#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "以实际行动迎接党的二十一大胜利召开",
+      "topic_id": "231522e5fd9428a96f5255d7ddac7183fc6375",
+      "unique_posts": 178
+    },
+    {
+      "empty_pages": {
+        "5": "no_new_results",
+        "7": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T11:00:31+08:00",
+      "last_observed_at": "2026-12-26T11:21:13+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#后会友期节目组太傲慢了#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "后会友期节目组太傲慢了",
+      "topic_id": "2315229620384672090f5ca7196d9b8e8d6b5b",
+      "unique_posts": 110
+    },
+    {
+      "empty_pages": {
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:00:47+08:00",
+      "last_observed_at": "2026-12-26T11:19:21+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#在编教师直播间大肆宣扬教师身份#",
+      "rank": 2,
+      "stop": "consecutive_empty_pages",
+      "title": "在编教师直播间大肆宣扬教师身份",
+      "topic_id": "231522f656e548cf7f08c854a731381fd9c4d9",
+      "unique_posts": 129
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:01+08:00",
+      "last_observed_at": "2026-12-26T11:05:40+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#30项硬举措护航民营经济#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "30项硬举措护航民营经济",
+      "topic_id": "231522b7d5634ecd617fae43d61073c51c4c66",
+      "unique_posts": 18
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:00:54+08:00",
+      "last_observed_at": "2026-12-26T11:21:16+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "詹姆斯vs詹姆斯",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "詹姆斯vs詹姆斯",
+      "topic_id": "231522f96e28d87986b67827e9e2523b66dd2a",
+      "unique_posts": 174
+    },
+    {
+      "empty_pages": {
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:13+08:00",
+      "last_observed_at": "2026-12-26T11:20:42+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#中国AI公司拒绝向Anthropic授权#",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "中国AI公司拒绝向Anthropic授权",
+      "topic_id": "231522dd4f0ed390982f8f21ce51f7800be817",
+      "unique_posts": 160
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:18+08:00",
+      "last_observed_at": "2026-12-26T11:21:19+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "厉娜 想和好",
+      "rank": 6,
+      "stop": "page_limit",
+      "title": "厉娜 想和好",
+      "topic_id": "2315229bc1fe0af5dcefdc9d9006852db8011f",
+      "unique_posts": 136
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:28+08:00",
+      "last_observed_at": "2026-12-26T11:08:16+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#詹姆斯说根本不敢想能和儿子对决#",
+      "rank": 7,
+      "stop": "consecutive_empty_pages",
+      "title": "詹姆斯说根本不敢想能和儿子对决",
+      "topic_id": "231522cbab90321a2b35bb52978665b67e3f2a",
+      "unique_posts": 32
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:34+08:00",
+      "last_observed_at": "2026-12-26T11:10:43+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#89岁院士直言不喜欢中国最帅院士称号#",
+      "rank": 8,
+      "stop": "consecutive_empty_pages",
+      "title": "89岁院士直言不喜欢中国最帅院士称号",
+      "topic_id": "231522c82e52b1ac0a812803fda537ac50c216",
+      "unique_posts": 52
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:01:39+08:00",
+      "last_observed_at": "2026-12-26T11:21:21+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "人类简史作者预言AI两种结局",
+      "rank": 9,
+      "stop": "page_limit",
+      "title": "人类简史作者预言AI两种结局",
+      "topic_id": "2315220349b4605ca930de9dbae9e05e9d4e61",
+      "unique_posts": 184
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:01:44+08:00",
+      "last_observed_at": "2026-12-26T11:21:22+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#詹姆斯布朗尼首次父子对决#",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "詹姆斯布朗尼首次父子对决",
+      "topic_id": "2315220e5b3e4659621423cc558ad392185623",
+      "unique_posts": 163
+    },
+    {
+      "empty_pages": {
+        "20": "no_more_results",
+        "3": "no_new_results",
+        "8": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:47+08:00",
+      "last_observed_at": "2026-12-26T11:20:47+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "拆迁款487万不买房住酒店",
+      "rank": 11,
+      "stop": "page_limit",
+      "title": "拆迁款487万不买房住酒店",
+      "topic_id": "2315227ed783fcccc26add6d4d5fa7c8054ed3",
+      "unique_posts": 90
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:55+08:00",
+      "last_observed_at": "2026-12-26T11:17:25+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#乒超空座率近九成#",
+      "rank": 12,
+      "stop": "consecutive_empty_pages",
+      "title": "乒超空座率近九成",
+      "topic_id": "231522f122ee3a568b7fbf7168bab6def88736",
+      "unique_posts": 115
+    },
+    {
+      "empty_pages": {
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:01:58+08:00",
+      "last_observed_at": "2026-12-26T11:18:51+08:00",
+      "page_retries": 0,
+      "pages": 16,
+      "pages_at_30_minutes": 16,
+      "pages_attempted": 19,
+      "query": "#李勒优的拼豆店比晋妈的面馆生意好#",
+      "rank": 13,
+      "stop": "consecutive_empty_pages",
+      "title": "李勒优的拼豆店比晋妈的面馆生意好",
+      "topic_id": "231522f372658c3d8be5823ac905480a122b76",
+      "unique_posts": 128
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:02:12+08:00",
+      "last_observed_at": "2026-12-26T11:21:25+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "月薪5000未来年收入100万",
+      "rank": 14,
+      "stop": "page_limit",
+      "title": "月薪5000未来年收入100万",
+      "topic_id": "2315220129515d7633a33fe05763298dfddfde",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:02:14+08:00",
+      "last_observed_at": "2026-12-26T11:21:28+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#黄多多在妈妈的镜头下更漂亮了#",
+      "rank": 15,
+      "stop": "page_limit",
+      "title": "黄多多在妈妈的镜头下更漂亮了",
+      "topic_id": "2315225d0ec2a920efe3a653505567972315db",
+      "unique_posts": 156
+    },
+    {
+      "empty_pages": {
+        "20": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T11:02:20+08:00",
+      "last_observed_at": "2026-12-26T11:20:54+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "詹姆斯打詹姆斯",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "詹姆斯打詹姆斯",
+      "topic_id": "231522c17543f1f0a140ab9d47453620f413d4",
+      "unique_posts": 115
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:02:28+08:00",
+      "last_observed_at": "2026-12-26T11:21:31+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "李登科 张昊玥",
+      "rank": 17,
+      "stop": "page_limit",
+      "title": "李登科 张昊玥",
+      "topic_id": "231522d8e8ac8fe8dc12eb1eb00c8fe4385ac1",
+      "unique_posts": 153
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:02:40+08:00",
+      "last_observed_at": "2026-12-26T11:06:03+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#校方回应乡镇女教师厕所烧炭身亡#",
+      "rank": 18,
+      "stop": "consecutive_empty_pages",
+      "title": "校方回应乡镇女教师厕所烧炭身亡",
+      "topic_id": "2315226a5134e15b8669f257164d765bbfd8d9",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "19": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T11:02:39+08:00",
+      "last_observed_at": "2026-12-26T11:21:31+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "我们生活在南京",
+      "rank": 19,
+      "stop": "page_limit",
+      "title": "我们生活在南京",
+      "topic_id": "2315227d20da11683b1903921518e2e633410d",
+      "unique_posts": 141
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:02:49+08:00",
+      "last_observed_at": "2026-12-26T11:09:50+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#中际旭创A股股价创年内新低#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "中际旭创A股股价创年内新低",
+      "topic_id": "2315222a9ea6d739a9e9787ae6928d3806c4fa",
+      "unique_posts": 47
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:02:49+08:00",
+      "last_observed_at": "2026-12-26T11:08:37+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "年入24万表妹攒50万借500",
+      "rank": 21,
+      "stop": "consecutive_empty_pages",
+      "title": "年入24万表妹攒50万借500",
+      "topic_id": "2315228a11606f702a28729fe7f5a806f81833",
+      "unique_posts": 37
+    },
+    {
+      "empty_pages": {
+        "12": "no_new_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:02:59+08:00",
+      "last_observed_at": "2026-12-26T11:15:23+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "误扔女友陪了20年的兔子",
+      "rank": 22,
+      "stop": "consecutive_empty_pages",
+      "title": "误扔女友陪了20年的兔子",
+      "topic_id": "231522bf90083b2d675ecd3b198a0ce31f2b49",
+      "unique_posts": 102
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:02:54+08:00",
+      "last_observed_at": "2026-12-26T11:21:33+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "认不出张佳宁了",
+      "rank": 23,
+      "stop": "page_limit",
+      "title": "认不出张佳宁了",
+      "topic_id": "2315227564d15359b5f3850ba5843ef673ed7c",
+      "unique_posts": 182
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:03:07+08:00",
+      "last_observed_at": "2026-12-26T11:21:35+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "紫色大丽花",
+      "rank": 24,
+      "stop": "page_limit",
+      "title": "紫色大丽花",
+      "topic_id": "231522fbad4bfe4409d893b1c4f268b1207f21",
+      "unique_posts": 150
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:03:09+08:00",
+      "last_observed_at": "2026-12-26T11:21:36+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "许飞给厉娜写信 赛级文青的文采",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "许飞给厉娜写信 赛级文青的文采",
+      "topic_id": "2315224eedfacf8644c41ad3b896d765586ce2",
+      "unique_posts": 161
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:09+08:00",
+      "last_observed_at": "2026-12-26T11:08:44+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#不吃饿啊常驻阵容#",
+      "rank": 26,
+      "stop": "consecutive_empty_pages",
+      "title": "不吃饿啊常驻阵容",
+      "topic_id": "231522214b546e0ca9824f12f03e9cf83e130f",
+      "unique_posts": 35
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:03:20+08:00",
+      "last_observed_at": "2026-12-26T11:21:37+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "上班后理解微信名用真名了",
+      "rank": 27,
+      "stop": "page_limit",
+      "title": "上班后理解微信名用真名了",
+      "topic_id": "2315220df9f7f8a3242adbd6ed4e147e5556e2",
+      "unique_posts": 177
+    },
+    {
+      "empty_pages": {
+        "14": "no_more_results",
+        "15": "no_more_results",
+        "16": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:21+08:00",
+      "last_observed_at": "2026-12-26T11:16:59+08:00",
+      "page_retries": 0,
+      "pages": 13,
+      "pages_at_30_minutes": 13,
+      "pages_attempted": 16,
+      "query": "#刘浩存全素颜出演美顺与长生#",
+      "rank": 28,
+      "stop": "consecutive_empty_pages",
+      "title": "刘浩存全素颜出演美顺与长生",
+      "topic_id": "2315221d92cf4ab6e55c4bf140ee3adc03cce6",
+      "unique_posts": 110
+    },
+    {
+      "empty_pages": {
+        "2": "no_new_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:33+08:00",
+      "last_observed_at": "2026-12-26T11:03:33+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#重温毛主席向人民挥手的珍贵画面#",
+      "rank": 29,
+      "stop": "consecutive_empty_pages",
+      "title": "重温毛主席向人民挥手的珍贵画面",
+      "topic_id": "231522fdd15aea0dbd37cc14500560b23e8bcf",
+      "unique_posts": 9
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:31+08:00",
+      "last_observed_at": "2026-12-26T11:07:36+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#德国女子巴黎独行1小时遭多次搭讪#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "德国女子巴黎独行1小时遭多次搭讪",
+      "topic_id": "2315229d7b78b43016f81c53d42dda1bcd1358",
+      "unique_posts": 22
+    },
+    {
+      "empty_pages": {
+        "13": "no_new_results",
+        "20": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:38+08:00",
+      "last_observed_at": "2026-12-26T11:21:02+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "cp33",
+      "rank": 31,
+      "stop": "page_limit",
+      "title": "cp33",
+      "topic_id": "2315229f3106dd3f81d44eccd8652e5fd11d3e",
+      "unique_posts": 131
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:45+08:00",
+      "last_observed_at": "2026-12-26T11:06:24+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#晴雯扮演者安雯讣告#",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "晴雯扮演者安雯讣告",
+      "topic_id": "2315224103d021dd5a5cd32bd6f418b35b7da9",
+      "unique_posts": 17
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:49+08:00",
+      "last_observed_at": "2026-12-26T11:10:08+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#婴儿双眼皮贴涉事商家成立不足1年#",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "婴儿双眼皮贴涉事商家成立不足1年",
+      "topic_id": "231522abf78dff56c3736490737a5b7e939766",
+      "unique_posts": 41
+    },
+    {
+      "empty_pages": {
+        "14": "no_new_results",
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:00+08:00",
+      "last_observed_at": "2026-12-26T11:19:08+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 19,
+      "query": "#请原地结婚官宣任宥纶郑合惠子#",
+      "rank": 34,
+      "stop": "consecutive_empty_pages",
+      "title": "请原地结婚官宣任宥纶郑合惠子",
+      "topic_id": "2315227e467838aab8f7b9a41a794c8220fc25",
+      "unique_posts": 96
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:03:54+08:00",
+      "last_observed_at": "2026-12-26T11:06:28+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#马嘉祺新剧写给张子枫的信#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "马嘉祺新剧写给张子枫的信",
+      "topic_id": "231522bb132e563876b92c19a41eca214ded59",
+      "unique_posts": 23
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:05+08:00",
+      "last_observed_at": "2026-12-26T11:13:12+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "#马思纯李沁吃瓜王天辰郭晓婷#",
+      "rank": 36,
+      "stop": "consecutive_empty_pages",
+      "title": "马思纯李沁吃瓜王天辰郭晓婷",
+      "topic_id": "2315227c5af54f0ba77af9553a1f7ee5d75f26",
+      "unique_posts": 71
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:02+08:00",
+      "last_observed_at": "2026-12-26T11:06:31+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#里夫斯模仿詹姆斯逗笑老詹#",
+      "rank": 37,
+      "stop": "consecutive_empty_pages",
+      "title": "里夫斯模仿詹姆斯逗笑老詹",
+      "topic_id": "2315228b42cc5bb0b4f162cd09188e2df0b2c3",
+      "unique_posts": 15
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:21+08:00",
+      "last_observed_at": "2026-12-26T11:07:47+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#詹姆斯赛后和湖人球员一一拥抱#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "詹姆斯赛后和湖人球员一一拥抱",
+      "topic_id": "231522a8e0a6a33761ebe73cde0dda7621e8e4",
+      "unique_posts": 26
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:04:19+08:00",
+      "last_observed_at": "2026-12-26T11:21:40+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#罗文姬女士85岁仍是韩剧一线#",
+      "rank": 39,
+      "stop": "page_limit",
+      "title": "罗文姬女士85岁仍是韩剧一线",
+      "topic_id": "23152244a24bc519e51e3b8ba221e165eae740",
+      "unique_posts": 182
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:24+08:00",
+      "last_observed_at": "2026-12-26T11:06:35+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#李雪琴一顿吃十个菜#",
+      "rank": 40,
+      "stop": "consecutive_empty_pages",
+      "title": "李雪琴一顿吃十个菜",
+      "topic_id": "2315225c6734f3070506ebad8a7c577a0db505",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:04:39+08:00",
+      "last_observed_at": "2026-12-26T11:21:42+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#金晨曾回应庆余年2叶灵儿换角事件#",
+      "rank": 41,
+      "stop": "page_limit",
+      "title": "金晨曾回应庆余年2叶灵儿换角事件",
+      "topic_id": "2315228025c06bc76b0ba9d0c761547b4a8a28",
+      "unique_posts": 177
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:40+08:00",
+      "last_observed_at": "2026-12-26T11:09:07+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "夫妻减肥背刺起来有多狠",
+      "rank": 42,
+      "stop": "consecutive_empty_pages",
+      "title": "夫妻减肥背刺起来有多狠",
+      "topic_id": "231522794863a6b5aa2da4b9d39e3df3b6ee35",
+      "unique_posts": 40
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:55+08:00",
+      "last_observed_at": "2026-12-26T11:10:22+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#妈妈被孩子当众说丑崩溃流泪#",
+      "rank": 43,
+      "stop": "consecutive_empty_pages",
+      "title": "妈妈被孩子当众说丑崩溃流泪",
+      "topic_id": "2315229d50383219aa96af919280565f5fcd2b",
+      "unique_posts": 48
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T11:04:47+08:00",
+      "last_observed_at": "2026-12-26T11:21:43+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "纯稚",
+      "rank": 44,
+      "stop": "page_limit",
+      "title": "纯稚",
+      "topic_id": "2315222a1ffa04e45b2a875640324b04f7ec03",
+      "unique_posts": 155
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:04:59+08:00",
+      "last_observed_at": "2026-12-26T11:17:51+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#张萌现场替马天宇追星周迅#",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "张萌现场替马天宇追星周迅",
+      "topic_id": "231522f7123894b8ba61eddf235e952e4471f7",
+      "unique_posts": 119
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:05:05+08:00",
+      "last_observed_at": "2026-12-26T11:07:58+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "都吃不起一份饺子了还在那嘚瑟",
+      "rank": 46,
+      "stop": "consecutive_empty_pages",
+      "title": "都吃不起一份饺子了还在那嘚瑟",
+      "topic_id": "231522633a6df30113f3391862cbb0ade2a818",
+      "unique_posts": 25
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:05:16+08:00",
+      "last_observed_at": "2026-12-26T11:06:45+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#金价暴跌核心原因#",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "金价暴跌核心原因",
+      "topic_id": "23152247dcf1c612dff579707dbe8862a56f16",
+      "unique_posts": 13
+    },
+    {
+      "empty_pages": {
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:05:20+08:00",
+      "last_observed_at": "2026-12-26T11:19:55+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "唐斯垫脚文班亚马",
+      "rank": 48,
+      "stop": "consecutive_empty_pages",
+      "title": "唐斯垫脚文班亚马",
+      "topic_id": "23152260f395e348a4cb825bfccfd6d443d3dd",
+      "unique_posts": 159
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:05:34+08:00",
+      "last_observed_at": "2026-12-26T11:13:22+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "#北京河北要通地铁了#",
+      "rank": 49,
+      "stop": "consecutive_empty_pages",
+      "title": "北京河北要通地铁了",
+      "topic_id": "231522df1533e1a9ad4f4f1e21b4dea77181f0",
+      "unique_posts": 73
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T11:05:28+08:00",
+      "last_observed_at": "2026-12-26T11:10:31+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#詹姆斯罚球时遭湖人主场球迷狂嘘#",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "詹姆斯罚球时遭湖人主场球迷狂嘘",
+      "topic_id": "231522a649f901c006e086c0ab9fe121b1d467",
+      "unique_posts": 41
+    }
+  ],
+  "unresolved_topics": []
+}
