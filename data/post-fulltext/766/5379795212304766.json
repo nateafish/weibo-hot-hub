@@ -1,0 +1,11 @@
+{
+  "body": "据 Windows Central 今日报道，GitHub 开发者 mr-Native 开源了 PSWloader 项目，可让索尼 PlayStation 5 游戏主机原生运行 Win11，将主机变成一台基于 AMD 硬件的 Windows 游戏 PC。\n该项目不依赖虚拟机，也不需要模拟运行 Windows，而是通过定制 UEFI 固件和专用驱动，让 Windows 直通 PS5 硬件。\n根据 GitHub 文档，该工具支持 PS5 光驱版和数字版 10.00 至 13.60 版本系统，以及 PS5 Pro 11.00 至 13.60 版本系统，旧版固件尚未得到正式支持。\nPSWloader 的工作原理是先在 PS5 上加载定制 UEFI 固件，再启动标准 Windows Boot Manager，用户可以通过微软官方 Windows 11 ISO 安装系统。整个过程不涉及虚拟机，Windows 内核也无需修改，Secure Boot 和 TPM 2.0 均可保持启用状态。\n在硬件支持方面，PSWloader 能够调用 PS5 的 AMD 处理器全部 8 颗核心 16 线程，并提供 DirectX 11、DirectX 12 Ultimate、Vulkan 和 OpenGL 4.6 图形接口支持（项目使用基于 AMDGPU-WDDM 的定制显卡驱动栈，实现 PS5 GPU 的硬件加速）。\n除图形功能外，该项目还支持 HDMI 输出及音频、以太网、Wi-Fi、蓝牙和 USB 外设。PS5 原装 DualSense 手柄也可以通过无线方式连接 Windows，可同步主机 GameOS 中保存的手柄配对信息。\n#午餐肉是王楚然在现发的代称#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-25T05:37:04+08:00",
+  "mid": "5379795212304766",
+  "observed_at": "2026-12-25T05:37:06+08:00",
+  "saved_at": "2026-12-25T05:37:06+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5379795212304766",
+  "via": "fulltext_maintenance"
+}
