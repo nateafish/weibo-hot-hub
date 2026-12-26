@@ -1,0 +1,963 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 682,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 16,
+    "pages_per_topic_min": 1,
+    "posts": 5460,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-26T20:00:00+08:00",
+  "collector": {
+    "batch_id": "69c1c67359694759bec5bee580f8ac42",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 867,
+    "eligible_mids": 33,
+    "expanded_observations": 0,
+    "requests": 0,
+    "reused_observations": {
+      "archive_reuse": 15,
+      "pc_reference_raw": 19
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1364.4,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 5460,
+        "zero": 2159
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 5460,
+        "zero": 2817
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 5460,
+        "zero": 4439
+      },
+      "views_count": {
+        "null": 5460,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 5460
+  },
+  "finished_at": "2026-12-26T20:22:47+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 188,
+    "reused": 58
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-26T20:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 682,
+    "pages_attempted": 770,
+    "posts": 5460,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:00:36+08:00",
+      "last_observed_at": "2026-12-26T20:04:56+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#三兴三旺这就是人民群众的美好愿望#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "三兴三旺这就是人民群众的美好愿望",
+      "topic_id": "231522b143a4f7474da20cc7879cd932b24b5e",
+      "unique_posts": 17
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "14": "no_new_results",
+        "15": "no_new_results",
+        "16": "no_new_results",
+        "7": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T20:00:22+08:00",
+      "last_observed_at": "2026-12-26T20:16:51+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 16,
+      "query": "#白小纯转会挂牌#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "白小纯转会挂牌",
+      "topic_id": "231522560c622705b1059f47fe69209d3ef5e6",
+      "unique_posts": 71
+    },
+    {
+      "empty_pages": {
+        "18": "no_new_results",
+        "6": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T20:00:30+08:00",
+      "last_observed_at": "2026-12-26T20:22:05+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "#PEL选手挂牌名单公示#",
+      "rank": 2,
+      "stop": "page_limit",
+      "title": "PEL选手挂牌名单公示",
+      "topic_id": "231522f84a8b199d5285e9f18b7505ae467106",
+      "unique_posts": 123
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:00:50+08:00",
+      "last_observed_at": "2026-12-26T20:06:15+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#元旦临近各地消费市场暖意浓#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "元旦临近各地消费市场暖意浓",
+      "topic_id": "23152268951d482c688559e2d4b82acaa80258",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:00:56+08:00",
+      "last_observed_at": "2026-12-26T20:22:05+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#豆包反复提醒男子就医查出颅内出血#",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "豆包反复提醒男子就医查出颅内出血",
+      "topic_id": "231522be2d9227283304824591309b062c5466",
+      "unique_posts": 183
+    },
+    {
+      "empty_pages": {
+        "16": "no_more_results",
+        "17": "no_more_results",
+        "18": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:01:06+08:00",
+      "last_observed_at": "2026-12-26T20:18:35+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 18,
+      "query": "#女子捡2.7万元手机称损坏已丢弃#",
+      "rank": 5,
+      "stop": "consecutive_empty_pages",
+      "title": "女子捡2.7万元手机称损坏已丢弃",
+      "topic_id": "2315220e0bc3058358668ce4b3ce19cb594aeb",
+      "unique_posts": 109
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:14+08:00",
+      "last_observed_at": "2026-12-26T20:22:07+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "现在就出发",
+      "rank": 6,
+      "stop": "page_limit",
+      "title": "现在就出发",
+      "topic_id": "231522ebc4a6bc810b42c0d6b455c3cf10a2a5",
+      "unique_posts": 155
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:01:15+08:00",
+      "last_observed_at": "2026-12-26T20:17:50+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#王者瑶霜冬藏皮肤PV#",
+      "rank": 7,
+      "stop": "consecutive_empty_pages",
+      "title": "王者瑶霜冬藏皮肤PV",
+      "topic_id": "231522de63c174c509710ab1fc38bd2a00dc08",
+      "unique_posts": 99
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:24+08:00",
+      "last_observed_at": "2026-12-26T20:22:08+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "刺激杯",
+      "rank": 8,
+      "stop": "page_limit",
+      "title": "刺激杯",
+      "topic_id": "231522487d48a37797c4390a3a95c3a1ca7c9f",
+      "unique_posts": 157
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "12": "no_new_results",
+        "13": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T20:01:27+08:00",
+      "last_observed_at": "2026-12-26T20:14:17+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 13,
+      "query": "为什么戴智能手表的人越来越多了",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "为什么戴智能手表的人越来越多了",
+      "topic_id": "231522d8687841f0cd98c23aee41d273942340",
+      "unique_posts": 56
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:36+08:00",
+      "last_observed_at": "2026-12-26T20:22:10+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "四川泸州地震",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "四川泸州地震",
+      "topic_id": "231522d576eebbe2c25c817a2d6ceacbf09280",
+      "unique_posts": 163
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:40+08:00",
+      "last_observed_at": "2026-12-26T20:22:11+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "古巴",
+      "rank": 11,
+      "stop": "page_limit",
+      "title": "古巴",
+      "topic_id": "231522b585ac9ff1be7a9183a1321da9648c18",
+      "unique_posts": 156
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:41+08:00",
+      "last_observed_at": "2026-12-26T20:22:13+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "迪士尼在逃公主",
+      "rank": 12,
+      "stop": "page_limit",
+      "title": "迪士尼在逃公主",
+      "topic_id": "2315223bb65d209e8e35a148c34705b1d309e6",
+      "unique_posts": 108
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:52+08:00",
+      "last_observed_at": "2026-12-26T20:22:15+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#一个综艺咋闹成这样了#",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "一个综艺咋闹成这样了",
+      "topic_id": "231522033fb7482276a2b6a50fed008a2fd827",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:01:54+08:00",
+      "last_observed_at": "2026-12-26T20:19:34+08:00",
+      "page_retries": 0,
+      "pages": 16,
+      "pages_at_30_minutes": 16,
+      "pages_attempted": 19,
+      "query": "#金价暴跌金饰还卖1095元#",
+      "rank": 14,
+      "stop": "consecutive_empty_pages",
+      "title": "金价暴跌金饰还卖1095元",
+      "topic_id": "231522e472df9a1631adb4a847a03cf2790fc3",
+      "unique_posts": 137
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:01:58+08:00",
+      "last_observed_at": "2026-12-26T20:22:16+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "上海打车5公里加价180元仍没车",
+      "rank": 15,
+      "stop": "page_limit",
+      "title": "上海打车5公里加价180元仍没车",
+      "topic_id": "2315222dd068b44caa20aa76c25316ec5fe67b",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:02:03+08:00",
+      "last_observed_at": "2026-12-26T20:22:18+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "10元咖啡10元肠粉100块没了",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "10元咖啡10元肠粉100块没了",
+      "topic_id": "23152267a4cf043a265e669c5d5c120b368693",
+      "unique_posts": 175
+    },
+    {
+      "empty_pages": {
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:02:07+08:00",
+      "last_observed_at": "2026-12-26T20:20:21+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#周佑凌说在弥补柳柳了#",
+      "rank": 17,
+      "stop": "consecutive_empty_pages",
+      "title": "周佑凌说在弥补柳柳了",
+      "topic_id": "2315225afffadb7ae9c124138a94c3dd9f771f",
+      "unique_posts": 155
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:02:13+08:00",
+      "last_observed_at": "2026-12-26T20:22:20+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "海底捞 金晨",
+      "rank": 18,
+      "stop": "page_limit",
+      "title": "海底捞 金晨",
+      "topic_id": "231522f98491249b751dd7be08b31a49ef9d3d",
+      "unique_posts": 161
+    },
+    {
+      "empty_pages": {
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T20:02:12+08:00",
+      "last_observed_at": "2026-12-26T20:22:21+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#白小纯青稚33雕稳健跨年陪看#",
+      "rank": 19,
+      "stop": "page_limit",
+      "title": "白小纯青稚33雕稳健跨年陪看",
+      "topic_id": "231522adc52c6af31f454bb79962c532afd44f",
+      "unique_posts": 143
+    },
+    {
+      "empty_pages": {
+        "13": "no_more_results",
+        "14": "no_more_results",
+        "15": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:02:19+08:00",
+      "last_observed_at": "2026-12-26T20:16:24+08:00",
+      "page_retries": 0,
+      "pages": 12,
+      "pages_at_30_minutes": 12,
+      "pages_attempted": 15,
+      "query": "#个人所得税APP更名个人税费#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "个人所得税APP更名个人税费",
+      "topic_id": "2315225d36cf28f438f0e68938c3a66e412e0b",
+      "unique_posts": 98
+    },
+    {
+      "empty_pages": {
+        "16": "no_more_results",
+        "17": "no_more_results",
+        "18": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:02:31+08:00",
+      "last_observed_at": "2026-12-26T20:18:58+08:00",
+      "page_retries": 0,
+      "pages": 15,
+      "pages_at_30_minutes": 15,
+      "pages_attempted": 18,
+      "query": "#车船税明年有重要调整#",
+      "rank": 21,
+      "stop": "consecutive_empty_pages",
+      "title": "车船税明年有重要调整",
+      "topic_id": "2315225d09952b37851370197b2836b23343e0",
+      "unique_posts": 130
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:02:28+08:00",
+      "last_observed_at": "2026-12-26T20:22:23+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#林更新虞书欣澄清恋情传闻#",
+      "rank": 22,
+      "stop": "page_limit",
+      "title": "林更新虞书欣澄清恋情传闻",
+      "topic_id": "231522313fdfd545ddc612e90d6080ee241909",
+      "unique_posts": 165
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:02:38+08:00",
+      "last_observed_at": "2026-12-26T20:22:24+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "海底捞午餐肉卖得更好了",
+      "rank": 23,
+      "stop": "page_limit",
+      "title": "海底捞午餐肉卖得更好了",
+      "topic_id": "231522b04b70ca28770f66c7e8ba6a11553ed6",
+      "unique_posts": 179
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:02:38+08:00",
+      "last_observed_at": "2026-12-26T20:02:38+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "韩国前总统千金离婚分走47亿",
+      "rank": 24,
+      "stop": "consecutive_empty_pages",
+      "title": "韩国前总统千金离婚分走47亿",
+      "topic_id": "231522c5ec7e89e92ded9d03e4068a5027e215",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:02:53+08:00",
+      "last_observed_at": "2026-12-26T20:22:26+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#颜如晶减肥3年省下14万饭钱#",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "颜如晶减肥3年省下14万饭钱",
+      "topic_id": "231522b7bb4629c62dcab1610db9e017863779",
+      "unique_posts": 137
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:02:55+08:00",
+      "last_observed_at": "2026-12-26T20:22:27+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "金晨 王楚然",
+      "rank": 26,
+      "stop": "page_limit",
+      "title": "金晨 王楚然",
+      "topic_id": "2315223e76fcf3449c86a90c1a6490a34c0467",
+      "unique_posts": 157
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:02:56+08:00",
+      "last_observed_at": "2026-12-26T20:10:30+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "PEL转会塔罗牌失效",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "PEL转会塔罗牌失效",
+      "topic_id": "2315225dd386ca422c5a096ee31f6665cfde93",
+      "unique_posts": 42
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:03:09+08:00",
+      "last_observed_at": "2026-12-26T20:22:29+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "剧版哈利波特 细节",
+      "rank": 28,
+      "stop": "page_limit",
+      "title": "剧版哈利波特 细节",
+      "topic_id": "2315222e99f7dbdd5c99af2636161650d100e2",
+      "unique_posts": 177
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:03:16+08:00",
+      "last_observed_at": "2026-12-26T20:22:31+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#美国一AI公司囤了850吨实体书#",
+      "rank": 29,
+      "stop": "page_limit",
+      "title": "美国一AI公司囤了850吨实体书",
+      "topic_id": "2315227858a55cebb52d6d5ade7c4f8b0ff992",
+      "unique_posts": 179
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:03:18+08:00",
+      "last_observed_at": "2026-12-26T20:10:35+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#周震南在浙江打游戏打到飞起#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "周震南在浙江打游戏打到飞起",
+      "topic_id": "231522ef4a57d19b5331a339a5517e30102231",
+      "unique_posts": 50
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:03:21+08:00",
+      "last_observed_at": "2026-12-26T20:22:32+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#瑶新皮肤像贵族好礼成精#",
+      "rank": 31,
+      "stop": "page_limit",
+      "title": "瑶新皮肤像贵族好礼成精",
+      "topic_id": "231522f4569c0f9eb02f7d5b49a7716253f211",
+      "unique_posts": 155
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:03:22+08:00",
+      "last_observed_at": "2026-12-26T20:22:34+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "厉娜 音乐节",
+      "rank": 32,
+      "stop": "page_limit",
+      "title": "厉娜 音乐节",
+      "topic_id": "2315223b605f2faa1cd7d84e5e1ddfe14c0321",
+      "unique_posts": 130
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:03:26+08:00",
+      "last_observed_at": "2026-12-26T20:08:13+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#天霸刺激杯淘汰榜霸榜#",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "天霸刺激杯淘汰榜霸榜",
+      "topic_id": "231522bf21a5c1cbe41f89e233d49a7156daa1",
+      "unique_posts": 32
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:03:29+08:00",
+      "last_observed_at": "2026-12-26T20:22:34+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#青稚淘汰榜第二#",
+      "rank": 34,
+      "stop": "page_limit",
+      "title": "青稚淘汰榜第二",
+      "topic_id": "231522e3fdd1a71c3b211d5f18630eb654b896",
+      "unique_posts": 163
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:03:33+08:00",
+      "last_observed_at": "2026-12-26T20:05:47+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#体坛挂牌名单#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "体坛挂牌名单",
+      "topic_id": "23152273997a5844d9a5811d208623063438df",
+      "unique_posts": 19
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:03:40+08:00",
+      "last_observed_at": "2026-12-26T20:22:37+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "宫百万 葱姜蒜",
+      "rank": 36,
+      "stop": "page_limit",
+      "title": "宫百万 葱姜蒜",
+      "topic_id": "2315228098840d520dcbacd5039f35fae626c5",
+      "unique_posts": 177
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:03:42+08:00",
+      "last_observed_at": "2026-12-26T20:22:37+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "天霸",
+      "rank": 37,
+      "stop": "page_limit",
+      "title": "天霸",
+      "topic_id": "23152270aa6176d7f3fa73a9e86aac9487ef5c",
+      "unique_posts": 134
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:03:52+08:00",
+      "last_observed_at": "2026-12-26T20:08:22+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#林更新模仿虞书欣饭撒像中风#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "林更新模仿虞书欣饭撒像中风",
+      "topic_id": "2315226c677fc44b9779513a44ac969e961079",
+      "unique_posts": 32
+    },
+    {
+      "empty_pages": {
+        "6": "no_new_results",
+        "7": "no_new_results",
+        "8": "no_new_results"
+      },
+      "first_observed_at": "2026-12-26T20:03:56+08:00",
+      "last_observed_at": "2026-12-26T20:09:35+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "王者荣耀",
+      "rank": 39,
+      "stop": "consecutive_empty_pages",
+      "title": "王者荣耀",
+      "topic_id": "231522ccb61d96c8f867d4f6c412e95c4f173a",
+      "unique_posts": 46
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:11+08:00",
+      "last_observed_at": "2026-12-26T20:05:54+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#科学家发现幽门螺杆菌天然抗体#",
+      "rank": 40,
+      "stop": "consecutive_empty_pages",
+      "title": "科学家发现幽门螺杆菌天然抗体",
+      "topic_id": "2315222e6e61b2f60d7b2bb3ee1613cff3cd8f",
+      "unique_posts": 14
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:09+08:00",
+      "last_observed_at": "2026-12-26T20:07:10+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#看2026中国科技高燃时刻#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "看2026中国科技高燃时刻",
+      "topic_id": "231522554f8f9f19ff0ead5b9407cd2f0593b2",
+      "unique_posts": 25
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:16+08:00",
+      "last_observed_at": "2026-12-26T20:12:55+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "黄晓明 闹太套去你的",
+      "rank": 42,
+      "stop": "consecutive_empty_pages",
+      "title": "黄晓明 闹太套去你的",
+      "topic_id": "231522a3442eb719794b55e1d460d77dd96d92",
+      "unique_posts": 65
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:23+08:00",
+      "last_observed_at": "2026-12-26T20:10:50+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#童锦程不承认有孩子#",
+      "rank": 43,
+      "stop": "consecutive_empty_pages",
+      "title": "童锦程不承认有孩子",
+      "topic_id": "2315226e42982bdf6442bf9767e52122ebe8bf",
+      "unique_posts": 54
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-26T20:04:27+08:00",
+      "last_observed_at": "2026-12-26T20:22:39+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "湖南卫视跨年陪看",
+      "rank": 44,
+      "stop": "page_limit",
+      "title": "湖南卫视跨年陪看",
+      "topic_id": "23152286fc58a124ecd97ee8b3730cc53ce901",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:41+08:00",
+      "last_observed_at": "2026-12-26T20:13:59+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#圣诞大战76人大胜湖人#",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "圣诞大战76人大胜湖人",
+      "topic_id": "23152205c9829a1d14ed11cebdd27b3df57387",
+      "unique_posts": 87
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:41+08:00",
+      "last_observed_at": "2026-12-26T20:07:19+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#湖南卫视跨年X秀舞台搭档预测#",
+      "rank": 46,
+      "stop": "consecutive_empty_pages",
+      "title": "湖南卫视跨年X秀舞台搭档预测",
+      "topic_id": "231522b32cb4af4e099538c9d40a2ae5c337b1",
+      "unique_posts": 28
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:44+08:00",
+      "last_observed_at": "2026-12-26T20:06:05+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#Tim买了2000元脆皮捏捏#",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "Tim买了2000元脆皮捏捏",
+      "topic_id": "231522211067025548eec6d3b12a2805ebb1b5",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:46+08:00",
+      "last_observed_at": "2026-12-26T20:15:53+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "男友当面叫金智秀老婆我有点膈应",
+      "rank": 48,
+      "stop": "consecutive_empty_pages",
+      "title": "男友当面叫金智秀老婆我有点膈应",
+      "topic_id": "231522a89db15d3c2008d84378dcecd496badc",
+      "unique_posts": 90
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:53+08:00",
+      "last_observed_at": "2026-12-26T20:15:53+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "#郑合惠子说在任宥纶之前从未想过婚姻#",
+      "rank": 49,
+      "stop": "consecutive_empty_pages",
+      "title": "郑合惠子说在任宥纶之前从未想过婚姻",
+      "topic_id": "2315222498a60377b2512b8852ff175846b8ab",
+      "unique_posts": 100
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-26T20:04:51+08:00",
+      "last_observed_at": "2026-12-26T20:14:05+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#青稚想给粉丝一个surprise#",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "青稚想给粉丝一个surprise",
+      "topic_id": "231522322537395ca7bd46b9e42d96137e1c73",
+      "unique_posts": 86
+    }
+  ],
+  "unresolved_topics": []
+}
