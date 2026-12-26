@@ -1,0 +1,85 @@
+{
+  "already_available": 0,
+  "archive_candidates_deferred": 51920,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "search_only": 60
+  },
+  "candidate_memberships": 0,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 54,
+      "native_reposts": 0,
+      "records": 54,
+      "with_followers": 54
+    }
+  },
+  "elapsed_seconds": 145.9,
+  "fetched": 53,
+  "finished_at": "2026-12-25T06:52:28+08:00",
+  "hour": "2026/12/25/06",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 1760,
+  "missing_attempts": [
+    {
+      "mid": "5374963695485445",
+      "observed_at": "2026-12-25T06:50:33+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374968753815574",
+      "observed_at": "2026-12-25T06:51:31+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374968923686302",
+      "observed_at": "2026-12-25T06:51:39+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374969049776967",
+      "observed_at": "2026-12-25T06:51:41+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374969173510776",
+      "observed_at": "2026-12-25T06:51:43+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374969383225044",
+      "observed_at": "2026-12-25T06:51:45+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5374896285680993",
+      "observed_at": "2026-12-25T06:52:01+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    }
+  ],
+  "pending": 51227,
+  "reused_archive": 0,
+  "reused_pc_reference_cards": 0,
+  "started_at": "2026-12-25T06:50:02+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 6,
+    "no_verified_expansion": 1
+  }
+}
