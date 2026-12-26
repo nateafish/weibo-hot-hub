@@ -19,15 +19,41 @@
       "mid": "5379762453217908"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-25T01:03:12+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "芒果TV《后会友期》官方微博",
+        "verified_type": 7,
+        "verified_type_ext": 50
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 29284,
+        "comments_count": 1154,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-24T17:03:12+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-24T17:03:12+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-24T17:03:12+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-24T17:03:12+00:00",
+        "raw": {
+          "attitudes_count": 29284,
+          "comments_count": 1154,
+          "reposts_count": 364
+        },
+        "reposts_count": 364,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5379762455055204"
@@ -916,5 +942,5 @@
     }
   ],
   "reported_count": 65,
-  "resolved_count": 0
+  "resolved_count": 1
 }
