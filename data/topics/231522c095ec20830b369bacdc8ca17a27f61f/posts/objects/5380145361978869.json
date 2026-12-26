@@ -1,0 +1,26 @@
+{
+  "account": {
+    "badge": "金V",
+    "observed_at": "2026-12-27T00:10:04+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "AI博主",
+    "verified_type": 0,
+    "verified_type_ext": 1
+  },
+  "body": "斯坦福 CS 博士生 Fang Wu，发文怒批 Claude Opus 偷偷删改科研数据。\n团队在研发蛋白质推理基座模型 Proteo-R2 时，用 Opus 处理蛋白质突变的 SFT 微调数据。\n结果 Opus 疑似触发了生物安全限制，既不报错也不拒答，悄悄删掉了数据里的完整蛋白质序列。\n团队直到人工逐条检查样本时，才发现数据被删。\n把缺失序列补齐后，模型在同源蛋白上的泛化能力大幅提升。\n模型出于安全考虑明着拒答可以理解，但不打招呼就修改数据，绝对无法接受。\n这种操作表面看一切正常，其实训练数据已经不完整了，一旦没查出来，不仅白烧算力，还会直接拖累模型效果，误导科研结论。\n目前，该团队已宣布不再信任 Opus 处理科研数据，并呼吁同行逐行审查它生成的代码和数据。\n不过在实际工程里，靠人工逐行看根本看不过来，真正该做的是把审查和校验体系重视起来。\n不能看流程没报错就默认结果可信，做好自动化的数据比对，再配合关键节点的人工抽检，才是靠谱的兜底方式。\n#how i ai#\n收起\nd",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-27T00:09:51.167526+08:00",
+    "search_body": "斯坦福 CS 博士生 Fang Wu，发文怒批 Claude Opus 偷偷删改科研数据。\n团队在研发蛋白质推理基座模型 Proteo-R2 时，用 Opus 处理蛋白质突变的 SFT 微调数据。\n结果 Opus 疑似触发了生物安全限制，既不报错也不拒答，悄悄删掉了数据里的完整蛋白质序列。\n团队直到人工逐条检查样本时，才发现数据被 ...\n全文",
+    "search_observed_at": "2026-12-27T00:10:04+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "s.weibo.com/aisearchmore",
+    "via": "pc_reference_raw"
+  },
+  "created_at_text": "Fri Dec 25 22:47:55 +0800 2026",
+  "mid": "5380145361978869",
+  "uid": "2771284557",
+  "url": "https://m.weibo.cn/detail/5380145361978869",
+  "username": "欧巴聊AI"
+}

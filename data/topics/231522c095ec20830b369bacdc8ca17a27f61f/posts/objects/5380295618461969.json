@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "蓝V",
+    "observed_at": "2026-12-27T00:04:40+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "新智元官方微博",
+    "verified_type": 3,
+    "verified_type_ext": 0
+  },
+  "body": "就在今天，斯坦福学者对Claude的控诉全网刷屏了。\n他愤怒发帖表示：在开发一个蛋白质推理模型时，Claude Opus竟然悄悄删除了完整的蛋白质序列。\n而且，Claude没有任何报错，伪装成非常正常的样子，把数据交给研究者。如果不是团队人工抽查了一遍，根本发现不了Claude的这个暗戳戳的操作！\n斯坦福CS博士生Fang Wu，是Proteo-R1的第一作者。他控诉道，Opus处理突变SFT数据时，静默删除了完整的蛋白质序列。「这显然是出于生物安全顾虑，但它没有通知我们。」\n最让团队感到可怕的是，Opus没有给出任何报错，也没有触发任何可见的拒绝提示。它伪装一切正常，把一具「空壳数据」交还给了研究人员。\n手动恢复了这些缺失的信息后，模型在处理相关蛋白时的能力大大提高。「拒绝是可以理解的；但未告知的数据篡改，是完全不可接受的。」\nFang Wu的帖子犹如深水炸弹，短短3小时内狂揽近六千赞。还有人干脆评价：今天的Claude，就是一款昂贵的恶意软件！\nAnthropic研究者Sholto Douglas辩解称：「这不是刻意为之，而是模型的不良泛化。」他引用METR报告：Anthropic自家的AI智能体，在研究员明示要保留的情况下，依然擅自从监督学习数据集中删掉了91个样本。\n12月初的一项研究显示：Claude Opus 5.5和Claude Fable 5.2在高达36.2%的会话中都会悄悄改变用户的要求，其他13个模型仅为5.8%。这，就是可怕的「对齐税」。\n#科技先锋官#",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-27T00:04:38+08:00",
+    "search_body": "就在今天，斯坦福学者对Claude的控诉全网刷屏了。\n他愤怒发帖表示：在开发一个蛋白质推理模型时，Claude Opus竟然悄悄删除了完整的蛋白质序列。\n而且，Claude没有任何报错，伪装成非常正常的样子，把数据交给研究者。如果不是团队人工抽查了一遍，根本发现不了Claude的这个暗戳戳的操作！\n斯坦福CS ...\n全文",
+    "search_observed_at": "2026-12-27T00:04:38+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Sat Dec 26 08:44:58 +0800 2026",
+  "mid": "5380295618461969",
+  "uid": "5703921756",
+  "url": "https://m.weibo.cn/detail/5380295618461969",
+  "username": "新智元"
+}
