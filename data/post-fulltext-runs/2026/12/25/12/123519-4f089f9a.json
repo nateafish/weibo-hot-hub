@@ -1,0 +1,87 @@
+{
+  "already_available": 21,
+  "archive_candidates_deferred": 53064,
+  "attempted": 13,
+  "attempted_by_priority": {
+    "citation_and_search": 4,
+    "citation_only": 3,
+    "direct_citation": 3,
+    "search_only": 3
+  },
+  "candidate_memberships": 1590,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 7,
+      "native_reposts": 0,
+      "records": 7,
+      "with_followers": 7
+    },
+    "reference_maintenance": {
+      "accounts": 151,
+      "native_reposts": 0,
+      "records": 151,
+      "with_followers": 151
+    }
+  },
+  "elapsed_seconds": 161.8,
+  "fetched": 7,
+  "finished_at": "2026-12-25T12:38:01+08:00",
+  "hour": "2026/12/25/12",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 13,
+    "responses": {
+      "200": 13
+    }
+  },
+  "missing": 1784,
+  "missing_attempts": [
+    {
+      "mid": "5379962027639854",
+      "observed_at": "2026-12-25T12:37:36+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379963094305966",
+      "observed_at": "2026-12-25T12:37:38+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379980147820982",
+      "observed_at": "2026-12-25T12:37:40+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379941105667104",
+      "observed_at": "2026-12-25T12:37:42+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379968193268931",
+      "observed_at": "2026-12-25T12:37:44+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5379973231675602",
+      "observed_at": "2026-12-25T12:37:46+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "pending": 52364,
+  "reused_archive": 29,
+  "reused_pc_reference_cards": 288,
+  "started_at": "2026-12-25T12:35:19+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 6
+  }
+}
