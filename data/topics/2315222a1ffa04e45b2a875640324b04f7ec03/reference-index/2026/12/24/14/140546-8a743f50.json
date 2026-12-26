@@ -146,28 +146,58 @@
       "engagement": {
         "attitudes_count": 1,
         "comments_count": 1,
+        "field_observations": {
+          "reposts_count": {
+            "observed_at": "2026-12-24T06:09:39+00:00",
+            "source": "mobile_mblog"
+          }
+        },
         "observed_at": "2026-12-24T06:05:51+00:00",
         "raw": {
           "attitudes_count": "1",
           "comments_count": "1",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
-        "reposts_count": null,
+        "reposts_count": 0,
         "source": "pc_search_card",
         "views_count": null
       },
       "mid": "5379648021858600"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-24T14:02:28+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 581,
+        "comments_count": 49,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-24T06:02:28+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-24T06:02:28+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-24T06:02:28+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-24T06:02:28+00:00",
+        "raw": {
+          "attitudes_count": 581,
+          "comments_count": 49,
+          "reposts_count": 21
+        },
+        "reposts_count": 21,
+        "source": "mobile_mblog",
         "views_count": null
       },
       "mid": "5379608425792763"
@@ -1904,5 +1934,5 @@
     }
   ],
   "reported_count": 87,
-  "resolved_count": 85
+  "resolved_count": 86
 }
