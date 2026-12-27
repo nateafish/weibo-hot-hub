@@ -1,0 +1,661 @@
+{
+  "answer_version": "2026-12-27 15:59:14.007999-9705",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 67.0,
+      "url": "https://s.weibo.com/aisearchmore?q=DeepSeekHarness%E5%8F%91%E5%B8%83&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 20.0,
+      "url": "https://s.weibo.com/aisearchmore?q=DeepSeekHarness%E5%8F%91%E5%B8%83&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 9.0,
+      "url": "https://s.weibo.com/aisearchmore?q=DeepSeekHarness%E5%8F%91%E5%B8%83&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 4.0,
+      "url": "https://s.weibo.com/aisearchmore?q=DeepSeekHarness%E5%8F%91%E5%B8%83&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-27T16:09:32+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "今天14:11",
+      "excerpt": "#deepseekharness发布#\nDeepSeek Harness 0.4.0首个候选版本来了，这次更新有两个非常值得关注的亮点。\n第一，AI终于可以更方便地翻阅历史聊天记录了。\n新增会话全文搜索功能，支持搜索会话标题、正文、思考过程以及工具调用内容，同时接入了模型搜索工具。\n以后哪怕是几个月前讨论过的方案，只要相关记录还在，就有机会通过关键词快速找回来。\n第二，不同的工作可以交给不同的模型完成。\n新增辅助模型配置功能，生成标题、翻译、整理时间线、自动审查等任务，都可以",
+      "mid": "5380740187687340",
+      "uid": "1817326622",
+      "url": "https://weibo.com/1817326622/RxSq6wfPm",
+      "username": "AI科技狂人"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天07:00",
+      "excerpt": "【Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能】本次更新修复大量问题，新增会话全文搜索、辅助模型配置、多本地目录工作区等功能。同时重构 Agent 与 Session 接口，调整上下文压缩策略，并移除 workflow 和 Ralph 工具。\n#Deepseek Harness#\n​",
+      "mid": "5380631711450020",
+      "uid": "1826017320",
+      "url": "https://weibo.com/1826017320/RxPB965dq",
+      "username": "IT之家"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月13日 20:52",
+      "excerpt": "【\n#DeepSeekHarness发布#\n】\n今日DeepSeek正式发布了首款Agent产品，DeepSeek Harness。目前支持管理项目、长任务协作、多 Agent 编排、上下文管理以及联网搜索和 Skill 等功能。\nDeepSeek 内部将 Harness 定义为“Model+Harness=Agent”，即大模型负责思考推理，Harness 承担模型外所有工程化工作，包括工具调用、任务规划、执行调度等。Harness 重点聚焦代码智能体（Code Agent",
+      "mid": "5331556430518575",
+      "uid": "5777227559",
+      "url": "https://weibo.com/5777227559/RdeVt2aU7",
+      "username": "微博AI"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 21:30",
+      "excerpt": "DeepSeek Harness 正式发布了，也是开源的\n官网：\nO\n网页链接\n源码库：\nO\n网页链接\n​​​​\n#DeepSeekHarness发布#\n​",
+      "mid": "5331565783290736",
+      "uid": "1727858283",
+      "url": "https://weibo.com/1727858283/RdfaydO4o",
+      "username": "宝玉xp"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 20:56",
+      "excerpt": "今晚\n#DeepSeekHarness发布#\n。\n对标OpenAI的CodeX，和Anthropic的Claude Code。\n这意味着，从底层大模型的国产替代，到上层Agent Harness应用层这一层，也实现了国产替代。\nDeepSeek Harness 采取“一切皆插件”的设计思路。\n采用插件式开放架构来构建 Agent Harness：模型、工具、技能、会话、沙箱、存储、循环、调度、UI 等所有 Agent 能力均由插件组合而成，可自由替换、灵活重组。\n针对不同的使",
+      "mid": "5331557258894596",
+      "uid": "1725941200",
+      "url": "https://weibo.com/1725941200/RdeWNBjTe",
+      "username": "梁赛"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 21:18",
+      "excerpt": "#DeepSeekHarness发布#\n终于等到 DeepSeek 首款智能体产品 DeepSeek Harness 正式亮相了。前几日行业里就传出消息，团队新开了官方公众号，不少从业者都还在观望上线时间，没想到节奏紧凑，短短数日就正式推出，这个效率着实让人意外。\n纵观当下行业态势，2026 年算得上 Harness 工具框架助推 VibeCoding 走向商业化落地的关键年份。目前市场认可度最高的两款标杆产品，就是 OpenAI 的 Codex 以及 Anthropic 的",
+      "mid": "5331562990404573",
+      "uid": "5642471321",
+      "url": "https://weibo.com/5642471321/Rdf631Hfn",
+      "username": "谁是阿壳"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 21:53",
+      "excerpt": "#DeepSeekHarness发布#\n终于等到重磅更新！DeepSeek正式上线自家首款Agent产品DeepSeek Harness，v0.1开发者预览版面向全球开发者开放测试，同时以MIT协议开源全部代码。作为早期预览版本，还有不少细节需要打磨优化，核心插件与基础接口后续也会持续快速迭代，也十分期待广大开发者给出真实反馈。\n这款全新框架功能非常全面，涵盖项目管理、超长任务协作、多智能体协同编排，同时整合了上下文管理、联网搜索和各类技能工具。它采用“一切皆插件”的设计思路",
+      "mid": "5331571708265029",
+      "uid": "5108060720",
+      "url": "https://weibo.com/5108060720/Rdfk6yG6V",
+      "username": "谢小斌"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 11:16",
+      "excerpt": "#DeepSeekV4Pro正式版#\n#DeepSeekHarness发布#\n​​​ 这一次更新，虽然不是最炸裂的一次，但绝对是评价最割裂的一次。所以到底是梁圣，还是梁白开？这一波似乎是薛定谔的梁。\n#差评说AI#\n如果说大模型是大脑，那给这个给模型接上工具、管理它运行状态的外骨骼机甲，就可以被称为 Harness。同样的一颗大脑，在 Codex、ClaudeCode、Workbuddy 们等等不同的 Harness 下，展示出的能力其实都不一样。所以说整个 AI 圈，也都对",
+      "mid": "5331773668202606",
+      "uid": "5734325998",
+      "url": "https://weibo.com/5734325998/RdkzQypS6",
+      "username": "差评君"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 22:18",
+      "excerpt": "DeepSeek Harness 正式发布了并且完全开源，简称 dsh 目前所有人都能安装使用\n#DeepSeekHarness发布#\n。\n- DeepSeek 定义 AGENT = MODEL + HARNESS，dsh 和 Claude Code 是一个东西，都是模型能调用工具干活完成具体任务。\n- DeepSeek Harness 的理念是：一切皆插件。模型、工具、技能、会话、沙箱、存储、循环、调度、UI 等所有 Agent 能力均由插件组合而成，可以自由替换和灵活重组",
+      "mid": "5331578031178880",
+      "uid": "3138279871",
+      "url": "https://weibo.com/3138279871/Rdfuj4WGc",
+      "username": "酱紫表"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:33+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 23:34",
+      "excerpt": "#DeepSeekHarness发布#\nDeepSeek 正式开源首款 Agent 框架 DeepSeek Harness！\n一句话概括：给大模型大脑装上了能连接终端、网页与文件系统的“身体”。\n几个核心看点：\n· 一切皆插件：底层架构命名 Cordis，基于与北大联合研究的“时空可组合性编程范式”，类似硬件“热插拔”，组件可运行时动态增删替换，底层源码不用大动\n· 多 Agent 编排：支持项目管理、长任务协作、多智能体协同调度\n· 上下文管理 + 联网搜索 + Skill",
+      "mid": "5331597092980624",
+      "uid": "7905315703",
+      "url": "https://weibo.com/7905315703/RdfZ3cvoA",
+      "username": "德里克文"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月13日 23:29",
+      "excerpt": "# 深度体验DeepSeek Harness，我原谅它涨价了#\nDeepSeek Harness，终于发布，并且将源代码开源了。\n为啥说「终于」呢？因为我已经内测了快半个月，现在也是终于能发了。。。\n这段时间里，为了测试，我几乎把我所有Vibe Coding项目，都从Codex迁移到了黑鲸（是的，logo黑化了）。\n#DeepSeekHarness发布#\nO\n深度体验DeepSeek Harness，我原谅它涨价了\n​​​​\n收起\nd",
+      "mid": "5331595964979522",
+      "uid": "6105753431",
+      "url": "https://weibo.com/6105753431/RdfXekToS",
+      "username": "量子位"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 07:35",
+      "excerpt": "#DeepSeekHarness发布#\n【DeepSeek Harness 真正狠的地方，是它没有\"核心\"】\nDeepSeek 的 agent 框架 Harness 上线三天，39,735 个 star。多数人当它是又一个 Coding 工具，但架构文档开头就写了它的定位：no privileged core，没有特权核心。\nClaude Code、Codex 的内核是内置写死的。想加能力，走 MCP，在外部挂插件。agent loop 那一层，用户碰不到。\nHarness ",
+      "mid": "5331718250693062",
+      "uid": "2268067835",
+      "url": "https://weibo.com/2268067835/Rdj8t2Uiq",
+      "username": "Lanson的AI玩车"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 08:42",
+      "excerpt": "#DeepSeekHarness发布#\nDeepSeek-Harness有点火爆啊，github上线不到12个小时，就拿下了四万多颗星，绝对的爆款啊 ​",
+      "mid": "5331735097119836",
+      "uid": "5713365044",
+      "url": "https://weibo.com/5713365044/RdjzDtSc4",
+      "username": "HHP良"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 10:38",
+      "excerpt": "#DeepSeekHarness发布#\n睁眼就在小破站看到了阿婆主神烦老狗的测试讲解。从游戏测试感受到比之前的版本效果好了不少。而且里面还有各种插件可以更改，甚至可以更改插件图样，真“一切皆插件”，我快速试了一下，只发了一句话就可以开发一个简单的小游戏，全程不用动手改代码，表现非常不错，感兴趣的朋友可以跟着视频一起试试。\n#DeepSeek官网撤公告疑似回滚#\n收起\nd",
+      "mid": "5331764266406032",
+      "uid": "3227910883",
+      "url": "https://weibo.com/3227910883/RdkkGqSv6",
+      "username": "一碗荤豆花"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月13日 21:23",
+      "excerpt": "【DeepSeek 智能体首发体验：非主流、很 DeepSeek】\n就在刚刚，DeepSeek 正式发布了首款 Agent 产品，DeepSeek Harness。\n#DeepSeekHarness发布#\n早在 V4 Flash 正式版更新日志里，除了直接对标 Claude Opus 模型的 benchmark 成绩，还有一行说明写着「正式版 DeepSeek-V4-Flash 使用 DeepSeek Harness 极简模式（即将发布）作为框架进行测试。」\nAPPSO 在发",
+      "mid": "5331564055234844",
+      "uid": "1642720480",
+      "url": "https://weibo.com/1642720480/Rdf7LlXOY",
+      "username": "爱范儿"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 21:36",
+      "excerpt": "DeepSeek每次都是晚上搞大事~\n刚发布了Agent产品——Harness，定位是Coding Agent，对标Claude Code。\n核心逻辑是“Model+Harness=Agent”——模型负责思考，Harness负责干活（调工具、管上下文、执行任务），把模型能力真正落地到编程场景。\n本来以为是腾讯WorkBuddy类似的通用办公Agent；不过看介绍，Harness的操作界面和主要场景，应该都是给程序员用的专业工具。\nCoding Agent这赛道已被Claud",
+      "mid": "5331567484345778",
+      "uid": "6528484723",
+      "url": "https://weibo.com/6528484723/Rdfdiiexc",
+      "username": "新渠道李霸天"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 00:45",
+      "excerpt": "#DeepSeekHarness发布#\nDeepSeekHarness今天刚刚发布，众多开发者测试了一遍后，纷纷表示:前几天宣布API涨价时的梁文锋是梁子，如今是开仓放粮的梁圣。\n图二~图四是大家用模块化插件把DSH的应用界面给魔改后的结果。\n视频一和视频二是有人用V4 Flash在DSH底座上开发出来的两款游戏，成本都不到一刀乐。\n今后harness也要进入我的世界时代了吗？\n\nDeepSeek超话\n#ai创造营#\n收起\nd",
+      "mid": "5331614879975936",
+      "uid": "1647486362",
+      "url": "https://weibo.com/1647486362/RdgrJFRcc",
+      "username": "子夜梦廊"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 11:41",
+      "excerpt": "#DeepSeekHarness发布#\n终于来了，DeepSeek-Harness开源，才几个小时拿下3万多星标！\nL\n暖栀低语的微博视频\n​",
+      "mid": "5331780061364459",
+      "uid": "1101922805",
+      "url": "https://weibo.com/1101922805/RdkKa5IXp",
+      "username": "暖栀低语"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月13日 21:28",
+      "excerpt": "DeepSeek首款Agent产品，正式亮相！\n今天DeepSeek发布了DeepSeek Harness。通俗理解，像给大模型配了一个\"全能助理\"——AI负责思考推理，Harness负责所有工程化落地，比如工具调用、任务规划、执行调度、联网搜索、多Agent协作等。\n这次Harness重点聚焦\"代码智能体\"赛道，直接对标OpenAI Codex和Anthropic Claude Code，能帮开发者自动完成代码编写、项目管理、长任务协作等复杂工作。\nHarness，让AI不",
+      "mid": "5331565293078267",
+      "uid": "1582297713",
+      "url": "https://weibo.com/1582297713/Rdf9LcUNt",
+      "username": "袁国庆"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:37+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月13日 22:24",
+      "excerpt": "看得出来，DeepSeek 真正想创造的并非某个固定形态的「DeepSeek 编程助手」，而是一种组装智能体的方式。\n#DeepSeekHarness发布#\nO\n刚刚，DeepSeek Harness震撼开源：一切皆插件\n​",
+      "mid": "5331579461179085",
+      "uid": "3996876140",
+      "url": "https://weibo.com/3996876140/RdfwC4WJv",
+      "username": "机器之心Pro"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 11:42",
+      "excerpt": "#DeepSeekHarness发布#\n感觉现在agent是越来越火了……\n有没有人教教我怎么用啊……我可以拿来做化学小游戏一类的嘛\n我实在想不到他能给我教师的应用场景是什么\n但是感觉不用又会被时代抛弃 ​",
+      "mid": "5331780349463659",
+      "uid": "1961464387",
+      "url": "https://weibo.com/1961464387/RdkKCDHVF",
+      "username": "减费拼装古神泰坦线条彬"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "12月12日 14:05",
+      "excerpt": "\nDeepSeek超话\n#deepseekharness发布#\n无意中看到动态血糖仪的广告，于是心血来潮让DSH做了个多品牌的比较，确实有点小用，可以做购买参考。\n就是token依旧耗的多。虽然用了PTC模式，但是看处理轨迹，生成excel文件调用模型次数最多，还得改进使用方法。\n​",
+      "mid": "5375302844809533",
+      "uid": "1413152305",
+      "url": "https://weibo.com/1413152305/RvAYckbb7",
+      "username": "-兔子他爸-"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月13日 23:22",
+      "excerpt": "DeepSeek 正式开源了开发者预览版 Agent 框架“DeepSeek Harness”，为大模型大脑装上了能连接终端、网页与文件系统的“身体”。它采用“一切皆插件”的设计理念，还内置了可复盘错误的 Session Log 以及多种场景模式。用户现在只需前往官方开源仓库即可直接配置部署，一起去看看吧～\n#DeepSeekHarness发布#\nL\n机器之心Pro的微博视频\n收起\nd",
+      "mid": "5331594168507708",
+      "uid": "3996876140",
+      "url": "https://weibo.com/3996876140/RdfUkzHf6",
+      "username": "机器之心Pro"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 11:54",
+      "excerpt": "重温《人世间》\n看得我泪眼婆娑的\n年纪大了\n眼窝子越来越浅\n话说\n王阳还挺帅的\n#DeepSeekHarness发布#\n​",
+      "mid": "5331783303300625",
+      "uid": "2243462212",
+      "url": "https://weibo.com/2243462212/RdkPodQDT",
+      "username": "傻乐傻乐v"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "08月15日 20:32",
+      "excerpt": "QQ Bot，支持扫码直连DeepSeek Harness\n#deepseekharness发布#\nDeepSeek Harness 是什么?\nDeepSeek Harness(dsh)是由 DeepSeek Al开发的开源 agent harness(智能体框架)，它采用一切皆插件的架构，并由Cordis驱动。\n为什么接入QQ Bot更值得一试？\n1️⃣零配置接入：首次启动扫码即可绑定机器人，无需折腾密钥\n2️⃣专属会话：每个用户 / 群聊独立上下文，互不串扰，重启自动恢复",
+      "mid": "5332276053285185",
+      "uid": "5619439268",
+      "url": "https://weibo.com/5619439268/RdxE9dMCR",
+      "username": "QQ宝藏"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天12:16",
+      "excerpt": "#DeepSeek Harness#\n最近版本发布还挺频繁，比之前加快了很多。 ​",
+      "mid": "5380711171228190",
+      "uid": "1725941200",
+      "url": "https://weibo.com/1725941200/RxRFj59vw",
+      "username": "梁赛"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天11:25",
+      "excerpt": "deepseek harness在24小时内连发了3个小版本。。\n难道也是趁各家频繁重置给蹬出来的\n现在最新版是v0.4.0-rc.1 ​",
+      "mid": "5380698303368834",
+      "uid": "2194035935",
+      "url": "https://weibo.com/2194035935/RxRkye8o2",
+      "username": "蚁工厂"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "09月28日 12:11",
+      "excerpt": "节前值得期待的事情：Deepseek Harness桌面版 可能会在国庆前发布。 ​",
+      "mid": "5348094988255381",
+      "uid": "1725941200",
+      "url": "https://weibo.com/1725941200/RkbayyDBj",
+      "username": "梁赛"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月14日 17:57",
+      "excerpt": "#DeepSeekHarness发布#\nDeepSeek新发布的DeepSeek Harness刚才部署上了，接入到了QQ，我试试Harness和Hermes哪个更好用一些。\n​",
+      "mid": "5331874767706161",
+      "uid": "2688556445",
+      "url": "https://weibo.com/2688556445/RdncUwkIV",
+      "username": "秀数码"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-27T16:09:41+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "12月26日 21:58",
+      "excerpt": "#AI生成内容发布者要担责#\nDeepSeek: 这条新闻拆开看，表面上是在讲“用AI造谣要担责”，底下真正确立的是一套**不对称的言论责任机制：民间用AI监督资本，追责极快极严；资本造假侵害公众，往往靠权力与程序慢慢消化。**\n##\n# 一、法律形式：发布者担责本身没错\n如果博主确实用AI编造“3.2亿犯罪细节、财务造假”，拿虚构内容当成“实锤”传播，导致企业受损，那追究发布者责任在民事甚至刑事逻辑上成立。\nAI只是工具，不能当免罪牌。谁发布、谁署名、谁获益，谁负责，这是基",
+      "mid": "5380495384248335",
+      "uid": "7942687506",
+      "url": "https://weibo.com/7942687506/RxM3ghPbx",
+      "username": "用户3990672178"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月26日 10:06",
+      "excerpt": "DeepSeek API 官方文档近日更新，Search API 新增图片搜索能力，由 DeepSeek 自研搜索引擎提供支撑：\n图片搜索在接口中对应 text_to_image（以文搜图）与 image_to_image（以图搜图）两种 type，原有文本搜索为 text 且保持默认。调用时既可附加文字描述辅助检索，也能只对图片中的指定区域发起搜索，返回结果同时包含图片与文字，计费标准与文本搜索一致。\nDeepSeek 此前于 10 月 17 日宣布 Search / Fe",
+      "mid": "5380316202011563",
+      "uid": "7836730375",
+      "url": "https://weibo.com/7836730375/RxHog8riz",
+      "username": "小小白Pro"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "媒体",
+      "created_at_text": "12月26日 09:42",
+      "excerpt": "【\n#DeepSeek更新图片搜索功能#\n】\n#DeepSeek支持以文搜图了#\n12月25日，DeepSeek发布公告，称Search API现已支持图片搜索，由DeepSeek自研搜索引擎提供支持：支持以文搜图与以图搜图，可附带文字描述辅助搜索，也可只对图片中的指定区域进行搜索。结果包含图片与文字，计费标准与文本搜索一致。（每经，绍航）\n收起\nd",
+      "mid": "5380309980022045",
+      "uid": "1649173367",
+      "url": "https://weibo.com/1649173367/RxHee05Jz",
+      "username": "每日经济新闻"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天09:30",
+      "excerpt": "黄仁勋为什么说：DeepSeek如果用华为芯片首发，对美国将是灾难？\n英伟达首席执行官黄仁勋在科技媒体访谈中抛出重话：如果深度求索新一代模型先在华为平台上发布，对美国将是灾难性的。他开口前几天，多家外媒已爆料：深度求索下一代旗舰模型V4将全面迁移至华为昇腾950PR芯片运行，底层代码从英伟达库达重写为华为自研看框架，计划4月下旬发布。黄仁勋说，假设深度求索针对华为优化，就会让美国处于劣势；关键不在模型开源后能否在英伟达芯片上跑，而在一款中国优秀开源模型以非美国硬件为首要优化目",
+      "mid": "5380669338290873",
+      "uid": "7819159883",
+      "url": "https://weibo.com/7819159883/RxQzPyMPL",
+      "username": "大佬观观观"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "12月26日 11:24",
+      "excerpt": "#DeepSeek支持以文搜图了#\n12月25日，DeepSeek发布公告，Search API新增图片搜索能力，由其自研搜索引擎提供支持。功能包含以文搜图、以图搜图，还可以搭配文字描述辅助检索，也能限定图片局部区域搜索，返回结果同时包含图文内容，计费标准和文本搜索保持一致。 ​",
+      "mid": "5380335724399731",
+      "uid": "5194425138",
+      "url": "https://weibo.com/5194425138/RxHTKiszp",
+      "username": "仙居发布"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月24日 16:09",
+      "excerpt": "今天做了两个 PPT，我事先给到了非常完整的文案，里面有详细的主旨和分论点\nGPT 6.3 Astra(思考强度拉到最高)画面效果非常好,找的图片非常高清，已经能达到手机或者汽车发布会的水平;但是对于我的文案理解能力非常差,只顾着画面华丽了,没有表达清楚核心要义,必须要配合文字演讲稿才能让读者理解；屌了一顿之后，交出来的第二个作品也没有多大的进步\nDeepseek V4.1 Flash 第一遍做出来的 PPT，排版非常混乱，还有图片缺失;但是对于我的文案理解反而要更好，充分精",
+      "mid": "5379682728152758",
+      "uid": "2323195050",
+      "url": "https://weibo.com/2323195050/RxqUwycU6",
+      "username": "旌旗超智能"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月25日 11:36",
+      "excerpt": "#2026AIReplay#\n给2026年的自己存个档。📮\n今年发了788条关于 AI 的微博，最常提到的是DeepSeek，最关注的是DeepSeek V4发布。不知道一年后再翻到这条微博，这些答案还会不会一样。\n来看看你的AI年度报告 👉\nO\n网页链接\n#微博AI创作季#\n​",
+      "mid": "5379976333365106",
+      "uid": "1725941200",
+      "url": "https://weibo.com/1725941200/Rxyy5e7pU",
+      "username": "梁赛"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "12月25日 09:31",
+      "excerpt": "李开复的零一万物，去年还在猛推大模型，今年年初直接把预训练团队原地解散，核心成员直接打包回阿里了，打不过就卖身，动作极其利索。\n王小川的百川智能，发现通用大模型根本卷不动算力，直接裁撤通用团队，硬生生掉头去搞医疗垂直模型了，连发布会都不怎么开了。\n杨植麟的Kimi天天砸钱铺广告，结果一看API调用量，被字节的豆包按在地上摩擦。\n刘炽平当初花了几倍的价钱把姚从OpenAI挖来挂帅混元，结果上百亿砸进去平时在Workbuddy里白送，消耗量连DeepSeek的十分之一都不到。\n字",
+      "mid": "5379945016591764",
+      "uid": "1412007010",
+      "url": "https://weibo.com/1412007010/RxxJzrEOM",
+      "username": "塔列郎"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "12月22日 15:36",
+      "excerpt": "据消息，DeepSeek即将首次面向网页和App端普通用户推出付费功能，采用按量计费而非包月订阅，目前官方尚未发布正式公告。话题\n#DeepSeek将向普通用户收费#\n引发热议，你能接受AI工具按量计费吗？\n#通通小调查#\n你能接受AI工具按量计费吗？\n​",
+      "mid": "5378949502993508",
+      "uid": "2002148123",
+      "url": "https://weibo.com/2002148123/Rx7PUcyKo",
+      "username": "中国联通"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月24日 00:12",
+      "excerpt": "#DeepSeek开到1000万招人#\n#美芯片法案331比0通过#\n这两个新闻放在一起看，我们现在AI芯片突破真的是迫在眉睫啊。说实话DeepSeek要是花1000万真能招到AI 芯片与EDA交叉人才，那这钱花的也太值了！\n注意DeepSeek招的是AI 芯片与EDA交叉人才，所以目的很可能是要教会大肥鱼怎么设计芯片？ ​",
+      "mid": "5379441905109679",
+      "uid": "2799280357",
+      "url": "https://weibo.com/2799280357/RxkE6lrgb",
+      "username": "短的发布会"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:43+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月24日 07:24",
+      "excerpt": "1、无锡首个华为昇腾950DT算力集群上线，已完成DeepSeek、Kimi适配验证。（常山北明、拓维信息）\n2、《太空算力产业图谱》在北京发布，全景呈现我国太空算力全产业链发展格局。（顺灏股份）\n3、我国微短剧用户规模7.7亿人，预计2026年出海规模将达60至90亿美元。（龙版传媒、果麦文化）\n4、德国联邦卡特尔局正式批准特斯拉收购EMAG部分资产。（华东数控、秦川机床）\n5、第二届长白山粉雪节将于26日晚间正式启幕。（长白山）\n6、三星、SK海力士将长协延长至7年，订单",
+      "mid": "5379550504550804",
+      "uid": "7951721704",
+      "url": "https://weibo.com/7951721704/Rxntgj5S4",
+      "username": "狼吃羊草77"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月24日 08:45",
+      "excerpt": "12月24日盘前热点事件：\n1、寒潮+大风双预警 局地降温可达14℃以上。大连热电、杭州热电、惠天热电、京能热力；\n2、全球网安厂商爆单了。东信和平、太极股份、电科网安；\n3、OpenAI发布新一轮动画技术预览。上海电影、慈文传媒、奥飞娱乐、华策影视、捷成股份；\n4、无锡首个华为昇腾950DT算力集群上线，已完成DeepSeek、Kimi适配验证。常山北明、拓维信息；\n5、我国微短剧用户规模7.7亿人，预计2026年出海规模将达60至90亿美元。龙版传媒、果麦文化。\n#股票#",
+      "mid": "5379571018893051",
+      "uid": "1658605145",
+      "url": "https://weibo.com/1658605145/Rxo0lBjuj",
+      "username": "趋势巡航"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月21日 19:06",
+      "excerpt": "#DeepSeek新模型首周揽110万亿Token#\n12月14日发布的DeepSeek V4.1 Flash 1214在OpenRouter平台首周调用量达110万亿Token，成功带动同系列包揽前3榜单。 ​",
+      "mid": "5378640138208069",
+      "uid": "5521693067",
+      "url": "https://weibo.com/5521693067/RwZMVyrid",
+      "username": "Aster存钱罐罐"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-27T16:09:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "媒体",
+      "created_at_text": "12月22日 17:31",
+      "excerpt": "#DeepSeek回复你好价格约0.000184元#\n【\n#实测DeepSeek收费价格#\n】近日，话题\n#DeepSeek将向普通用户收费#\n冲上热搜。据悉，网页和App端默认免费，用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换，收费标准参考DeepSeek API的价格。截至当前，DeepSeek官方井未发布面向普通用户（网页端/App端）的收费公告。\n@闪电新闻\n记者更新APP后，在每轮对话回复的末端出现了当次消耗的额度及对应费用。比如向DeepSee",
+      "mid": "5378978680669023",
+      "uid": "1893761531",
+      "url": "https://weibo.com/1893761531/Rx8AY2O2H",
+      "username": "闪电新闻"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-27T16:09:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "08月01日 11:44",
+      "excerpt": "deepseek v4 flash正式版发布之后，在网上看到这张图 ​",
+      "mid": "5327069748661325",
+      "uid": "1158166641",
+      "url": "https://weibo.com/1158166641/RbmcSAlcN",
+      "username": "2049年的世界"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-27T16:09:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月01日 03:44",
+      "excerpt": "#DeepSeek发布全新Agent架构#\n10月31日晚，DeepSeek Harness 团队发了一篇技术文《Super-agent 设计探索：迈向更自主的 Agent 系统》，并放出了 Super-agent 原型思路/代码，不是单纯发一个新模型，而是把 Agent 从“单轮对话工具”升级成“常驻、异步、可并行、会主动推进任务的系统”。\n一、核心不是“更会聊”，而是“系统层重做”\n传统 Agent：一个 Session 串到底，人得记上下文、切会话、等工具返回、设备离线",
+      "mid": "5360288604095217",
+      "uid": "3602560841",
+      "url": "https://weibo.com/3602560841/RpinGhblT",
+      "username": "青柠可颂"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=DeepSeekHarness%E5%8F%91%E5%B8%83&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 45,
+  "source_url": "https://s.weibo.com/aisearch?q=DeepSeekHarness%E5%8F%91%E5%B8%83&Refer=weibo_aisearch&t=31"
+}
