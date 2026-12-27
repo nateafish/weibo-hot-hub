@@ -1,0 +1,11 @@
+{
+  "body": "DeepSeek Harness近日发布dsh-v0.1.0-rc.8版本，为AI Agent工作流补齐了期待已久的原生视觉能力。\n本次更新的核心亮点是多模态输入的正式落地。DeepSeek模型适配器新增可配置的原生图片请求，/goal、/plan等任务命令可直接接收图文混合输入，用户无需再将截图中的界面、报错、布局关系手动转述成文字，直接把图片和任务要求一起丢进去即可。输入框的\n@菜单也新增文件和历史会话引用\n，方便将本地文件、已有对话上下文一并拉入当前任务。\n子代理体系同步扩容，Claude Code与Codex均可作为Profile Bundle按需安装，其中Codex新增非交互权限模式并支持多个命名实例，方便在同一任务中配置不同子代理协同执行。Windows PTY终端新增持久化PowerShell会话，在极简预设中默认启用，减少命令执行时频繁重建环境的麻烦。\n此外，新版还修复了大尺寸图片或历史图片累积载荷过高导致的模型请求失败问题，并改善了SQLite后端的读写与分叉性能。官方提醒，此次SQLite数据结构存在不兼容变更，升级时需注意旧数据兼容。\n#DeepSeekHarness支持多模态#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T15:40:53+08:00",
+  "mid": "5334852232545444",
+  "observed_at": "2026-12-27T15:40:55+08:00",
+  "saved_at": "2026-12-27T15:40:55+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5334852232545444",
+  "via": "fulltext_maintenance"
+}

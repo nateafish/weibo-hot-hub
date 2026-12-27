@@ -1,0 +1,11 @@
+{
+  "body": "【DeepSeek Harness v0.2.1-alpha.1 发布】\n版本号 dsh-v0.2.1-alpha.1，10 月 3 日上线。这次插件相关有两处值得说👇\n1️⃣ 插件管理页新增「让 Agent 创建插件」入口\n路径：插件页 → 添加插件 →「让 Agent 创建插件」\n点进去直接进入已有的创造模式，未发送的草稿会保留，发送需求后才开始执行。\n也就是说——能力其实早就有（之前就能让 Agent 在创造模式下开发并安装插件），这次主要是把入口和操作路径做得更直给，少绕几步。\n2️⃣ 新增实验性 Claude Code Mods 兼容层\nClaude Code Mods API 是 Claude Code 给插件的一套扩展接口，允许插件介入工具调用、会话流程和界面渲染。Harness 这次加了一层适配，把其中部分接口映射到自家插件体系，让一些 mod 逻辑能直接跑起来。\n⚠️ 但得说清楚：目前兼容范围仍然有限，部分接口、事件和 UI 能力尚未实现。官方明确表示，这一阶段的主要目的是验证「Claude Code Mods API 的能力大致是 Harness 插件能力的一个子集」，而不是给用户提供完整可用的兼容性。想迁移现成 Claude 插件的，建议先观望。\n🔗 完整更新日志（GitHub）：\n网页链接\n#DeepSeek#\n#DeepSeekHarness#\n#AI编程#\n#开源#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T15:41:09+08:00",
+  "mid": "5350309092395062",
+  "observed_at": "2026-12-27T15:41:11+08:00",
+  "saved_at": "2026-12-27T15:41:11+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5350309092395062",
+  "via": "fulltext_maintenance"
+}

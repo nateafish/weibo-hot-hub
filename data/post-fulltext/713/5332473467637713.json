@@ -1,0 +1,11 @@
+{
+  "body": "最简单的安装DeepSeek Harness v0.1 的方法\n刚试过最新开源的DeepSeek Harness (DSH) v0.1开发者预览版，这套基于Node.js/Cordis的Agent运行框架真的太香了！不用自己一步步敲命令配置，借助WorkBuddy就能全自动完成部署，我把全程踩过坑的完整操作步骤整理成了傻瓜版，手残党也能一次跑通👇\n📋 前置准备工作\n1. 先安装腾讯WorkBuddy工具，打开主界面就能发起自动化新任务\n2. 提前确认D盘剩余存储空间充足，预留至少10G以上空间避免安装失败\n3. 全程保持网络稳定，部署过程不要随意中断任务\n🚀 全自动部署操作步骤\n1. 在WorkBuddy的任务对话框里直接输入需求：  帮我安装刚开源的DeepSeek Harness (DSH) v0.1开发者预览版，这是一个基于Node.js / Cordis的Agent运行框架。请先核对官方安装说明和本地环境，把它安装到D盘，自动执行代码克隆、依赖安装以及完整构建流程，部署完成后验证CLI命令行和Web UI都能正常启动。\n2. 额外补充要求让部署更稳妥：  请生成一份包含环境检查清单、所有配置参数说明以及常见故障排查方案的完整指引文档，全程保留所有操作日志方便回溯。如果遇到版本冲突或者系统权限问题，优先查阅官方Issue区找解决方案，尝试用兼容模式调整，直到确认DSH v0.1在本地稳定无报错运行，才算任务完成。\n3. 等WorkBuddy全自动跑完所有流程，桌面会自动生成dsh-web.cmd快捷启动脚本  ✅ 最终启动验证 双击桌面的dsh-web.cmd脚本，正常会依次出现这几行提示：\n1. Using node: C:\\Users\\Administrator\\.workbuddy\\binaries\\node\\versions\\22.22.2\\node.exe 2. Starting DeepSeek Harness Web UI ... (first launch about 30-60s, wait for\n网页链接\n)\n3. 等待30-60秒后显示 dsh web:\n网页链接\n（第一次比较慢，请耐心等待）\n4. 打开浏览器访问\n网页链接\n就能直接使用完整的DSH Web界面！ 配置API KEY后就可以使用了。   整个过程几乎不需要手动干预，全程自动避坑，部署完就能直接体验\n#deepseekharness发布#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T15:34:45+08:00",
+  "mid": "5332473467637713",
+  "observed_at": "2026-12-27T15:34:47+08:00",
+  "saved_at": "2026-12-27T15:34:47+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5332473467637713",
+  "via": "fulltext_maintenance"
+}

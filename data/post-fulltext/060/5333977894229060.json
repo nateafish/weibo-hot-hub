@@ -1,0 +1,11 @@
+{
+  "body": "深夜，DeepSeek Harness 迎来一波大更新，RC.8 版本已经放出。\n距离 RC.7 发布才过去两天，DeepSeek 又给这个开源 Agent 框架补上了一批关键能力。此次更新覆盖多模态输入、子代理、工具调用、Windows 终端以及底层存储等多个方向。\n地址：\n网页链接\n其中最值得关注的有两点。\n第一，DeepSeek Harness 的多模态能力进一步补齐。\n根据更新文档来看：DeepSeek 模型适配器现在可以直接开启原生图片请求，/goal、/plan 等核心命令也已经支持图文混合输入。与此同时，@ 菜单新增了文件和历史会话引用，用户可以直接把本地文件、此前的对话上下文一起交给 Agent 处理。\n另一个值得关注的变化，是 Claude Code 和 Codex 被进一步纳入 DeepSeek Harness 的 Agent 编排体系。这可能也是 RC.8 最值得关注的变化。\nRC.8 中，两者都可以作为 Profile Bundle 按需安装，并作为子代理被 Harness 调用。其中 Codex 还新增了非交互权限模式，并支持同时运行多个命名实例。\n这表明，DeepSeek Harness 正在越来越像一个 Agent 的统一调度层：上层负责拆任务和编排工作流，底层可以根据任务需要，把不同 Coding Agent 拉进来干活。\n事实上，这条路线在 RC.7 中已经初现雏形。\n8 月 17 日发布的 RC.7，首次让 Codex 与 Claude Code 的子代理任务接入 Job Panel。用户可以直接在 Harness 的任务面板中管理这两类 Agent 的执行过程。到了 RC.8，这项能力又往前走了一步：Claude Code 和 Codex 对应的 provider 可以做成独立 Profile Bundle，需要时再安装。\n#deepseekharness#\n#codex#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T15:40:47+08:00",
+  "mid": "5333977894229060",
+  "observed_at": "2026-12-27T15:40:49+08:00",
+  "saved_at": "2026-12-27T15:40:49+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5333977894229060",
+  "via": "fulltext_maintenance"
+}
