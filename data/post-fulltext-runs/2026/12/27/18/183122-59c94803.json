@@ -1,0 +1,86 @@
+{
+  "already_available": 18,
+  "archive_candidates_deferred": 61700,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_and_search": 1,
+    "citation_only": 6,
+    "search_only": 53
+  },
+  "candidate_memberships": 1491,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 54,
+      "native_reposts": 0,
+      "records": 54,
+      "with_followers": 54
+    },
+    "reference_maintenance": {
+      "accounts": 20,
+      "native_reposts": 0,
+      "records": 20,
+      "with_followers": 20
+    }
+  },
+  "elapsed_seconds": 245.2,
+  "fetched": 54,
+  "finished_at": "2026-12-27T18:35:27+08:00",
+  "hour": "2026/12/27/18",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 2030,
+  "missing_attempts": [
+    {
+      "mid": "5380763131840028",
+      "observed_at": "2026-12-27T18:33:29+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380789266022613",
+      "observed_at": "2026-12-27T18:33:31+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380789468663117",
+      "observed_at": "2026-12-27T18:33:33+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380795574520050",
+      "observed_at": "2026-12-27T18:33:35+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380796397650645",
+      "observed_at": "2026-12-27T18:33:37+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380796804499053",
+      "observed_at": "2026-12-27T18:33:39+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    }
+  ],
+  "pending": 60700,
+  "reused_archive": 36,
+  "reused_pc_reference_cards": 229,
+  "started_at": "2026-12-27T18:31:22+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 6
+  }
+}
