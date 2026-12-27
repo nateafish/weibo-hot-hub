@@ -1,0 +1,93 @@
+{
+  "already_available": 7,
+  "archive_candidates_deferred": 62476,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_and_search": 5,
+    "citation_only": 5,
+    "search_only": 50
+  },
+  "candidate_memberships": 1130,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 55,
+      "native_reposts": 0,
+      "records": 55,
+      "with_followers": 55
+    },
+    "reference_maintenance": {
+      "accounts": 9,
+      "native_reposts": 0,
+      "records": 9,
+      "with_followers": 9
+    }
+  },
+  "elapsed_seconds": 230.5,
+  "fetched": 53,
+  "finished_at": "2026-12-28T02:34:52+08:00",
+  "hour": "2026/12/28/02",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 2078,
+  "missing_attempts": [
+    {
+      "mid": "5380908584798373",
+      "observed_at": "2026-12-28T02:32:53+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380910654686694",
+      "observed_at": "2026-12-28T02:32:55+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380911706146900",
+      "observed_at": "2026-12-28T02:32:57+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380913370236766",
+      "observed_at": "2026-12-28T02:32:59+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380916595919164",
+      "observed_at": "2026-12-28T02:33:01+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380899348939991",
+      "observed_at": "2026-12-28T02:34:36+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5380900821929648",
+      "observed_at": "2026-12-28T02:34:39+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 61439,
+  "reused_archive": 26,
+  "reused_pc_reference_cards": 108,
+  "started_at": "2026-12-28T02:31:01+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 5,
+    "returned_truncated": 2
+  }
+}
