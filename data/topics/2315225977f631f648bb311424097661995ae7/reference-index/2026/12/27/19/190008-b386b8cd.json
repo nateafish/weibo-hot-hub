@@ -1070,18 +1070,53 @@
       "mid": "5316949468515502"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-27T19:30:47+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新华社法人微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 2131,
+        "comments_count": 223,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-27T11:30:47+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-27T11:30:47+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-27T11:30:47+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-27T11:30:47+00:00",
+        "raw": {
+          "attitudes_count": 2131,
+          "comments_count": 223,
+          "reposts_count": 305
+        },
+        "reposts_count": 305,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5183258637893768"
+      "mid": "5183258637893768",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-27T19:30:47+08:00",
+            "started_at": "2026-12-27T19:30:45+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1146,16 +1181,15 @@
         "comments_count": 2,
         "field_observations": {
           "reposts_count": {
-            "encoding": "pc_label_assumed_zero",
-            "observed_at": "2026-12-27T11:00:26+00:00",
-            "source": "pc_search_card"
+            "observed_at": "2026-12-27T11:00:37+00:00",
+            "source": "mobile_mblog"
           }
         },
         "observed_at": "2026-12-27T11:00:26+00:00",
         "raw": {
           "attitudes_count": "13",
           "comments_count": "2",
-          "reposts_count": "转发"
+          "reposts_count": 0
         },
         "reposts_count": 0,
         "source": "pc_search_card",
@@ -1165,5 +1199,5 @@
     }
   ],
   "reported_count": 45,
-  "resolved_count": 44
+  "resolved_count": 45
 }
