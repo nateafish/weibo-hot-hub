@@ -1,0 +1,98 @@
+{
+  "already_available": 22,
+  "archive_candidates_deferred": 59768,
+  "attempted": 52,
+  "attempted_by_priority": {
+    "citation_only": 7,
+    "search_only": 45
+  },
+  "candidate_memberships": 1537,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 45,
+      "native_reposts": 0,
+      "records": 45,
+      "with_followers": 45
+    },
+    "reference_maintenance": {
+      "accounts": 110,
+      "native_reposts": 0,
+      "records": 110,
+      "with_followers": 110
+    }
+  },
+  "elapsed_seconds": 209.3,
+  "fetched": 44,
+  "finished_at": "2026-12-27T09:38:01+08:00",
+  "hour": "2026/12/27/09",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 52,
+    "responses": {
+      "200": 52
+    }
+  },
+  "missing": 1981,
+  "missing_attempts": [
+    {
+      "mid": "5380653539132618",
+      "observed_at": "2026-12-27T09:36:18+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380654380353392",
+      "observed_at": "2026-12-27T09:36:21+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380657875258718",
+      "observed_at": "2026-12-27T09:36:22+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380658027300177",
+      "observed_at": "2026-12-27T09:36:24+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380658181964181",
+      "observed_at": "2026-12-27T09:36:26+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380658700748310",
+      "observed_at": "2026-12-27T09:36:28+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380660338099124",
+      "observed_at": "2026-12-27T09:36:30+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380531266261652",
+      "observed_at": "2026-12-27T09:37:58+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    }
+  ],
+  "pending": 58811,
+  "reused_archive": 52,
+  "reused_pc_reference_cards": 187,
+  "started_at": "2026-12-27T09:34:31+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 7,
+    "no_verified_expansion": 1
+  }
+}
