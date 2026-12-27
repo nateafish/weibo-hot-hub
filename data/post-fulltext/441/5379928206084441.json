@@ -1,0 +1,11 @@
+{
+  "body": "DeepSeek Harness 昨天从 v0.3.0-rc.5 跳到 v0.4.0-alpha.1，中间隔了 5 个小时，更新日志 52 项。\n最实际的变化是辅助模型那套：标题生成、思维链翻译、时间线报告、自动审查这些活，现在可以各自指定模型、服务商和推理等级，默认优先用登录账号的 DeepSeek Flash，其次 API 接的 Flash，最后才回退主模型。主模型不用再被这些杂事占上下文。\nAgent 那边也动了大手术：启动机制、主 Agent 和子 Agent 的通信接口、会话分支都重构了，子 Agent 原来那套结构化输出协议取消，调用方直接读它的最终回复，Workflow 和 Ralph 两个工具被移掉。Computer Use 加了鼠标相对位移和模拟用户输入，工作区支持同时挂多个本地目录，MCP 配置可以从 Kimi Code、ZCode、Antigravity 导入。Windows 也补了 ARM64 原生包。",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T14:40:39+08:00",
+  "mid": "5379928206084441",
+  "observed_at": "2026-12-27T14:40:41+08:00",
+  "saved_at": "2026-12-27T14:40:41+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5379928206084441",
+  "via": "fulltext_maintenance"
+}

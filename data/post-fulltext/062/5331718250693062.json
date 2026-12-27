@@ -1,0 +1,13 @@
+{
+  "body": "#DeepSeekHarness发布#\n【DeepSeek Harness 真正狠的地方，是它没有\"核心\"】\nDeepSeek 的 agent 框架 Harness 上线三天，39,735 个 star。多数人当它是又一个 Coding 工具，但架构文档开头就写了它的定位：no privileged core，没有特权核心。\nClaude Code、Codex 的内核是内置写死的。想加能力，走 MCP，在外部挂插件。agent loop 那一层，用户碰不到。\nHarness 反着来。agent loop、模型适配器、工具注册表、会话日志，全是插件，都能换。意思是这套东西没有任何一块是你改不了的。\n两条路。一条是封闭核心加开放插件，像 iOS，稳，但天花板捏在别人手里。一条是全开放，连 agent loop 都能拆了重装，像开源 Linux，乱，但没人拦你。\nDeepSeek 押的是第二条。三天四万星说明不了什么，真正要看的，是接下来有多少人真的去重写它的 agent loop，而不是装个翻译插件就完事。\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5331718250693062",
+  "observed_at": "2026-12-27T15:09:18.695428+08:00",
+  "saved_at": "2026-12-27T15:31:11+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/27/15",
+  "source_raw_path": "2026-12-27/15/pc-reference/150918-695428-b985d4fa.json.gz",
+  "source_raw_run_id": "bc2b0969155b4a51883723cb5edeae7b",
+  "url": "https://m.weibo.cn/detail/5331718250693062",
+  "via": "archive_reuse"
+}
