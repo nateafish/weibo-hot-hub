@@ -1,0 +1,951 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 665,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 19,
+    "pages_per_topic_min": 1,
+    "posts": 5627,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2026-12-28T01:00:00+08:00",
+  "collector": {
+    "batch_id": "53b3e1f8980249ec9ae18588eb176905",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 905,
+    "eligible_mids": 33,
+    "expanded_observations": 1,
+    "requests": 1,
+    "reused_observations": {
+      "archive_reuse": 16,
+      "pc_reference_raw": 16
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1295.6,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 5627,
+        "zero": 2618
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 5627,
+        "zero": 3325
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 5627,
+        "zero": 4878
+      },
+      "views_count": {
+        "null": 5627,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 5627
+  },
+  "finished_at": "2026-12-28T01:21:37+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 187,
+    "reused": 39
+  },
+  "selected_count": 51,
+  "started_at": "2026-12-28T01:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 665,
+    "pages_attempted": 741,
+    "posts": 5627,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:00:43+08:00",
+      "last_observed_at": "2026-12-28T01:06:06+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#总书记强调病树该拔就拔该伐就伐#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "总书记强调病树该拔就拔该伐就伐",
+      "topic_id": "23152248f317141e0b3d5016534620ae3a8380",
+      "unique_posts": 24
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:00:32+08:00",
+      "last_observed_at": "2026-12-28T01:20:47+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#16岁女生持刀伤人被抓#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "16岁女生持刀伤人被抓",
+      "topic_id": "2315221802122e5ca3549bee18e8b727ce9709",
+      "unique_posts": 149
+    },
+    {
+      "empty_pages": {
+        "14": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:00:41+08:00",
+      "last_observed_at": "2026-12-28T01:20:47+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#青稚冠军发言#",
+      "rank": 2,
+      "stop": "page_limit",
+      "title": "青稚冠军发言",
+      "topic_id": "231522d24ad3bf07092af4f1b9ac7b0e53f5f2",
+      "unique_posts": 117
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:00:52+08:00",
+      "last_observed_at": "2026-12-28T01:00:52+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#冰雪经济释放的蓬勃活力#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "冰雪经济释放的蓬勃活力",
+      "topic_id": "2315221fc5136baf614248be8d2f3fb102abb3",
+      "unique_posts": 9
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:00:54+08:00",
+      "last_observed_at": "2026-12-28T01:20:50+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#诚C发文#",
+      "rank": 4,
+      "stop": "page_limit",
+      "title": "诚C发文",
+      "topic_id": "2315224e5d0abaf07954b4db72ac30df195be0",
+      "unique_posts": 172
+    },
+    {
+      "empty_pages": {
+        "17": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:04+08:00",
+      "last_observed_at": "2026-12-28T01:20:50+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "天霸庆功宴",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "天霸庆功宴",
+      "topic_id": "23152239f33ff25e1c94b549a7ba6f53b3feed",
+      "unique_posts": 170
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:01:00+08:00",
+      "last_observed_at": "2026-12-28T01:20:53+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "杨超越春晚 小品",
+      "rank": 6,
+      "stop": "page_limit",
+      "title": "杨超越春晚 小品",
+      "topic_id": "231522b2fa4cf2d67d8ec551775f448799cd69",
+      "unique_posts": 166
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:01:03+08:00",
+      "last_observed_at": "2026-12-28T01:20:53+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#HHG都在哭#",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "HHG都在哭",
+      "topic_id": "231522a9f2c57e6921f9de5cb74aac6a0c4d2e",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:01:10+08:00",
+      "last_observed_at": "2026-12-28T01:20:56+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#多地官宣不办跨年#",
+      "rank": 8,
+      "stop": "page_limit",
+      "title": "多地官宣不办跨年",
+      "topic_id": "23152230c914f40c879ced0f891cb0f624ef26",
+      "unique_posts": 179
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:18+08:00",
+      "last_observed_at": "2026-12-28T01:07:32+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#税务总局回应个税APP更名#",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "税务总局回应个税APP更名",
+      "topic_id": "23152231b99ce0838bea803353008ea36d458c",
+      "unique_posts": 32
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:01:21+08:00",
+      "last_observed_at": "2026-12-28T01:20:56+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "后会友期 母带",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "后会友期 母带",
+      "topic_id": "231522387d606f90e9ac2fe955c4a482c99343",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:38+08:00",
+      "last_observed_at": "2026-12-28T01:01:38+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#警方介入女子称遭出租车司机辱骂#",
+      "rank": 11,
+      "stop": "consecutive_empty_pages",
+      "title": "警方介入女子称遭出租车司机辱骂",
+      "topic_id": "23152275ded0ca6c0e8f334fc2ae32be33c24d",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {
+        "6": "no_new_results",
+        "8": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:31+08:00",
+      "last_observed_at": "2026-12-28T01:20:59+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "纯稚 发卖",
+      "rank": 12,
+      "stop": "page_limit",
+      "title": "纯稚 发卖",
+      "topic_id": "231522aa6ddcc268adba66204d1570bf2ecfd0",
+      "unique_posts": 102
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:01:40+08:00",
+      "last_observed_at": "2026-12-28T01:20:59+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "导演晒金晨王楚然团队朋友圈截图",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "导演晒金晨王楚然团队朋友圈截图",
+      "topic_id": "231522cb63080ebe39474e2a952f8afc15dcc6",
+      "unique_posts": 169
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:54+08:00",
+      "last_observed_at": "2026-12-28T01:07:40+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "蒙古国白灾黄羊跳围栏涌入内蒙",
+      "rank": 14,
+      "stop": "consecutive_empty_pages",
+      "title": "蒙古国白灾黄羊跳围栏涌入内蒙",
+      "topic_id": "23152216deb47e6727e981921800f2147c5cee",
+      "unique_posts": 33
+    },
+    {
+      "empty_pages": {
+        "14": "no_more_results",
+        "15": "no_new_results",
+        "16": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:59+08:00",
+      "last_observed_at": "2026-12-28T01:15:50+08:00",
+      "page_retries": 0,
+      "pages": 13,
+      "pages_at_30_minutes": 13,
+      "pages_attempted": 16,
+      "query": "#曝内娱大部分明星都接不到剧本#",
+      "rank": 15,
+      "stop": "consecutive_empty_pages",
+      "title": "曝内娱大部分明星都接不到剧本",
+      "topic_id": "2315226563ae40feb64bb116b42002f085625f",
+      "unique_posts": 108
+    },
+    {
+      "empty_pages": {
+        "14": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:01:59+08:00",
+      "last_observed_at": "2026-12-28T01:21:02+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "伞稚",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "伞稚",
+      "topic_id": "231522546693c59a7c59140f5cb981ba173cf3",
+      "unique_posts": 156
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:02:20+08:00",
+      "last_observed_at": "2026-12-28T01:08:54+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#梁靖崑趴下给王楚钦让位#",
+      "rank": 17,
+      "stop": "consecutive_empty_pages",
+      "title": "梁靖崑趴下给王楚钦让位",
+      "topic_id": "231522e4bf17f4f9b4d4b8b510bc6593ce6fe8",
+      "unique_posts": 41
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:11+08:00",
+      "last_observed_at": "2026-12-28T01:21:02+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "有了AI后最大的受益人出现了",
+      "rank": 18,
+      "stop": "page_limit",
+      "title": "有了AI后最大的受益人出现了",
+      "topic_id": "23152246e3cd72505dcc0727828b29db0dedb2",
+      "unique_posts": 189
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:22+08:00",
+      "last_observed_at": "2026-12-28T01:21:04+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "马天宇 狠心",
+      "rank": 19,
+      "stop": "page_limit",
+      "title": "马天宇 狠心",
+      "topic_id": "231522f66c68a9ff60e88ac961db2d88b9ad3a",
+      "unique_posts": 188
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:02:31+08:00",
+      "last_observed_at": "2026-12-28T01:05:20+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#美国或对古巴进行特种突袭#",
+      "rank": 20,
+      "stop": "consecutive_empty_pages",
+      "title": "美国或对古巴进行特种突袭",
+      "topic_id": "231522138bc17a2439d58545d0fc3d2aa02640",
+      "unique_posts": 18
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:31+08:00",
+      "last_observed_at": "2026-12-28T01:21:05+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "天霸刺激杯夺冠",
+      "rank": 21,
+      "stop": "page_limit",
+      "title": "天霸刺激杯夺冠",
+      "topic_id": "231522493e65e36a7dbd81abdc997eba001178",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results",
+        "16": "no_new_results",
+        "19": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:02:33+08:00",
+      "last_observed_at": "2026-12-28T01:21:07+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#纯稚没有被发卖#",
+      "rank": 22,
+      "stop": "page_limit",
+      "title": "纯稚没有被发卖",
+      "topic_id": "231522075dc7528051e5fd7a0b25b841ac8264",
+      "unique_posts": 93
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:02:34+08:00",
+      "last_observed_at": "2026-12-28T01:06:38+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#青稚PEL刺激杯一晚上串了三次#",
+      "rank": 23,
+      "stop": "consecutive_empty_pages",
+      "title": "青稚PEL刺激杯一晚上串了三次",
+      "topic_id": "231522b6fcfacd1878ec82fe2123e8f48903c3",
+      "unique_posts": 23
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:02:38+08:00",
+      "last_observed_at": "2026-12-28T01:05:26+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#李宇春也是苹果充电线受害者#",
+      "rank": 24,
+      "stop": "consecutive_empty_pages",
+      "title": "李宇春也是苹果充电线受害者",
+      "topic_id": "23152283739afc5b62582910eca33118f4d5ce",
+      "unique_posts": 19
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:41+08:00",
+      "last_observed_at": "2026-12-28T01:21:08+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#黄多多晒弟弟妹妹合照#",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "黄多多晒弟弟妹妹合照",
+      "topic_id": "231522f6f9e184d687fb5a4e7ddb593c81c2a1",
+      "unique_posts": 179
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:50+08:00",
+      "last_observed_at": "2026-12-28T01:21:10+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#孙怡喜欢的都长一个样子#",
+      "rank": 26,
+      "stop": "page_limit",
+      "title": "孙怡喜欢的都长一个样子",
+      "topic_id": "23152233a2c998b13fe9338e5668947160210e",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:53+08:00",
+      "last_observed_at": "2026-12-28T01:21:10+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "告别信 网红",
+      "rank": 27,
+      "stop": "page_limit",
+      "title": "告别信 网红",
+      "topic_id": "231522b9c6eb2ae0cb25b62d1c94d93f5f1c1e",
+      "unique_posts": 172
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:02:59+08:00",
+      "last_observed_at": "2026-12-28T01:21:13+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#胖东来小羊吊坠每人限购1件#",
+      "rank": 28,
+      "stop": "page_limit",
+      "title": "胖东来小羊吊坠每人限购1件",
+      "topic_id": "231522464689f33892747773342be75c3769d1",
+      "unique_posts": 192
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:03:09+08:00",
+      "last_observed_at": "2026-12-28T01:21:13+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#Tim称影视飓风几乎没人用手剪片#",
+      "rank": 29,
+      "stop": "page_limit",
+      "title": "Tim称影视飓风几乎没人用手剪片",
+      "topic_id": "231522766e411f0bec39baaa8a11de1f68a3e5",
+      "unique_posts": 187
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:17+08:00",
+      "last_observed_at": "2026-12-28T01:11:13+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#金手镯价格一掉就是一万多#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "金手镯价格一掉就是一万多",
+      "topic_id": "23152231c366e86d3bf2f2813d3ed677eecc0f",
+      "unique_posts": 62
+    },
+    {
+      "empty_pages": {
+        "3": "no_new_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:12+08:00",
+      "last_observed_at": "2026-12-28T01:05:35+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#suk比赛途中右耳突然听不见声音#",
+      "rank": 31,
+      "stop": "consecutive_empty_pages",
+      "title": "suk比赛途中右耳突然听不见声音",
+      "topic_id": "2315220d78f209b68aa539977df7b572270f3c",
+      "unique_posts": 20
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:03:21+08:00",
+      "last_observed_at": "2026-12-28T01:21:16+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "去过澳门的人嘴是真严啊",
+      "rank": 32,
+      "stop": "page_limit",
+      "title": "去过澳门的人嘴是真严啊",
+      "topic_id": "231522df9bf49920eef8e1ebcb75f3fab86b22",
+      "unique_posts": 186
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:03:23+08:00",
+      "last_observed_at": "2026-12-28T01:21:16+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#XTNS出道预告#",
+      "rank": 33,
+      "stop": "page_limit",
+      "title": "XTNS出道预告",
+      "topic_id": "2315221b3f8f6d65a1d99a4a4f40e93723d8a2",
+      "unique_posts": 157
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:34+08:00",
+      "last_observed_at": "2026-12-28T01:09:18+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "舅妈问要不要买衣服我客气说不要",
+      "rank": 34,
+      "stop": "consecutive_empty_pages",
+      "title": "舅妈问要不要买衣服我客气说不要",
+      "topic_id": "2315225408783b981b27da4c032c6c79ad4564",
+      "unique_posts": 42
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:26+08:00",
+      "last_observed_at": "2026-12-28T01:05:41+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#花花回应#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "花花回应",
+      "topic_id": "231522b8fd0f080aa9a944564df21ea64ed583",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:03:43+08:00",
+      "last_observed_at": "2026-12-28T01:21:18+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#童家堡告别白小纯#",
+      "rank": 36,
+      "stop": "page_limit",
+      "title": "童家堡告别白小纯",
+      "topic_id": "23152245793e39dd804b9c54a2678edd071cfd",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:37+08:00",
+      "last_observed_at": "2026-12-28T01:03:37+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#天霸回应#",
+      "rank": 37,
+      "stop": "consecutive_empty_pages",
+      "title": "天霸回应",
+      "topic_id": "231522816af3fd84ca7529fabc72e9329a8751",
+      "unique_posts": 5
+    },
+    {
+      "empty_pages": {
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:44+08:00",
+      "last_observed_at": "2026-12-28T01:21:19+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "月亮",
+      "rank": 38,
+      "stop": "page_limit",
+      "title": "月亮",
+      "topic_id": "2315223b373249de714a89a8f30d2b8a7a2ff4",
+      "unique_posts": 143
+    },
+    {
+      "empty_pages": {
+        "7": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:03:56+08:00",
+      "last_observed_at": "2026-12-28T01:21:21+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "长生 王昭君",
+      "rank": 39,
+      "stop": "page_limit",
+      "title": "长生 王昭君",
+      "topic_id": "231522cd4a77c8162faf02638e846189e53293",
+      "unique_posts": 158
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:04:02+08:00",
+      "last_observed_at": "2026-12-28T01:21:22+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#2岁妹妹被7岁姐姐无故推倒缝4针#",
+      "rank": 40,
+      "stop": "page_limit",
+      "title": "2岁妹妹被7岁姐姐无故推倒缝4针",
+      "topic_id": "23152238094eba5d1eb4efb4da39e6c43f9745",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:04+08:00",
+      "last_observed_at": "2026-12-28T01:05:48+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#投降式睡觉的改善方式#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "投降式睡觉的改善方式",
+      "topic_id": "231522cb134bdd75f8c0135e5728f92bedfe1a",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:04:16+08:00",
+      "last_observed_at": "2026-12-28T01:21:24+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "Alan TC以后不会输了",
+      "rank": 42,
+      "stop": "page_limit",
+      "title": "Alan TC以后不会输了",
+      "topic_id": "2315222652b2a8010792cec535aa9996a6b38a",
+      "unique_posts": 186
+    },
+    {
+      "empty_pages": {
+        "4": "no_new_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:16+08:00",
+      "last_observed_at": "2026-12-28T01:21:25+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "纯稚",
+      "rank": 43,
+      "stop": "page_limit",
+      "title": "纯稚",
+      "topic_id": "2315222a1ffa04e45b2a875640324b04f7ec03",
+      "unique_posts": 123
+    },
+    {
+      "empty_pages": {
+        "3": "no_new_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:21+08:00",
+      "last_observed_at": "2026-12-28T01:05:54+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#杨超越跳舞真的进步了很多#",
+      "rank": 44,
+      "stop": "consecutive_empty_pages",
+      "title": "杨超越跳舞真的进步了很多",
+      "topic_id": "2315226b335c44a5b799991f61c96a23a4bc08",
+      "unique_posts": 21
+    },
+    {
+      "empty_pages": {
+        "10": "no_new_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:21+08:00",
+      "last_observed_at": "2026-12-28T01:13:08+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#谭松韵说自己体重达到新低#",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "谭松韵说自己体重达到新低",
+      "topic_id": "23152280021b778e65526b7890735e341bb13c",
+      "unique_posts": 86
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:33+08:00",
+      "last_observed_at": "2026-12-28T01:08:25+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#现售L3架构车无法OTA升级至L3#",
+      "rank": 46,
+      "stop": "consecutive_empty_pages",
+      "title": "现售L3架构车无法OTA升级至L3",
+      "topic_id": "2315220f15c96c560ca5a8d99ad21a69a96e09",
+      "unique_posts": 34
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:32+08:00",
+      "last_observed_at": "2026-12-28T01:20:00+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "郑合惠子恐婚任宥纶想领证",
+      "rank": 47,
+      "stop": "page_limit",
+      "title": "郑合惠子恐婚任宥纶想领证",
+      "topic_id": "231522e13a47689599b302fc1d4d2ce7a6c093",
+      "unique_posts": 161
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2026-12-28T01:04:46+08:00",
+      "last_observed_at": "2026-12-28T01:21:28+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "文吉儿 许飞",
+      "rank": 48,
+      "stop": "page_limit",
+      "title": "文吉儿 许飞",
+      "topic_id": "231522631601b9259df447c2634414784ac23d",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:44+08:00",
+      "last_observed_at": "2026-12-28T01:09:38+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#胡歌唐嫣转发繁花官博#",
+      "rank": 49,
+      "stop": "consecutive_empty_pages",
+      "title": "胡歌唐嫣转发繁花官博",
+      "topic_id": "2315225b60718cc18fc0122307e18985b2a377",
+      "unique_posts": 49
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2026-12-28T01:04:49+08:00",
+      "last_observed_at": "2026-12-28T01:04:49+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "欧洲72小时占房是真的吗",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "欧洲72小时占房是真的吗",
+      "topic_id": "231522cf28313437bd80508dcdf5bb5f779c84",
+      "unique_posts": 5
+    }
+  ],
+  "unresolved_topics": []
+}
