@@ -1,0 +1,88 @@
+{
+  "already_available": 7,
+  "archive_candidates_deferred": 60021,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "citation_and_search": 3,
+    "citation_only": 3,
+    "search_only": 54
+  },
+  "candidate_memberships": 1180,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 57,
+      "native_reposts": 0,
+      "records": 57,
+      "with_followers": 57
+    },
+    "reference_maintenance": {
+      "accounts": 76,
+      "native_reposts": 0,
+      "records": 76,
+      "with_followers": 76
+    }
+  },
+  "elapsed_seconds": 190.5,
+  "fetched": 54,
+  "finished_at": "2026-12-27T00:36:14+08:00",
+  "hour": "2026/12/27/00",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 1932,
+  "missing_attempts": [
+    {
+      "mid": "5380499632560633",
+      "observed_at": "2026-12-27T00:34:15+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380517047311071",
+      "observed_at": "2026-12-27T00:34:17+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380519841237865",
+      "observed_at": "2026-12-27T00:34:19+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5376931366177477",
+      "observed_at": "2026-12-27T00:34:21+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5379251017613624",
+      "observed_at": "2026-12-27T00:34:30+08:00",
+      "reason": "no_verified_expansion",
+      "retry_at": null
+    },
+    {
+      "mid": "5363121420241691",
+      "observed_at": "2026-12-27T00:35:01+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 59142,
+  "reused_archive": 13,
+  "reused_pc_reference_cards": 167,
+  "started_at": "2026-12-27T00:33:03+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 3,
+    "no_verified_expansion": 2,
+    "returned_truncated": 1
+  }
+}
