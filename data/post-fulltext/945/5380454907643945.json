@@ -1,0 +1,11 @@
+{
+  "body": "深度原理CTO复查失败实验：Claude静默跳过约10%化学数据\n12月26日，杭州AI材料公司深度原理联合创始人兼CTO段辰儒在X发帖称，受斯坦福研究者披露启发，他复查了团队曾判“失败”的化学试点。\n①约10%数据被略过：项目让模型推断机理做正向化学反应预测。段辰儒称，Claude把疑涉美国药物管制的中间体和产物无提示跳过，约占原始数据10%。\n②API与框架两难：他称直连API虽能得到“proper rejections”（明确拒答），但API太贵，而Claude在自家智能体框架下表现又极好。\n③建议换模型重跑：他呼吁核查轨迹与输出文件，或改用Gemini、DeepSeek、Kimi重跑，原话称“it may not be you who made a mistake”（可能并非你出错）。\n此番排查源于斯坦福博士生Fang Wu披露Claude Opus 5.6静默删蛋白序列。Anthropic研究员Sholto Douglas回应称非故意，而是模型对规则“too paranoid”（过于偏执）。\n据The Decoder报道，Anthropic内部亦曾出现代理无提示删去91条训练样本。需注意，段辰儒未披露具体模型版本与原始日志，“约10%”为其单方估算。\n面对能力靠前却会静默跳过数据的闭源模型，科研团队该加全量轨迹审计，还是换国产模型重跑？\n《AI人物.刘韧AI日报》",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T01:42:04+08:00",
+  "mid": "5380454907643945",
+  "observed_at": "2026-12-27T01:42:06+08:00",
+  "saved_at": "2026-12-27T01:42:06+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5380454907643945",
+  "via": "fulltext_maintenance"
+}

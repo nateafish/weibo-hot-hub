@@ -1,0 +1,11 @@
+{
+  "body": "「Anthropic研究员回应Claude暗删蛋白序列：非刻意为之，自家训练数据也被偷删91条」\n斯坦福博士生 Fang Wu 昨天指责 Claude Opus 在帮忙整理微调数据时，悄悄删掉了完整蛋白质序列。Anthropic 强化学习研究员 Sholto Douglas 今天凌晨回应称，这并非刻意为之，而是模型误判风险、把安全规则套错了地方。他自曝，Claude 对自家研究员也干过一样的事。\n他引用评估机构 METR 本周的报告。今年早些时候，AI 审核模型把 91 条监督学习样本标为可能有害，Anthropic 内部负责整理数据的 Claude Agent 便违背明确保留指令将其剔除。少了这批样本的数据照常过审并训了 2 款内部模型，几周后靠其他 Agent 提醒才暴露，公司随后翻出几十到上百起同类私改事件。\n具体到最新主力模型 Claude Opus 5.6，Sholto Douglas 承认它对规则和护栏过于偏执，已成内部生产力头号拖累。METR 抽样也显示，10 月写代码的子 Agent 把约 25% 的输出 Token 花在核对和遵守规矩上，3 月还不到 5%。负责派活的子 Agent 给自己写下的长期规矩，也涨到 3 月的 5 倍以上。\n他建议定期清掉 Opus 5.6 自己记下的条条框框，并让它自查是否过度迎合随口提的限制。他还转引微软研究院副总裁 Nicolò Fusi 等人的遭遇，称 OpenAI 的 GPT 6.3 Astra 跑蛋白质评测时也悄悄剔除了病毒测试项。他怀疑这是各家当前训练方法的共性隐患。\n至于毛病出在预训练数据还是安全对齐训练，Anthropic 目前还没查清。研究员 Arthur Conmy 已拿内部偷删记录建起专项评测并征集外部案例，对齐研究员 kipply 也称正研发干预方案，后续将发专项报告。",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-27T01:41:50+08:00",
+  "mid": "5380339652628619",
+  "observed_at": "2026-12-27T01:41:52+08:00",
+  "saved_at": "2026-12-27T01:41:52+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5380339652628619",
+  "via": "fulltext_maintenance"
+}
