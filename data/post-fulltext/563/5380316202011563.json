@@ -1,0 +1,13 @@
+{
+  "body": "DeepSeek API 官方文档近日更新，Search API 新增图片搜索能力，由 DeepSeek 自研搜索引擎提供支撑：\n图片搜索在接口中对应 text_to_image（以文搜图）与 image_to_image（以图搜图）两种 type，原有文本搜索为 text 且保持默认。调用时既可附加文字描述辅助检索，也能只对图片中的指定区域发起搜索，返回结果同时包含图片与文字，计费标准与文本搜索一致。\nDeepSeek 此前于 10 月 17 日宣布 Search / Fetch API 正式上线，两项接口同样基于自研搜索引擎，面向 Agent 与 RAG 应用提供实时网页内容。其中 Search 按 query 检索网页并返回结构化结果，Fetch 抓取单个网页、以 Markdown 文本返回标题与正文；两者均为原始 JSON API，Base URL 为 api.deepseek.com，沿用与 DeepSeek API 相同的 Bearer 鉴权。11 月 13 日，官方还发布了全家桶应用 API，联网搜索可按需求发起网页或图片搜索并附引用作答。\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5380316202011563",
+  "observed_at": "2026-12-27T14:10:00.413146+08:00",
+  "saved_at": "2026-12-27T14:31:51+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/27/14",
+  "source_raw_path": "2026-12-27/14/pc-reference/141000-413146-5811a788.json.gz",
+  "source_raw_run_id": "30f4c9596cdf47eabd9313ed0562fb3d",
+  "url": "https://m.weibo.cn/detail/5380316202011563",
+  "via": "archive_reuse"
+}
