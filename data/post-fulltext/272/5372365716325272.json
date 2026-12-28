@@ -1,0 +1,11 @@
+{
+  "body": "【\n#MiniMaxM4发布每百万Token输入5元#\n#MiniMaxM4模型发布#\n】MiniMax M4模型发布：能充分利用阿里、华为超节点，每百万 Token 输入 5 元\n新浪科技讯 12月4日上午消息，MiniMax 宣布最新的M4模型发布，该模型拥有 2.74 万亿参数、单 Token 激活 660 亿参数、支持百万 Token 上下文的原生多模态模型，系公司迄今训练过的最智能的模型。在包括编程、专业知识、RSI、芯片设计、金融和商业、设计（3D 建模、游戏、视频制作）以及 Computer Use 上，M4 都站在了国内模型和开源模型的智能前沿。\n在保证训练稳定性的情况下，M4找到了极大降低单 Token HBM 需求的设计——新的模型结构 MSA2 和配套的 MFlashKV。\n其中，M4 的全部 68 个注意力层都使用公司新提出的稀疏注意力机制 MSA2 （MiniMax Sparse Attention 2）。通过共享 KV 的 Multi-Query Attention、细粒度的块稀疏注意力、压缩的多头索引，以及提前两层的索引预测，相对于上一个版本，单 Token 需要的 KV 容量下降了4倍，Prefilling 和 Decoding 吞吐分别提升了 4.48 倍和 8 倍。\n此外，公司还设计了 MFlashKV 来搭配 MSA2 使用。在实际 Decoding 过程中，可将绝大部分 KV Cache 放到 SSD 中，仅将热块与索引留在 HBM 中。针对需要从 SSD 中实时读取的 KV Cache 块的加载，通过 lookahead 机制将 index 计算和加载过程完全掩盖在了前一层的计算中。 这使得公司能在 Decoding 中大幅度减少HBM占用，同时没有引入额外的开销。\n据悉，通过上述的设计，M4 能充分利用国产芯片，包括华为的 950DT 和平头哥的真武 M890 超节点。\n在输出速度是 100TPS 的情况下，在华为 950DT 上部署的 M4 的吞吐比英伟达最先进的 GB300 上部署的 Kimi-K3.1 大 3 倍（相关测试数据援引于 SemiAnalysis）。而 950DT 的 HBM 容量和算力分别只有 GB300 的 50% 和 13%。这种模型架构带来的吞吐优势使得M4可以大规模低成本的推进强化学习的后训练。\n在定价方面，M4国内 API 定价为每百万 Token 输入 5 元、输出 20 元、缓存读取 0.3 元；海外 API 定价为每百万 Token 输入 0.8 美元、输出 3.1 美元、缓存读取 0.05 美元。",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-29T03:41:28+08:00",
+  "mid": "5372365716325272",
+  "observed_at": "2026-12-29T03:41:29+08:00",
+  "saved_at": "2026-12-29T03:41:29+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5372365716325272",
+  "via": "fulltext_maintenance"
+}
