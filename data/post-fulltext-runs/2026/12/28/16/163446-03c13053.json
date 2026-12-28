@@ -1,0 +1,88 @@
+{
+  "already_available": 126,
+  "archive_candidates_deferred": 64305,
+  "attempted": 39,
+  "attempted_by_priority": {
+    "citation_and_search": 1,
+    "citation_only": 5,
+    "direct_citation": 1,
+    "search_only": 32
+  },
+  "candidate_memberships": 1412,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 36,
+      "native_reposts": 1,
+      "records": 36,
+      "with_followers": 36
+    },
+    "reference_maintenance": {
+      "accounts": 137,
+      "native_reposts": 0,
+      "records": 137,
+      "with_followers": 137
+    }
+  },
+  "elapsed_seconds": 195.6,
+  "fetched": 33,
+  "finished_at": "2026-12-28T16:38:01+08:00",
+  "hour": "2026/12/28/16",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 39,
+    "responses": {
+      "200": 39
+    }
+  },
+  "missing": 2174,
+  "missing_attempts": [
+    {
+      "mid": "5380665216074225",
+      "observed_at": "2026-12-28T16:36:47+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5381056267551987",
+      "observed_at": "2026-12-28T16:36:49+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5381127314605479",
+      "observed_at": "2026-12-28T16:36:51+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5381127374113413",
+      "observed_at": "2026-12-28T16:36:53+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5381128800440326",
+      "observed_at": "2026-12-28T16:36:55+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5380045403328829",
+      "observed_at": "2026-12-28T16:36:57+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 63168,
+  "reused_archive": 50,
+  "reused_pc_reference_cards": 252,
+  "started_at": "2026-12-28T16:34:46+08:00",
+  "stop": "collection_window",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 3,
+    "returned_truncated": 3
+  }
+}
