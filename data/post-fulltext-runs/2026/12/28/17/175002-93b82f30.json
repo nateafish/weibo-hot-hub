@@ -1,0 +1,102 @@
+{
+  "already_available": 0,
+  "archive_candidates_deferred": 64443,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "search_only": 60
+  },
+  "candidate_memberships": 0,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 60,
+      "native_reposts": 0,
+      "records": 60,
+      "with_followers": 60
+    }
+  },
+  "elapsed_seconds": 141.9,
+  "fetched": 50,
+  "finished_at": "2026-12-28T17:52:23+08:00",
+  "hour": "2026/12/28/17",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 2197,
+  "missing_attempts": [
+    {
+      "mid": "5381128081900609",
+      "observed_at": "2026-12-28T17:51:01+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5297710139706026",
+      "observed_at": "2026-12-28T17:51:43+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5299439004549746",
+      "observed_at": "2026-12-28T17:51:47+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5300588948492225",
+      "observed_at": "2026-12-28T17:51:49+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5301396794771626",
+      "observed_at": "2026-12-28T17:51:51+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5301516348949502",
+      "observed_at": "2026-12-28T17:51:53+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5303963668973320",
+      "observed_at": "2026-12-28T17:51:59+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5304002813368886",
+      "observed_at": "2026-12-28T17:52:01+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5304241340288724",
+      "observed_at": "2026-12-28T17:52:05+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5319844832740358",
+      "observed_at": "2026-12-28T17:52:21+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 63316,
+  "reused_archive": 0,
+  "reused_pc_reference_cards": 0,
+  "started_at": "2026-12-28T17:50:02+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "returned_truncated": 10
+  }
+}
