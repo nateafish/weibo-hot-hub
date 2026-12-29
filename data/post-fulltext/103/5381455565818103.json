@@ -1,0 +1,13 @@
+{
+  "body": "#摩尔线程发布MTTC256超节点#\n#摩尔线程超节点性能超国际旗舰6%#\n摩尔线程 MTT C256 对标的「国际旗舰超节点 GBXXX NXX72」，其实就是英伟达 72 卡 NVL72 方案嘛，看结果确实不错：\n• 大模型训练：在 Kimi K3.1 Pro 训练任务中，C256 的吞吐达到对标超节点的 106%（领先 6%）。\n• 大模型推理：在 DeepSeek-V4.1-Flash 的 Decode（解码）测试中，C256 整机输出吞吐达到对标超节点的 142%（约 1.4 倍）\n当然，单卡性能还是比不了的，靠的是单层 Scale-up 256 卡全互联。\n英伟达 NVL72 是单柜 72 颗 GPU，而 MTT C256 字面意思就是两柜并柜 256 颗 GPU，也就是用 3.55 倍的芯片数量，还有37TB 的超大统一显存池以及 1,024 TB/s 的聚合显存带宽，去弥补单卡算力与制程上的代差。\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5381455565818103",
+  "observed_at": "2026-12-29T15:09:55.958061+08:00",
+  "saved_at": "2026-12-29T15:31:49+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/29/15",
+  "source_raw_path": "2026-12-29/15/pc-reference/150955-958061-952d7cf3.json.gz",
+  "source_raw_run_id": "c140cfcd8ca14eb7bf273f9b2425e5e8",
+  "url": "https://m.weibo.cn/detail/5381455565818103",
+  "via": "archive_reuse"
+}
