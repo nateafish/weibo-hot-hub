@@ -571,18 +571,53 @@
       "mid": "5381152267043385"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-30T04:31:04+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中国江苏网官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
       "category": "媒体",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 1,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-29T20:31:04+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-29T20:31:04+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-29T20:31:04+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-29T20:31:04+00:00",
+        "raw": {
+          "attitudes_count": 1,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5381148781577507"
+      "mid": "5381148781577507",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-30T04:31:04+08:00",
+            "started_at": "2026-12-30T04:31:02+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -797,18 +832,53 @@
       "mid": "5378495007687630"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-30T04:31:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中南财经政法大学",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
       "category": "认证用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 0,
+        "comments_count": 0,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-29T20:31:06+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-29T20:31:06+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-29T20:31:06+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-29T20:31:06+00:00",
+        "raw": {
+          "attitudes_count": 0,
+          "comments_count": 0,
+          "reposts_count": 0
+        },
+        "reposts_count": 0,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5381573807703057"
+      "mid": "5381573807703057",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-30T04:31:06+08:00",
+            "started_at": "2026-12-30T04:31:04+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -965,5 +1035,5 @@
     }
   ],
   "reported_count": 35,
-  "resolved_count": 33
+  "resolved_count": 35
 }
