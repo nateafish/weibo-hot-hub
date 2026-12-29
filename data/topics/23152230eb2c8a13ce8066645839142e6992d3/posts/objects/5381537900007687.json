@@ -1,0 +1,23 @@
+{
+  "account": {
+    "badge": "达人",
+    "observed_at": "2026-12-29T19:03:29+08:00",
+    "source": "mobile_user",
+    "verified": false,
+    "verified_type": 220
+  },
+  "body": "#DeepSeek实施修复#\n大模型服务出现波动，多半不是模型能力的问题，而是推理侧的容量与调度。一次请求要经过网关、排队调度、KV Cache 分配，再到逐 token 生成，任一环节堆积，用户看到的都是“转圈”。工程上常用的手段是限流、优先级队列、多地域分流和灰度回滚，而非简单加机器：GPU 显存和并行度决定了扩容有粒度，不够就得整组加。这次较快进入修复，说明定位还算准。个人看法：参数之外，稳定交付也是护城河，用户未必在意模型多大，只在意能不能用。",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-29T19:03:27+08:00",
+    "search_body": "#DeepSeek实施修复#\n大模型服务出现波动，多半不是模型能力的问题，而是推理侧的容量与调度。一次请求要经过网关、排队调度、KV Cache 分配，再到逐 token 生成，任一环节堆积，用户看到的都是“转圈”。工程上常用的手段是限流、优先级队列、多地域分流和灰度回滚，而非简单加机器：GPU 显存和并行度 ...\n全文",
+    "search_observed_at": "2026-12-29T19:03:18+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Tue Dec 29 19:01:22 +0800 2026",
+  "mid": "5381537900007687",
+  "uid": "2455313734",
+  "url": "https://m.weibo.cn/detail/5381537900007687",
+  "username": "喵本喵叁肆"
+}
