@@ -1,0 +1,79 @@
+{
+  "already_available": 0,
+  "archive_candidates_deferred": 68904,
+  "attempted": 60,
+  "attempted_by_priority": {
+    "search_only": 60
+  },
+  "candidate_memberships": 0,
+  "detail_observations": {
+    "fulltext_maintenance": {
+      "accounts": 56,
+      "native_reposts": 1,
+      "records": 56,
+      "with_followers": 56
+    }
+  },
+  "elapsed_seconds": 164.0,
+  "fetched": 54,
+  "finished_at": "2026-12-30T06:52:46+08:00",
+  "hour": "2026/12/30/06",
+  "http": {
+    "interval_seconds": 2.0,
+    "paused": 0,
+    "requests": 60,
+    "responses": {
+      "200": 60
+    }
+  },
+  "missing": 2434,
+  "missing_attempts": [
+    {
+      "mid": "5375256806032642",
+      "observed_at": "2026-12-30T06:51:21+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    },
+    {
+      "mid": "5375261039398606",
+      "observed_at": "2026-12-30T06:51:45+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5375266020921617",
+      "observed_at": "2026-12-30T06:52:12+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5375267824730545",
+      "observed_at": "2026-12-30T06:52:28+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5375270152569021",
+      "observed_at": "2026-12-30T06:52:38+08:00",
+      "reason": "no_detail",
+      "retry_at": null
+    },
+    {
+      "mid": "5375270514591030",
+      "observed_at": "2026-12-30T06:52:42+08:00",
+      "reason": "returned_truncated",
+      "retry_at": null
+    }
+  ],
+  "pending": 67536,
+  "reused_archive": 0,
+  "reused_pc_reference_cards": 0,
+  "started_at": "2026-12-30T06:50:02+08:00",
+  "stop": "request_limit",
+  "trigger": "scheduled",
+  "unreadable_pc_reference_responses": 0,
+  "unresolved": {
+    "no_detail": 4,
+    "returned_truncated": 2
+  }
+}
