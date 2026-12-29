@@ -1,13 +1,17 @@
 {
-  "checked_at": "2026-12-28T16:54:02+08:00",
+  "checked_at": "2026-12-29T16:52:57+08:00",
   "mobile": {
-    "reason": "mobile_api_config_reports_logged_out",
+    "login": true,
     "required": false,
-    "status": "invalid"
+    "sample_posts": 15,
+    "sample_status": "valid",
+    "status": "valid"
   },
   "pc": {
-    "reason": "pc_public_hotlist_available_ai_sample_empty",
-    "status": "invalid"
+    "hotlist_source": "public_fallback",
+    "hotlist_topics": 51,
+    "primary_reason": "pc_hotlist_no_rows_or_login_marker",
+    "status": "valid"
   },
-  "status": "invalid"
+  "status": "valid"
 }
