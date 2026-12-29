@@ -1,0 +1,13 @@
+{
+  "body": "强化学习在大语言模型推理中的核心启示：验证机制决定推理能力的上限\n• 计算成本指数级下降，推动利用更强计算力的通用方法成为AI发展的关键——搜索与学习是最具扩展性的技术路径。\n• 长思维链（Chain-of-Thought, CoT）展现出错误纠正、多策略尝试、分步拆解问题和答案复核等复杂行为，强化学习助力模型在推理时动态调整策略，提升准确性。\n• 验证（Verification）往往比生成更易实现，例如数独解答或代码生成的正确性验证远比生成本身简单，验证作为奖励信号极大促进RL训练效率。\n• 传统判别式验证器（Discriminative Verifiers）受限于线性评分，无法利用测试时的额外计算资源；生成式验证器（Generative Verifiers）通过生成链式推理过程，实现“思考式”验证，支持并行测试计算和复杂推理。\n• 自我验证（Self-Verification）融合推理与验证功能，允许模型反复检查自身推理步骤，显著提升推理结果的可靠性和可扩展性。\n• 训练验证器需解决奖励定义不明确（Reward Underspecification）和跨领域泛化难题，未来方向包括非可验证领域的强化学习扩展及高质量生成式链式验证器的构建。\n• 这体现了AI发展的“苦涩教训”：更少人工结构设计，更依赖大量计算和自动化学习过程，验证机制是突破推理瓶颈的关键所在。\n详细解读👉 incompleteideas.net/IncIdeas/BitterLesson.html\nSlides🔗 drive.google.com/file/d/1xd9gPMakWhKl5JlcQqrAIN7gVoxNsS5M/view\n#强化学习#\n#大规模语言模型#\n#链式推理#\n#验证机制#\n#人工智能#\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5204166840159879",
+  "observed_at": "2026-12-29T21:01:52.877612+08:00",
+  "saved_at": "2026-12-29T21:31:27+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/29/21",
+  "source_raw_path": "2026-12-29/21/pc-reference/210152-877612-42d7d3e0.json.gz",
+  "source_raw_run_id": "a275e8f3c7a0472c957de4bf2c4a3056",
+  "url": "https://m.weibo.cn/detail/5204166840159879",
+  "via": "archive_reuse"
+}
