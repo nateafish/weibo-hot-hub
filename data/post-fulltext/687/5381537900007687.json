@@ -1,0 +1,13 @@
+{
+  "body": "#DeepSeek实施修复#\n大模型服务出现波动，多半不是模型能力的问题，而是推理侧的容量与调度。一次请求要经过网关、排队调度、KV Cache 分配，再到逐 token 生成，任一环节堆积，用户看到的都是“转圈”。工程上常用的手段是限流、优先级队列、多地域分流和灰度回滚，而非简单加机器：GPU 显存和并行度决定了扩容有粒度，不够就得整组加。这次较快进入修复，说明定位还算准。个人看法：参数之外，稳定交付也是护城河，用户未必在意模型多大，只在意能不能用。",
+  "evidence": "source_confirmed",
+  "mid": "5381537900007687",
+  "observed_at": "2026-12-29T19:03:27+08:00",
+  "saved_at": "2026-12-29T20:33:41+08:00",
+  "source": "m.weibo.cn/detail",
+  "source_batch_id": "c9547a7554f24ecca37b642cd4f2f37f",
+  "source_capture_hour": "2026/12/29/19",
+  "source_path": "data/topics/23152230eb2c8a13ce8066645839142e6992d3/posts/objects/5381537900007687.json",
+  "url": "https://m.weibo.cn/detail/5381537900007687",
+  "via": "archive_reuse"
+}
