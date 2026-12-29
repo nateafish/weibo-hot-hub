@@ -1836,18 +1836,53 @@
       "mid": "5098909985145430"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-29T20:30:24+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话粉丝钻咖（博君一肖超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
       "category": "金橙V",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 315,
+        "comments_count": 53,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-29T12:30:24+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-29T12:30:24+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-29T12:30:24+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-29T12:30:24+00:00",
+        "raw": {
+          "attitudes_count": 315,
+          "comments_count": 53,
+          "reposts_count": 92
+        },
+        "reposts_count": 92,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5354597540694082"
+      "mid": "5354597540694082",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-29T20:30:23+08:00",
+            "started_at": "2026-12-29T20:30:21+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1956,5 +1991,5 @@
     }
   ],
   "reported_count": 85,
-  "resolved_count": 84
+  "resolved_count": 85
 }
