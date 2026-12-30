@@ -148,26 +148,23 @@
         "comments_count": 0,
         "field_observations": {
           "attitudes_count": {
-            "encoding": "pc_label_assumed_zero",
-            "observed_at": "2026-12-30T22:04:12+00:00",
-            "source": "pc_search_card"
+            "observed_at": "2026-12-30T22:02:36+00:00",
+            "source": "mobile_mblog"
           },
           "comments_count": {
-            "encoding": "pc_label_assumed_zero",
-            "observed_at": "2026-12-30T22:04:12+00:00",
-            "source": "pc_search_card"
+            "observed_at": "2026-12-30T22:02:36+00:00",
+            "source": "mobile_mblog"
           },
           "reposts_count": {
-            "encoding": "pc_label_assumed_zero",
-            "observed_at": "2026-12-30T22:04:12+00:00",
-            "source": "pc_search_card"
+            "observed_at": "2026-12-30T22:02:36+00:00",
+            "source": "mobile_mblog"
           }
         },
         "observed_at": "2026-12-30T22:04:12+00:00",
         "raw": {
-          "attitudes_count": "赞",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "attitudes_count": 0,
+          "comments_count": 0,
+          "reposts_count": 0
         },
         "reposts_count": 0,
         "source": "pc_search_card",
@@ -187,21 +184,19 @@
         "comments_count": 0,
         "field_observations": {
           "comments_count": {
-            "encoding": "pc_label_assumed_zero",
-            "observed_at": "2026-12-30T22:04:19+00:00",
-            "source": "pc_search_card"
+            "observed_at": "2026-12-30T22:02:36+00:00",
+            "source": "mobile_mblog"
           },
           "reposts_count": {
-            "encoding": "pc_label_assumed_zero",
-            "observed_at": "2026-12-30T22:04:19+00:00",
-            "source": "pc_search_card"
+            "observed_at": "2026-12-30T22:02:36+00:00",
+            "source": "mobile_mblog"
           }
         },
         "observed_at": "2026-12-30T22:04:19+00:00",
         "raw": {
           "attitudes_count": "1",
-          "comments_count": "评论",
-          "reposts_count": "转发"
+          "comments_count": 0,
+          "reposts_count": 0
         },
         "reposts_count": 0,
         "source": "pc_search_card",
@@ -1647,18 +1642,51 @@
       "mid": "5381627735965988"
     },
     {
-      "account": null,
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-31T06:31:13+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
       "category": "普通用户",
       "engagement": {
-        "attitudes_count": null,
-        "comments_count": null,
-        "observed_at": null,
-        "raw": {},
-        "reposts_count": null,
-        "source": null,
+        "attitudes_count": 757,
+        "comments_count": 63,
+        "field_observations": {
+          "attitudes_count": {
+            "observed_at": "2026-12-30T22:31:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "comments_count": {
+            "observed_at": "2026-12-30T22:31:13+00:00",
+            "source": "mobile_mblog"
+          },
+          "reposts_count": {
+            "observed_at": "2026-12-30T22:31:13+00:00",
+            "source": "mobile_mblog"
+          }
+        },
+        "observed_at": "2026-12-30T22:31:13+00:00",
+        "raw": {
+          "attitudes_count": 757,
+          "comments_count": 63,
+          "reposts_count": 24
+        },
+        "reposts_count": 24,
+        "source": "mobile_mblog",
         "views_count": null
       },
-      "mid": "5381534936992180"
+      "mid": "5381534936992180",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-31T06:31:13+08:00",
+            "started_at": "2026-12-31T06:31:12+08:00"
+          }
+        }
+      }
     },
     {
       "account": {
@@ -1684,5 +1712,5 @@
     }
   ],
   "reported_count": 72,
-  "resolved_count": 71
+  "resolved_count": 72
 }
