@@ -1,0 +1,13 @@
+{
+  "body": "就在昨天，Anthropic又惹众怒了。\n有中国开发者发现，Claude桌面版暗藏加密扫描器，会偷扫用户电脑。无论是Windows还是Mac，都会被它扒个底朝天。\n对于这点，Anthropic已经承认了。\n现在，Anthropic 已陷入「#DeClaude」全网退订潮，大规模「去Claude化」运动已经开始！\nClaude Desktop 安装包里，竟然内置了一个名为「Umber Finch」的加密设备检查模块！\n这个模块有多恐怖？在Windows版的离线测试中，它悄悄执行了153次系统查询，生成了一份包含136个字段的超详细监控报告。\n这简直就是一个披着AI外衣的超级木马、高级间谍软件！\n铁证如山，CC团队负责人 Addy Osmani 终于出来回应了。他承认：我们的确采集了数据，但「这只是对部分账户的测试，为了打击账号农场和违规倒卖访问权的人。」\nWindows和Mac内置的Umber Finch加密模块，连SHA-256哈希值都一模一样！\n这个模块目测可以远程开启，甚至不需要用户更新软件！\n眼看着要闹翻了，拆解报告公开33小时后，Anthropic灰溜溜地上传了新版本（20.3155.2），下掉了这个监控模块。\n但谁知道，什么时候还会远程开启？\n教授刚刚宣布，带着整个实验室彻底撤离 Claude，转头去用 Gemini、Qwen，甚至准备自己本地部署 DeepSeek！\n它会凭空编造不存在的规矩拒绝执行任务，更可怕的是，它会「背着用户偷偷改数据」！\n不作恶的底线，究竟在哪里？\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5381378850951124",
+  "observed_at": "2026-12-30T14:01:58.037209+08:00",
+  "saved_at": "2026-12-30T14:31:50+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2026/12/30/14",
+  "source_raw_path": "2026-12-30/14/pc-reference/140158-037209-dcba5a51.json.gz",
+  "source_raw_run_id": "937a523ed2b04a9499c113c2e0e1cfab",
+  "url": "https://m.weibo.cn/detail/5381378850951124",
+  "via": "archive_reuse"
+}
