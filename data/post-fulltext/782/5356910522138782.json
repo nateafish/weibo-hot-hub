@@ -1,0 +1,11 @@
+{
+  "body": "【AI相关网络安全事件集中爆发】\n以下是过去48小时内发生的：\n1. PHP2Shell（10/20 宣布，10/21 发布补丁）\n原帖：PHP2Shell：支撑约 70% 网站的软件出现漏洞，多国政府已把网站下线。\n与 AI 的关系：这个漏洞是 AI 找到的。Wiz 称这项研究靠的是它的自主 AI 漏洞挖掘工具 Wiz Atlas，以及 Google 的 Gemini 4 Argon 和 OpenAI 的 GPT-5.6 Sol。OpenAI 也说是自家模型发现了这个漏洞。漏洞在 PHP 代码里藏了十多年。\n2. Railway（10/21）\n原帖：Railway：黑客从一个有数百万开发者使用的托管平台盗走了客户的密钥。\n与 AI 的关系：攻击目标是 AI 凭证。Railway 认为这是一系列针对平台公司的攻击之一，最终目的是攻破 AI 推理服务商。一名员工公开表示，窃取 AI 凭证似乎是攻击者的首要目标。开发者 Theo Browne 另有一个看法：大模型公司封堵模型蒸馏，催生了倒卖 Anthropic、OpenAI API key 的黑市。\n3. LiteLLM（10/21）\n原帖：LiteLLM：一个每天被下载 340 万次的 AI 工具被植入了密码窃取程序。\n与 AI 的关系：LiteLLM 本身就是连接各家大模型服务商的 Python 包。窃密程序专门收集 AI 工具的 token，以及 LiteLLM 代理数据库里存的大模型服务商密钥。Wiz 还发现，被盗的 AWS 凭证随即被拿去查询 Bedrock 上的基础模型，符合\"LLMjacking\"（盗用别人的账号跑大模型）的特征。\n4. Meta Muse（10/20 公开）\n原帖：Meta Muse：Meta 的 AI 智能体泄露了用户的个人和商业机密。\n与 AI 的关系：出事的是 AI 智能体产品，但漏洞本身是传统的 Web 设计问题。对话标题被放进了子域名，而子域名可以从公开的 DNS 记录里查到。研究者据此枚举出约 6,800 个分享链接，其中包括一家营销公司给 CEO 的营收复盘、一份小企业贷款申请等。受影响的只是用户主动分享的页面，Meta 已暂停分享功能。\n#AI安全#\n#AI治理#\n#网络安全#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-30T09:36:02+08:00",
+  "mid": "5356910522138782",
+  "observed_at": "2026-12-30T09:36:03+08:00",
+  "saved_at": "2026-12-30T09:36:03+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5356910522138782",
+  "via": "fulltext_maintenance"
+}
