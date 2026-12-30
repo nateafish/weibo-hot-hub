@@ -1,0 +1,11 @@
+{
+  "body": "代码泄露传闻怎么验？先比对 git blob 哈希\n#Gemini代码被盗#\n这类热搜出来先别急着转。判断一份“泄露仓库”真假，三步就够。一、把可疑仓库和官方仓库各拉一份，用 git rev-list --objects 导出所有 blob 的 SHA1 取交集：SHA1 相同即逐字节一致，这是最硬的物证。二、翻最早那条 commit 的日期，早于官方开源时间的，来源就得打个问号。三、grep 内部域名、内网路径、作者邮箱这类残留。",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-30T11:41:29+08:00",
+  "mid": "5381755024707889",
+  "observed_at": "2026-12-30T11:41:30+08:00",
+  "saved_at": "2026-12-30T11:41:30+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5381755024707889",
+  "via": "fulltext_maintenance"
+}
