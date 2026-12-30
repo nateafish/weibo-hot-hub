@@ -1,0 +1,13 @@
+{
+  "body": "阿里开源的 Qwen4-35B-A3B，主模型拥有350亿参数，但每个 Token 仅需激活约30亿参数，在第三方综合智能评测中，得分仅比 Mistral Large 4 低一分。\n它采用了3:1混合注意力架构，结合低精度缓存量化技术，可以将百万 Token 上下文的缓存开销从传统架构下的80 GiB降低至8 GiB以内。\n不过这并不意味着8GB显卡就能完整运行百万上下文的大模型，但确实大幅降低了长上下文模型的本地部署门槛。\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5381762213742465",
+  "observed_at": "2026-12-30T15:17:10+08:00",
+  "saved_at": "2026-12-30T15:32:24+08:00",
+  "source": "s.weibo.com/search",
+  "source_batch_id": "3b6b230d46ee4bbc9cf4c8a7b2bfa581",
+  "source_capture_hour": "2026/12/30/15",
+  "source_path": "data/topics/23152294a08da1fecbb6e8b46990538c7b50b2/posts/objects/5381762213742465.json",
+  "url": "https://weibo.com/5510150078/Ryj0xfHAl",
+  "via": "archive_reuse"
+}

@@ -1,0 +1,11 @@
+{
+  "body": "上游一收紧接口就慌？先数模型名写死几处\n上游一收紧限制就慌，多半是仓库没兜住。先数写死几处：\ngrep -rn \"claude-\\|gpt-\\|qwen\" --include=*.ts . | wc -l\n只扫 .ts、只认这三类前缀；模型名走别名或配置中心会漏。数出来大于 10，得改十来个文件；只有 1 处，就是同一个客户端。再看有没有收重试、超时和 429，没收，切换只是换个地方报错。切完拿同一批请求换上游重跑，只比对返回结构，一致才算兼容没破。不评热搜结论。\n#全球程序员反击Anthropic#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2026-12-30T15:34:47+08:00",
+  "mid": "5381804192172823",
+  "observed_at": "2026-12-30T15:34:49+08:00",
+  "saved_at": "2026-12-30T15:34:49+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5381804192172823",
+  "via": "fulltext_maintenance"
+}

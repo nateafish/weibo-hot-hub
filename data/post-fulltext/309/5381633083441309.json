@@ -1,0 +1,13 @@
+{
+  "body": "MIT与英伟达发ReDAPT：推理模型中段循环3轮，同配方数学再涨9.1分\nMIT与英伟达（含韩松团队）12月28日发论文并开源ReDAPT，将已后训练推理模型改为循环深度架构，免从头预训练。\n首尾各1/4层跑1次，中间一半层共享权重循环3轮。36层Qwen3-8B改造后单token算72层，各轮独立存KV缓存。\n在Qwen3、OLMo 3与Ministral 3共6款1.7B至30B模型上，论文34项实测均胜：\n①较原模型，数学均涨13.4百分点、代码涨19.3，4款Qwen3工具涨17.1；Qwen3-30B-A3B数学均分从66.11%升至85.00%。\n②较同套SFT加同策略蒸馏（OPD）无循环基线，数学仍高9.1百分点、代码高6.3、工具高3.2。\n③先SFT不可省：改循环后直跑OPD，Qwen3-4B数学仅0.07%；先用9.6万条数据SFT再OPD升至73.96%。\n代价是单token计算层数约翻倍，多轮KV缓存另占显存；Qwen3-8B跑4轮仅代码续涨，数学与工具3轮见顶。\n全量训练用8至16张GB300，开源库为单卡参考版，不含分布式与评测环境。\n连线：12月28日本报报道，智谱GLM-5.4中间28层循环2遍，第2遍复用第1遍全量KV缓存、仅增128 token滑窗；MIT与英伟达ReDAPT把中间一半层循环3轮，各轮独立存KV缓存、另占显存。\n《AI技术.刘韧AI日报》\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5381633083441309",
+  "observed_at": "2026-12-30T15:22:27+08:00",
+  "saved_at": "2026-12-30T15:32:24+08:00",
+  "source": "s.weibo.com/search",
+  "source_batch_id": "3b6b230d46ee4bbc9cf4c8a7b2bfa581",
+  "source_capture_hour": "2026/12/30/15",
+  "source_path": "data/topics/23152294a08da1fecbb6e8b46990538c7b50b2/posts/objects/5381633083441309.json",
+  "url": "https://weibo.com/2156065755/RyfEgereZ",
+  "via": "archive_reuse"
+}
