@@ -1,0 +1,18 @@
+{
+  "account": {
+    "badge": "无徽标",
+    "observed_at": "2026-12-30T15:07:31+08:00",
+    "source": "search_avatar"
+  },
+  "body": "DeepSeek Harness 里选了 Pro，为什么还会调用 Flash？\n我在 DeepSeek Harness 里选了 Pro，问它一个问题。\n“杭州三日游，酒店每晚 350 元，住两晚，住宿一共多少钱？”\n翻了会话日志我才发现，算出 700 元的是 Pro，给这段对话起标题的却是 Flash。\n原来，回答问题和生成标题是两次独立的模型调用，都会消耗 Token。那给会话起个名字，有必要也用价格更高的 Pro 吗？\n这期视频里，我演示了怎么统一设置默认辅助模型，以及怎么只给“会话标题”这一个功能指定模型。\n如果你用的是 DeepSeek 账号，可以先保留“自动”。我这次没改任何辅助模型设置，生成标题时就已经用上了 Flash。\n#deepseek#\n#AI#\nL\n散修工程师的微博视频\n收起\nd",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-30T15:07:31+08:00",
+    "source": "s.weibo.com/search"
+  },
+  "created_at_text": "今天14:04",
+  "mid": "5381825631618436",
+  "uid": "2432523747",
+  "url": "https://weibo.com/2432523747/RykEP6N1O",
+  "username": "散修工程师"
+}

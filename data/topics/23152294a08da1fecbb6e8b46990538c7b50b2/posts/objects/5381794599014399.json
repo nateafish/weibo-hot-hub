@@ -1,0 +1,18 @@
+{
+  "account": {
+    "badge": "黄V",
+    "observed_at": "2026-12-30T15:12:23+08:00",
+    "source": "search_avatar"
+  },
+  "body": "Anthropic对Opus 5.6默认留存30天：旧零留存API返400，替代方案不保HIPAA\n据The Information 12月29日报道，Anthropic对12月21日发布的Claude Opus 5.6启用新数据留存规则，引发部分依赖零数据留存（ZDR）的企业与API客户反弹。\nAnthropic官方文档显示，Opus 5.6定价与Opus 5.5持平（每百万Token输入4美元、输出20美元），但已被划入“受管模型”，原有旧版ZDR协议不再自动适用。\n① 默认留存与报错：未获单独豁免的旧ZDR组织调用Opus 5.6，Claude API直接返回400错误，Google Cloud（Google托管）版返回403错误；Opus 5.5与Sonnet 5.6无此限制。\n② 零留存替代门槛：合格企业可申请测试版EFS，加密安全数据写入自有S3或GCS存储桶，由客户团队自审警报且不可解密原件。EFS免费，云存储与流量自付，启用即覆盖整个工作区。\n③ 合规与功能边界：文档明示EFS不支持HIPAA，不在BAA协议内，处理医疗健康信息（PHI）的机构不得接入；同时不支持Batch API与Managed Agents，既有代理会话将停收新消息。\nAnthropic商业隐私文档称，留存数据未经明确许可不用于训练，但被自动化安全系统标为违规的内容最长存2年，安全分类评分最长存7年；消费级套餐不受此次ZDR变更影响。\n《AI政策与监管.刘韧AI日报》\n收起\nd",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-30T15:12:23+08:00",
+    "source": "s.weibo.com/search"
+  },
+  "created_at_text": "今天12:01",
+  "mid": "5381794599014399",
+  "uid": "2156065755",
+  "url": "https://weibo.com/2156065755/RyjQLBP3x",
+  "username": "刘韧"
+}

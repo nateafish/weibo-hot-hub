@@ -1,0 +1,18 @@
+{
+  "account": {
+    "badge": "金V",
+    "observed_at": "2026-12-30T15:11:13+08:00",
+    "source": "search_avatar"
+  },
+  "body": "「边聊天边改需求：蚂蚁开源全双工语音模型 LLaDA3.0-Live」多数语音助手仍是“说完再答”的半双工模式，后台跑任务时很难中途插话。蚂蚁开源的 LLaDA3.0-Live 主打中英全双工交互，采用 Thinker-Talker 架构：每 400 毫秒切分 16kHz 音频，送入总参 7.9B、单步激活 1.3B 的 MoE 骨干，用块扩散做自投机解码（平均单步 2.63 个 token），再由 Talker 以 80 毫秒帧流式输出 24kHz 语音，首帧延迟约 10 毫秒。它在对话节奏评测拿到 94.3 分（略超 GPT-Realtime 的 93.9 分），被打断后平均 600 毫秒停口、990 毫秒接话，并支持异步委派，可边聊边改桌面 Agent 任务。目前来看，小激活 MoE 配扩散加速很适合低延迟落地，但官方也提到模型会听错人名数字、方言控制成功率仅 58.4%，且操作电脑依赖外部执行器与权限校验，实用边界仍需留意。huggingface.co/inclusionAI/LLaDA3.0-Live\nL\n爱可可-爱生活的微博视频\n收起\nd",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2026-12-30T15:11:13+08:00",
+    "source": "s.weibo.com/search"
+  },
+  "created_at_text": "今天12:42",
+  "mid": "5381805028936569",
+  "uid": "1402400261",
+  "url": "https://weibo.com/1402400261/Ryk7ABuOd",
+  "username": "爱可可-爱生活"
+}
