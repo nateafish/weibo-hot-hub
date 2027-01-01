@@ -1,0 +1,962 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 625,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 14,
+    "pages_per_topic_min": 1,
+    "posts": 5614,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2027-01-02T04:00:00+08:00",
+  "collector": {
+    "batch_id": "63fcf8bd7b314173959cbc562e3afac4",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 1151,
+    "eligible_mids": 62,
+    "expanded_observations": 0,
+    "requests": 0,
+    "reused_observations": {
+      "archive_reuse": 48,
+      "pc_reference_raw": 15
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1218.1,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 5614,
+        "zero": 2478
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 5614,
+        "zero": 3082
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 5614,
+        "zero": 4704
+      },
+      "views_count": {
+        "null": 5614,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 5614
+  },
+  "finished_at": "2027-01-02T04:20:20+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 165,
+    "reused": 6
+  },
+  "selected_count": 51,
+  "started_at": "2027-01-02T04:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 625,
+    "pages_attempted": 712,
+    "posts": 5614,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:00:41+08:00",
+      "last_observed_at": "2027-01-02T04:05:33+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#跟着习近平总书记奔赴2027#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "跟着习近平总书记奔赴2027",
+      "topic_id": "2315229e50f74abd4e5be2bc5243a9f7533a5b",
+      "unique_posts": 23
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:00:33+08:00",
+      "last_observed_at": "2027-01-02T04:19:42+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#3.5亿台iPhone或面临威胁#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "3.5亿台iPhone或面临威胁",
+      "topic_id": "23152229889136bfaf3ba1ffe4767f6839b48c",
+      "unique_posts": 182
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:00:48+08:00",
+      "last_observed_at": "2027-01-02T04:05:36+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#皮卡晨50万年薪入职新景区#",
+      "rank": 2,
+      "stop": "consecutive_empty_pages",
+      "title": "皮卡晨50万年薪入职新景区",
+      "topic_id": "231522237bc9560f48328eb962828ae9311d08",
+      "unique_posts": 24
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:00:48+08:00",
+      "last_observed_at": "2027-01-02T04:04:23+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#足迹2026#",
+      "rank": 3,
+      "stop": "consecutive_empty_pages",
+      "title": "足迹2026",
+      "topic_id": "2315229d16df1a21979a8598a2bb25806cbae8",
+      "unique_posts": 15
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:01:06+08:00",
+      "last_observed_at": "2027-01-02T04:15:49+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#贾玲隔两三天才回刘德华微信#",
+      "rank": 4,
+      "stop": "consecutive_empty_pages",
+      "title": "贾玲隔两三天才回刘德华微信",
+      "topic_id": "2315225c123466df77fad86dcb4fa8f46c21e9",
+      "unique_posts": 112
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:00:53+08:00",
+      "last_observed_at": "2027-01-02T04:19:42+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#周深演唱会获得吉尼斯世界纪录#",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "周深演唱会获得吉尼斯世界纪录",
+      "topic_id": "231522f43513d25b9baa0773e1b7ab9ca15e89",
+      "unique_posts": 171
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:01:13+08:00",
+      "last_observed_at": "2027-01-02T04:15:52+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#睡觉并非越早越好#",
+      "rank": 6,
+      "stop": "consecutive_empty_pages",
+      "title": "睡觉并非越早越好",
+      "topic_id": "2315229e8551527c9ca66519941a977afa1fcc",
+      "unique_posts": 121
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:26+08:00",
+      "last_observed_at": "2027-01-02T04:19:45+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#129万抗癌针纳入医保后患者自付10万#",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "129万抗癌针纳入医保后患者自付10万",
+      "topic_id": "231522c2090e5f1876fc14a5540c0b5ebd1a33",
+      "unique_posts": 184
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:23+08:00",
+      "last_observed_at": "2027-01-02T04:19:45+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "复仇者联盟5泄露",
+      "rank": 8,
+      "stop": "page_limit",
+      "title": "复仇者联盟5泄露",
+      "topic_id": "2315226f8e085911e6d3db0fe61f0430fadf6a",
+      "unique_posts": 185
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:01:29+08:00",
+      "last_observed_at": "2027-01-02T04:06:57+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "活明白的人开始松弛过年了",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "活明白的人开始松弛过年了",
+      "topic_id": "23152288df6ebcc391cfe0d0b6334b0e4dbe6f",
+      "unique_posts": 31
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:30+08:00",
+      "last_observed_at": "2027-01-02T04:19:47+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "哈利波特剧版",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "哈利波特剧版",
+      "topic_id": "2315228e9a30f6e3f231a09aeae3a7a40aa24d",
+      "unique_posts": 176
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:36+08:00",
+      "last_observed_at": "2027-01-02T04:19:48+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "张一山方声明",
+      "rank": 11,
+      "stop": "page_limit",
+      "title": "张一山方声明",
+      "topic_id": "23152247100ca4ac7d2bbd441086aa31f4566a",
+      "unique_posts": 185
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:01:39+08:00",
+      "last_observed_at": "2027-01-02T04:16:00+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#女子怀孕36周做一大桌菜老公夸厉害#",
+      "rank": 12,
+      "stop": "consecutive_empty_pages",
+      "title": "女子怀孕36周做一大桌菜老公夸厉害",
+      "topic_id": "231522f155e908a46a5ec07fac8ab95743aea3",
+      "unique_posts": 131
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:41+08:00",
+      "last_observed_at": "2027-01-02T04:19:50+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "3c",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "3c",
+      "topic_id": "2315225fcfcb7df376059d0075cb892b2cc37f",
+      "unique_posts": 172
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:46+08:00",
+      "last_observed_at": "2027-01-02T04:19:51+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "宝马 奔驰",
+      "rank": 14,
+      "stop": "page_limit",
+      "title": "宝马 奔驰",
+      "topic_id": "231522e0a08f0a95283542b51909c960fc3358",
+      "unique_posts": 191
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:50+08:00",
+      "last_observed_at": "2027-01-02T04:19:53+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "邓超瘸了",
+      "rank": 15,
+      "stop": "page_limit",
+      "title": "邓超瘸了",
+      "topic_id": "231522f52e7205e08c8a25cc09fd2e968224f3",
+      "unique_posts": 184
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "12": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:01:55+08:00",
+      "last_observed_at": "2027-01-02T04:12:20+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 12,
+      "query": "#关晓彤晒王牌家族合照#",
+      "rank": 16,
+      "stop": "consecutive_empty_pages",
+      "title": "关晓彤晒王牌家族合照",
+      "topic_id": "231522a9add482aed46051e05294859a21c7fe",
+      "unique_posts": 80
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:01:59+08:00",
+      "last_observed_at": "2027-01-02T04:19:54+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#曝林更新与85花女演员曾同游#",
+      "rank": 17,
+      "stop": "page_limit",
+      "title": "曝林更新与85花女演员曾同游",
+      "topic_id": "231522add2a83b3d19e340095e34e1e0966d98",
+      "unique_posts": 167
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:02:07+08:00",
+      "last_observed_at": "2027-01-02T04:19:56+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#白小纯句句不离后会友期#",
+      "rank": 18,
+      "stop": "page_limit",
+      "title": "白小纯句句不离后会友期",
+      "topic_id": "2315225ea2d51acaa0d11b6536780e5f49ffb4",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:06+08:00",
+      "last_observed_at": "2027-01-02T04:10:34+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#宋亚轩说沈腾还是提了现在就出发#",
+      "rank": 19,
+      "stop": "consecutive_empty_pages",
+      "title": "宋亚轩说沈腾还是提了现在就出发",
+      "topic_id": "231522e671f79dd5ae85469e338260fd33d4c5",
+      "unique_posts": 61
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:02:26+08:00",
+      "last_observed_at": "2027-01-02T04:19:57+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#酒店跨年为什么突然这么火#",
+      "rank": 20,
+      "stop": "page_limit",
+      "title": "酒店跨年为什么突然这么火",
+      "topic_id": "231522cb95b4979d00e3d3ca66b91abcc3bd01",
+      "unique_posts": 182
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:02:10+08:00",
+      "last_observed_at": "2027-01-02T04:19:58+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#曝张元英晒荞麦面照在金泰亨家里#",
+      "rank": 21,
+      "stop": "page_limit",
+      "title": "曝张元英晒荞麦面照在金泰亨家里",
+      "topic_id": "231522152c2aa4cc82b243ed8e9b5138a5488a",
+      "unique_posts": 183
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:15+08:00",
+      "last_observed_at": "2027-01-02T04:16:12+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#2027年是双平年#",
+      "rank": 22,
+      "stop": "consecutive_empty_pages",
+      "title": "2027年是双平年",
+      "topic_id": "231522281bf6d4ebe83635b96ab9dd7b722e2a",
+      "unique_posts": 130
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "11": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:22+08:00",
+      "last_observed_at": "2027-01-02T04:11:33+08:00",
+      "page_retries": 0,
+      "pages": 8,
+      "pages_at_30_minutes": 8,
+      "pages_attempted": 11,
+      "query": "#车厘子变难吃背后真相曝光#",
+      "rank": 23,
+      "stop": "consecutive_empty_pages",
+      "title": "车厘子变难吃背后真相曝光",
+      "topic_id": "2315225a288306aeecfad3ce830b1e858359af",
+      "unique_posts": 72
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:43+08:00",
+      "last_observed_at": "2027-01-02T04:09:41+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#天蚕土豆回应卖掉斗破苍穹版权#",
+      "rank": 24,
+      "stop": "consecutive_empty_pages",
+      "title": "天蚕土豆回应卖掉斗破苍穹版权",
+      "topic_id": "231522e96cf3f404b439fb19d898e768f5662d",
+      "unique_posts": 51
+    },
+    {
+      "empty_pages": {
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:36+08:00",
+      "last_observed_at": "2027-01-02T04:19:25+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "低精力朋友不是不想回应你",
+      "rank": 25,
+      "stop": "page_limit",
+      "title": "低精力朋友不是不想回应你",
+      "topic_id": "231522a502f91d861b446713f40bf66241e8e8",
+      "unique_posts": 172
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:02:44+08:00",
+      "last_observed_at": "2027-01-02T04:20:01+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#苹果手机尽快升级#",
+      "rank": 26,
+      "stop": "page_limit",
+      "title": "苹果手机尽快升级",
+      "topic_id": "231522be980c820a3c7fac16631220b52832e6",
+      "unique_posts": 176
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:48+08:00",
+      "last_observed_at": "2027-01-02T04:09:45+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#小S晒与妈妈合照思念大S#",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "小S晒与妈妈合照思念大S",
+      "topic_id": "231522a17f369ef1466bde90d51b421fce5b19",
+      "unique_posts": 48
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:49+08:00",
+      "last_observed_at": "2027-01-02T04:18:53+08:00",
+      "page_retries": 0,
+      "pages": 16,
+      "pages_at_30_minutes": 16,
+      "pages_attempted": 20,
+      "query": "#肖战听labubu唱歌笑了#",
+      "rank": 28,
+      "stop": "page_limit",
+      "title": "肖战听labubu唱歌笑了",
+      "topic_id": "231522f2620090a139258cec029ca7eb912bb7",
+      "unique_posts": 142
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:02:55+08:00",
+      "last_observed_at": "2027-01-02T04:20:04+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#孙颖莎新年发文#",
+      "rank": 29,
+      "stop": "page_limit",
+      "title": "孙颖莎新年发文",
+      "topic_id": "231522de3adc609aa4265cdea4c31e21dbaecd",
+      "unique_posts": 195
+    },
+    {
+      "empty_pages": {
+        "7": "no_new_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:02:56+08:00",
+      "last_observed_at": "2027-01-02T04:09:50+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#Angelababy不舍得捏海绵宝宝#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "Angelababy不舍得捏海绵宝宝",
+      "topic_id": "2315229be26497aa1b2c5481d09f67315402d1",
+      "unique_posts": 56
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:03+08:00",
+      "last_observed_at": "2027-01-02T04:03:03+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#女子一眼通过模特图看出鞋子的问题#",
+      "rank": 31,
+      "stop": "consecutive_empty_pages",
+      "title": "女子一眼通过模特图看出鞋子的问题",
+      "topic_id": "231522b0f0c18d083cb14cc711c35c56d7c1c0",
+      "unique_posts": 11
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:05+08:00",
+      "last_observed_at": "2027-01-02T04:05:05+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#邓超昨天发疯今天拄拐#",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "邓超昨天发疯今天拄拐",
+      "topic_id": "23152219b2f209b4b5501964c254001ebe939e",
+      "unique_posts": 13
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:07+08:00",
+      "last_observed_at": "2027-01-02T04:06:19+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#没想到痘痘贴真的有用#",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "没想到痘痘贴真的有用",
+      "topic_id": "2315229db08e05a70fc8e8993840dc71483804",
+      "unique_posts": 21
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:08+08:00",
+      "last_observed_at": "2027-01-02T04:03:08+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#权志龙林世玲李政宰吉娜聚餐合照#",
+      "rank": 34,
+      "stop": "consecutive_empty_pages",
+      "title": "权志龙林世玲李政宰吉娜聚餐合照",
+      "topic_id": "231522b78c9f54ce0cb8cf07cce847ffbdf368",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {
+        "7": "no_new_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:14+08:00",
+      "last_observed_at": "2027-01-02T04:09:52+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#赵丽颖去港迪又被偶遇了#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "赵丽颖去港迪又被偶遇了",
+      "topic_id": "2315222436d500dadf617feab2017c6343329e",
+      "unique_posts": 61
+    },
+    {
+      "empty_pages": {
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:22+08:00",
+      "last_observed_at": "2027-01-02T04:19:30+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "新华社评五月天大电影",
+      "rank": 36,
+      "stop": "page_limit",
+      "title": "新华社评五月天大电影",
+      "topic_id": "231522d4964d51886641eeb5d21913120ff294",
+      "unique_posts": 174
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:27+08:00",
+      "last_observed_at": "2027-01-02T04:06:24+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#陶喆晒与王楚然张凌赫合照#",
+      "rank": 37,
+      "stop": "consecutive_empty_pages",
+      "title": "陶喆晒与王楚然张凌赫合照",
+      "topic_id": "23152212e34af880292879e7a56895232cca61",
+      "unique_posts": 22
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:39+08:00",
+      "last_observed_at": "2027-01-02T04:08:50+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#大爷爆米花机崩咖啡豆崩上瘾#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "大爷爆米花机崩咖啡豆崩上瘾",
+      "topic_id": "231522c4e6ef45c0e3483935fd5a846d9ffb5d",
+      "unique_posts": 43
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:03:34+08:00",
+      "last_observed_at": "2027-01-02T04:20:07+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "周诗雨解约",
+      "rank": 39,
+      "stop": "page_limit",
+      "title": "周诗雨解约",
+      "topic_id": "23152285c26f6e4c14047cf315ad9f16c4e296",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:44+08:00",
+      "last_observed_at": "2027-01-02T04:05:17+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "无言KPL100胜局",
+      "rank": 40,
+      "stop": "consecutive_empty_pages",
+      "title": "无言KPL100胜局",
+      "topic_id": "2315227a1caf8f1af22b9919deeabca1c78972",
+      "unique_posts": 25
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:03:44+08:00",
+      "last_observed_at": "2027-01-02T04:09:59+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#贾玲不行林一落姐姐户口本上吧#",
+      "rank": 41,
+      "stop": "consecutive_empty_pages",
+      "title": "贾玲不行林一落姐姐户口本上吧",
+      "topic_id": "231522450816712340d55c85b4d70a75a1b337",
+      "unique_posts": 55
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:04:01+08:00",
+      "last_observed_at": "2027-01-02T04:20:08+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "尚界合作模式调整",
+      "rank": 42,
+      "stop": "page_limit",
+      "title": "尚界合作模式调整",
+      "topic_id": "231522cf08b9db236abcf02ddd5f4b94698d52",
+      "unique_posts": 186
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:03:51+08:00",
+      "last_observed_at": "2027-01-02T04:20:10+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#张萌马天宇和好之后昭告天下#",
+      "rank": 43,
+      "stop": "page_limit",
+      "title": "张萌马天宇和好之后昭告天下",
+      "topic_id": "23152248d93f0fbeaec3af43ef458d70b8af34",
+      "unique_posts": 185
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:04:01+08:00",
+      "last_observed_at": "2027-01-02T04:04:01+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "独居搬家先搜社区居委会",
+      "rank": 44,
+      "stop": "consecutive_empty_pages",
+      "title": "独居搬家先搜社区居委会",
+      "topic_id": "231522bbad256c149d0abfb5153c6734fd6125",
+      "unique_posts": 11
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:04:12+08:00",
+      "last_observed_at": "2027-01-02T04:06:36+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#2岁娃扯下爸爸眼镜扔进滇池#",
+      "rank": 45,
+      "stop": "consecutive_empty_pages",
+      "title": "2岁娃扯下爸爸眼镜扔进滇池",
+      "topic_id": "2315222c6ddea410ad724ee35c688507f38af0",
+      "unique_posts": 25
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:04:04+08:00",
+      "last_observed_at": "2027-01-02T04:05:25+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#深圳一彩民喜中750万奖金#",
+      "rank": 46,
+      "stop": "consecutive_empty_pages",
+      "title": "深圳一彩民喜中750万奖金",
+      "topic_id": "231522b8ca663ce1186e58f162e17737cc4f42",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T04:04:09+08:00",
+      "last_observed_at": "2027-01-02T04:10:05+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#高迪大美发朋友圈#",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "高迪大美发朋友圈",
+      "topic_id": "2315221eddd62b4ec81d0f22400d64a00b5a52",
+      "unique_posts": 51
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:04:12+08:00",
+      "last_observed_at": "2027-01-02T04:20:12+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "秉灯游虞书欣闫桉大概率敲定",
+      "rank": 48,
+      "stop": "page_limit",
+      "title": "秉灯游虞书欣闫桉大概率敲定",
+      "topic_id": "231522804903319609a0a3f249b8f38b342d3f",
+      "unique_posts": 173
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:04:17+08:00",
+      "last_observed_at": "2027-01-02T04:20:13+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "白小纯 是我感谢遇到所有人",
+      "rank": 49,
+      "stop": "page_limit",
+      "title": "白小纯 是我感谢遇到所有人",
+      "topic_id": "231522d80337e214ec9d46f498145f1e889976",
+      "unique_posts": 180
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T04:04:17+08:00",
+      "last_observed_at": "2027-01-02T04:20:14+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#2027万事可期#",
+      "rank": 50,
+      "stop": "page_limit",
+      "title": "2027万事可期",
+      "topic_id": "23152288ade0015a60ee44a4c8caf9186243e9",
+      "unique_posts": 187
+    }
+  ],
+  "unresolved_topics": []
+}
