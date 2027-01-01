@@ -1,0 +1,11 @@
+{
+  "body": "在调侃 Claude Desktop 为“间谍软件”后，OpenAI 公司就被爆出偷传本地代码行为。\n对此，OpenAI 平台部门负责人 Thibault Sottiaux（Tibo）今日在 X 平台发帖回应称，自己刚刚和团队一起过了一遍代码，发现在 2026 年 6 月的一次更新中，Codex 应用中引入了一个 Bug，导致即使分析功能已关闭，仍会向 OpenAI 的服务器发送本地代码变更。\nThibault Sottiaux 表示，虽然遗漏了相关检查，但数据到达服务器后并没有被使用。“总体而言，这是一个相当不幸的错误，并不是你预期会发生的情况。”\nThibault Sottiaux 承诺，如果你在 Codex 中关闭了模型训练选项，OpenAI 就不会使用你的数据来训练模型。无论客户端向服务器发送什么内容，服务器端都会强制执行这一要求。\n对于出现的 Bug，Thibault Sottiaux 表示已经禁用了该功能，并部署了服务器端热补丁来剔除这些事件。OpenAI 还将做进一步审查，避免出现类似的遗漏，还将向用户公开拟收集的分析列表。\n#张一山方声明#",
+  "evidence": "original_detail",
+  "lookup_started_at": "2027-01-02T03:35:11+08:00",
+  "mid": "5382693514641802",
+  "observed_at": "2027-01-02T03:35:13+08:00",
+  "saved_at": "2027-01-02T03:35:13+08:00",
+  "source": "m.weibo.cn/detail",
+  "url": "https://m.weibo.cn/detail/5382693514641802",
+  "via": "fulltext_maintenance"
+}
