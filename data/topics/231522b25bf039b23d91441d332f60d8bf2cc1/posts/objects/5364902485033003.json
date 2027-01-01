@@ -1,0 +1,25 @@
+{
+  "account": {
+    "badge": "蓝V",
+    "observed_at": "2027-01-02T00:04:38+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "新浪科技官方微博",
+    "verified_type": 3,
+    "verified_type_ext": 50
+  },
+  "body": "【\n#Anthropic连发多条故障通报#\n：\n#微软服务中断波及Claude#\n】微软 Microsoft 365 遭遇了近年来最严重的服务故障之一，Exchange Online、Outlook、SharePoint 及部分 Teams 服务中断近一天半。今天早些时候，微软一名高管为此次故障致歉，并对事态表示遗憾，基本承认短时间内无法解决问题。\nAnthropic 将自身部分服务的故障归咎于 Microsoft 365 连接，并通过 Claude Status 页面陆续发布了以下通报：\n调查中： 我们正在调查 Microsoft 365 连接器错误率升高、响应缓慢的问题。用户通过连接器访问邮件、SharePoint、Teams 聊天和日历时可能遇到请求失败，新用户也可能无法完成连接。我们会尽快通报调查进展。\n已查明： 问题出在上游服务提供商，导致 Microsoft 365 连接器受到影响。邮件、日历和搜索功能的大多数请求均无法正常处理，新建连接也可能失败。我们正与服务提供商沟通，并将尽快通报进展。\n更新： 我们仍在与上游服务提供商合作处理故障。Microsoft 365 连接器的邮件、日历和搜索功能大部分请求仍无法正常处理。Claude for Outlook 也受到波及，用户可能无法执行邮件和日历操作，部分用户甚至无法打开加载项。我们将在一小时内再次更新。\n……\n更新： 故障源于 Microsoft 365 服务异常，连接器的邮件、日历和搜索功能仍无法正常处理大多数请求，Claude for Outlook 也尚未恢复。\n然而，Claude 遭遇了新的服务故障。据IT之家今天早些时候报道，Anthropic 确认，claude.ai、Claude Code 和 platform.claude.com 均出现错误率异常升高的情况，用户无法在这些平台完成身份验证。（IT之家）",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2027-01-02T00:04:36+08:00",
+    "search_body": "【\n#Anthropic连发多条故障通报#\n：\n#微软服务中断波及Claude#\n】微软 Microsoft 365 遭遇了近年来最严重的服务故障之一，Exchange Online、Outlook、SharePoint 及部分 Teams 服务中断近一天半。今天早些时候，微软一名高管为此次故障致歉，并对事态表示遗憾，基本承认短时间内无法解决问题。\nAnthropic  ...\n全文",
+    "search_observed_at": "2027-01-02T00:04:32+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "m.weibo.cn/detail"
+  },
+  "created_at_text": "Fri Nov 13 21:18:09 +0800 2026",
+  "mid": "5364902485033003",
+  "uid": "1642634100",
+  "url": "https://m.weibo.cn/detail/5364902485033003",
+  "username": "新浪科技"
+}
