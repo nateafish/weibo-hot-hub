@@ -1,0 +1,978 @@
+{
+  "at_30_minutes": {
+    "complete_rounds": 20,
+    "pages": 691,
+    "pages_per_topic_max": 20,
+    "pages_per_topic_median": 18,
+    "pages_per_topic_min": 1,
+    "posts": 5367,
+    "topics_with_posts": 51
+  },
+  "benchmark": false,
+  "captured_at": "2027-01-02T21:00:00+08:00",
+  "collector": {
+    "batch_id": "bda2bed1114e46c08b78c18698e0870f",
+    "platform": "windows",
+    "trigger": "scheduled"
+  },
+  "consecutive_empty_page_limit": 3,
+  "deep_text": {
+    "cited_mids": 810,
+    "eligible_mids": 58,
+    "expanded_observations": 3,
+    "requests": 2,
+    "reused_observations": {
+      "archive_reuse": 17,
+      "pc_reference_raw": 45
+    },
+    "stop": "finished"
+  },
+  "elapsed_seconds": 1432.4,
+  "engagement_summary": {
+    "fields": {
+      "attitudes_count": {
+        "null": 0,
+        "value": 5367,
+        "zero": 2178
+      },
+      "comments_count": {
+        "null": 0,
+        "value": 5367,
+        "zero": 2740
+      },
+      "reposts_count": {
+        "null": 0,
+        "value": 5367,
+        "zero": 4197
+      },
+      "views_count": {
+        "null": 5367,
+        "value": 0,
+        "zero": 0
+      }
+    },
+    "files": 51,
+    "rows": 5367
+  },
+  "finished_at": "2027-01-02T21:23:54+08:00",
+  "hotlist_count": 51,
+  "page_limit": 20,
+  "pagination_workers": 2,
+  "post_limit": 300,
+  "search_details": {
+    "lookups": 224,
+    "reused": 88
+  },
+  "selected_count": 51,
+  "started_at": "2027-01-02T21:00:02+08:00",
+  "status": "ok",
+  "stop": "page_limit",
+  "summary": {
+    "page_retries": 0,
+    "pages": 691,
+    "pages_attempted": 786,
+    "posts": 5367,
+    "topics_with_posts": 51
+  },
+  "topics": [
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:00:32+08:00",
+      "last_observed_at": "2027-01-02T21:06:54+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#感悟总书记的惦念牵挂#",
+      "rank": 1,
+      "stop": "consecutive_empty_pages",
+      "title": "感悟总书记的惦念牵挂",
+      "topic_id": "2315221ed6599ac9eeced6f96a79a3960a7881",
+      "unique_posts": 24
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:00:29+08:00",
+      "last_observed_at": "2027-01-02T21:23:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#中东媒体称伊朗最高领袖身亡#",
+      "rank": 1,
+      "stop": "page_limit",
+      "title": "中东媒体称伊朗最高领袖身亡",
+      "topic_id": "2315225da89401af49d31072618935613b0910",
+      "unique_posts": 168
+    },
+    {
+      "empty_pages": {
+        "14": "no_more_results",
+        "15": "no_more_results",
+        "16": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:00:43+08:00",
+      "last_observed_at": "2027-01-02T21:17:37+08:00",
+      "page_retries": 0,
+      "pages": 13,
+      "pages_at_30_minutes": 13,
+      "pages_attempted": 16,
+      "query": "赵一鸣门店420万营业额能剩多少",
+      "rank": 2,
+      "stop": "consecutive_empty_pages",
+      "title": "赵一鸣门店420万营业额能剩多少",
+      "topic_id": "2315220d52028267df19fb872fe00c3bf5be05",
+      "unique_posts": 110
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:00:46+08:00",
+      "last_observed_at": "2027-01-02T21:23:06+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#元旦假期出行火热#",
+      "rank": 3,
+      "stop": "page_limit",
+      "title": "元旦假期出行火热",
+      "topic_id": "231522661c64f2a506368a94b0cd608388287a",
+      "unique_posts": 145
+    },
+    {
+      "empty_pages": {
+        "14": "no_more_results",
+        "15": "no_more_results",
+        "16": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:00:59+08:00",
+      "last_observed_at": "2027-01-02T21:17:40+08:00",
+      "page_retries": 0,
+      "pages": 13,
+      "pages_at_30_minutes": 13,
+      "pages_attempted": 16,
+      "query": "#伊朗宣布进入跨境战争状态#",
+      "rank": 4,
+      "stop": "consecutive_empty_pages",
+      "title": "伊朗宣布进入跨境战争状态",
+      "topic_id": "2315228ac53b6535113e26c1444e36af035c2b",
+      "unique_posts": 91
+    },
+    {
+      "empty_pages": {
+        "20": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:00:50+08:00",
+      "last_observed_at": "2027-01-02T21:22:26+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#李宇春化妆要背着人#",
+      "rank": 5,
+      "stop": "page_limit",
+      "title": "李宇春化妆要背着人",
+      "topic_id": "231522ec655c528f3e70c7b63120518ee5fb08",
+      "unique_posts": 146
+    },
+    {
+      "empty_pages": {
+        "4": "no_new_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:03+08:00",
+      "last_observed_at": "2027-01-02T21:07:02+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#伊朗革命卫队总司令发声#",
+      "rank": 6,
+      "stop": "consecutive_empty_pages",
+      "title": "伊朗革命卫队总司令发声",
+      "topic_id": "23152281de15e00ed0f57c692003f9c73b90ce",
+      "unique_posts": 19
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:01:05+08:00",
+      "last_observed_at": "2027-01-02T21:23:09+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#张萌许飞带青稚跳无价之姐#",
+      "rank": 7,
+      "stop": "page_limit",
+      "title": "张萌许飞带青稚跳无价之姐",
+      "topic_id": "23152293af16f9d80f704ee51abc06ffe36db7",
+      "unique_posts": 142
+    },
+    {
+      "empty_pages": {
+        "19": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:12+08:00",
+      "last_observed_at": "2027-01-02T21:23:12+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "美顺与长生",
+      "rank": 8,
+      "stop": "page_limit",
+      "title": "美顺与长生",
+      "topic_id": "231522e1cdd70a466e733dce54f695dec4e042",
+      "unique_posts": 146
+    },
+    {
+      "empty_pages": {
+        "18": "no_more_results",
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:14+08:00",
+      "last_observed_at": "2027-01-02T21:21:01+08:00",
+      "page_retries": 0,
+      "pages": 17,
+      "pages_at_30_minutes": 17,
+      "pages_attempted": 20,
+      "query": "#钟薛高回归雪糕降至6.9元#",
+      "rank": 9,
+      "stop": "consecutive_empty_pages",
+      "title": "钟薛高回归雪糕降至6.9元",
+      "topic_id": "23152284708aa86179f2c5c5c67e7d8b3913ca",
+      "unique_posts": 140
+    },
+    {
+      "empty_pages": {
+        "14": "no_new_results",
+        "7": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:21+08:00",
+      "last_observed_at": "2027-01-02T21:23:14+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "我怀疑中国人的一些爱好是祖传的",
+      "rank": 10,
+      "stop": "page_limit",
+      "title": "我怀疑中国人的一些爱好是祖传的",
+      "topic_id": "231522acbc3cec5dbfe7efab581fd17cb4ea79",
+      "unique_posts": 113
+    },
+    {
+      "empty_pages": {
+        "11": "no_new_results",
+        "13": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:31+08:00",
+      "last_observed_at": "2027-01-02T21:23:15+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "南大碎尸案",
+      "rank": 11,
+      "stop": "page_limit",
+      "title": "南大碎尸案",
+      "topic_id": "2315223c500474ce52e6e317d9f6314feb45ef",
+      "unique_posts": 113
+    },
+    {
+      "empty_pages": {
+        "18": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:32+08:00",
+      "last_observed_at": "2027-01-02T21:23:17+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#杨阳洋脖子上好多草莓印#",
+      "rank": 12,
+      "stop": "page_limit",
+      "title": "杨阳洋脖子上好多草莓印",
+      "topic_id": "23152229df35af2a20058683f7279b43bac6bc",
+      "unique_posts": 152
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:01:54+08:00",
+      "last_observed_at": "2027-01-02T21:23:18+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#南大碎尸案死者母亲靠干活疲劳入睡#",
+      "rank": 13,
+      "stop": "page_limit",
+      "title": "南大碎尸案死者母亲靠干活疲劳入睡",
+      "topic_id": "2315228b556590e63103cc5c816218cc6aec54",
+      "unique_posts": 177
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:01:48+08:00",
+      "last_observed_at": "2027-01-02T21:23:20+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#伊朗将进行毁灭性回击#",
+      "rank": 14,
+      "stop": "page_limit",
+      "title": "伊朗将进行毁灭性回击",
+      "topic_id": "2315228b8eb915dd5a3269a711f59d62e4e0bb",
+      "unique_posts": 161
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:01:53+08:00",
+      "last_observed_at": "2027-01-02T21:23:21+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "羊年央视春晚彩排的明星",
+      "rank": 15,
+      "stop": "page_limit",
+      "title": "羊年央视春晚彩排的明星",
+      "topic_id": "231522335fc23841cccceb95d83989006a4a1b",
+      "unique_posts": 166
+    },
+    {
+      "empty_pages": {
+        "12": "no_new_results",
+        "9": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:01:58+08:00",
+      "last_observed_at": "2027-01-02T21:23:24+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "李艺彤 黄婷婷",
+      "rank": 16,
+      "stop": "page_limit",
+      "title": "李艺彤 黄婷婷",
+      "topic_id": "2315223d4f446b659e41629552a8193bbd592d",
+      "unique_posts": 115
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:02:10+08:00",
+      "last_observed_at": "2027-01-02T21:07:17+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#美以袭击致伊朗97死389伤#",
+      "rank": 17,
+      "stop": "consecutive_empty_pages",
+      "title": "美以袭击致伊朗97死389伤",
+      "topic_id": "231522dc04a31704d88199c029b58646366b9f",
+      "unique_posts": 20
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:02:08+08:00",
+      "last_observed_at": "2027-01-02T21:11:04+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#高迪让大美跟段旭桐好好处#",
+      "rank": 18,
+      "stop": "consecutive_empty_pages",
+      "title": "高迪让大美跟段旭桐好好处",
+      "topic_id": "231522dbec66e326a1d6968bfbd8086ead97a7",
+      "unique_posts": 56
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:02:30+08:00",
+      "last_observed_at": "2027-01-02T21:12:12+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#海南一中学校徽用北美洲地图引争议#",
+      "rank": 19,
+      "stop": "consecutive_empty_pages",
+      "title": "海南一中学校徽用北美洲地图引争议",
+      "topic_id": "23152280df2d6e9cf7dce24e429aaaa9c52c09",
+      "unique_posts": 64
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:02:21+08:00",
+      "last_observed_at": "2027-01-02T21:23:24+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#冬天给电车充电是个体力活#",
+      "rank": 20,
+      "stop": "page_limit",
+      "title": "冬天给电车充电是个体力活",
+      "topic_id": "231522e915a6f3faa91af8a072179bd725f0f2",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:02:36+08:00",
+      "last_observed_at": "2027-01-02T21:08:38+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#英媒称伊朗最高领袖未在袭击中身亡#",
+      "rank": 21,
+      "stop": "consecutive_empty_pages",
+      "title": "英媒称伊朗最高领袖未在袭击中身亡",
+      "topic_id": "231522da602c2c20b3be84af1ef857d6746b34",
+      "unique_posts": 39
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:02:56+08:00",
+      "last_observed_at": "2027-01-02T21:23:27+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#男子洗澡1小时一氧化碳中毒#",
+      "rank": 22,
+      "stop": "page_limit",
+      "title": "男子洗澡1小时一氧化碳中毒",
+      "topic_id": "2315220f4aad5e0224efddba97761a23559495",
+      "unique_posts": 160
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results",
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:02:44+08:00",
+      "last_observed_at": "2027-01-02T21:21:59+08:00",
+      "page_retries": 0,
+      "pages": 18,
+      "pages_at_30_minutes": 18,
+      "pages_attempted": 20,
+      "query": "肖战跨年vlog",
+      "rank": 23,
+      "stop": "page_limit",
+      "title": "肖战跨年vlog",
+      "topic_id": "231522140702ee48511e5440f9c5c7df382f4d",
+      "unique_posts": 128
+    },
+    {
+      "empty_pages": {
+        "20": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:03+08:00",
+      "last_observed_at": "2027-01-02T21:22:47+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "吴宜泽 孙怡",
+      "rank": 24,
+      "stop": "page_limit",
+      "title": "吴宜泽 孙怡",
+      "topic_id": "23152213994b89e3f3ebb5fe9d8309286d3cfb",
+      "unique_posts": 157
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:30+08:00",
+      "last_observed_at": "2027-01-02T21:08:44+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "挪威公交公司否认种族歧视",
+      "rank": 25,
+      "stop": "consecutive_empty_pages",
+      "title": "挪威公交公司否认种族歧视",
+      "topic_id": "2315223fa371a48a8260a41ef73a990107ecd0",
+      "unique_posts": 36
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:03:21+08:00",
+      "last_observed_at": "2027-01-02T21:23:30+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "哈梅内伊",
+      "rank": 26,
+      "stop": "page_limit",
+      "title": "哈梅内伊",
+      "topic_id": "231522768709695e32817bb35fb7cc9c4693f8",
+      "unique_posts": 151
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:26+08:00",
+      "last_observed_at": "2027-01-02T21:06:18+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "#以军大规模袭击伊朗核设施#",
+      "rank": 27,
+      "stop": "consecutive_empty_pages",
+      "title": "以军大规模袭击伊朗核设施",
+      "topic_id": "2315228569d555b0b108fd994abc8e33d0f432",
+      "unique_posts": 16
+    },
+    {
+      "empty_pages": {
+        "7": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:38+08:00",
+      "last_observed_at": "2027-01-02T21:11:16+08:00",
+      "page_retries": 0,
+      "pages": 6,
+      "pages_at_30_minutes": 6,
+      "pages_attempted": 9,
+      "query": "#南大碎尸案30年的真相不必急于一时#",
+      "rank": 28,
+      "stop": "consecutive_empty_pages",
+      "title": "南大碎尸案30年的真相不必急于一时",
+      "topic_id": "231522b76b07ac910284316f8a4e271651d722",
+      "unique_posts": 47
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:36+08:00",
+      "last_observed_at": "2027-01-02T21:16:19+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "#AI短剧已经对凤凰传奇下手了#",
+      "rank": 29,
+      "stop": "consecutive_empty_pages",
+      "title": "AI短剧已经对凤凰传奇下手了",
+      "topic_id": "2315228c092b664f89203182c11e670729dbc9",
+      "unique_posts": 99
+    },
+    {
+      "empty_pages": {
+        "5": "no_more_results",
+        "6": "no_more_results",
+        "7": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:54+08:00",
+      "last_observed_at": "2027-01-02T21:08:52+08:00",
+      "page_retries": 0,
+      "pages": 4,
+      "pages_at_30_minutes": 4,
+      "pages_attempted": 7,
+      "query": "#医生回应女子自称28年没睡过觉#",
+      "rank": 30,
+      "stop": "consecutive_empty_pages",
+      "title": "医生回应女子自称28年没睡过觉",
+      "topic_id": "23152204d5a90ad61427cb43f5355e091235a1",
+      "unique_posts": 34
+    },
+    {
+      "empty_pages": {
+        "6": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:41+08:00",
+      "last_observed_at": "2027-01-02T21:23:32+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#曝马丁Somi恋情#",
+      "rank": 31,
+      "stop": "page_limit",
+      "title": "曝马丁Somi恋情",
+      "topic_id": "2315226dcb15b99753ea44149b0e9ffa3b4d13",
+      "unique_posts": 88
+    },
+    {
+      "empty_pages": {
+        "15": "no_more_results",
+        "16": "no_more_results",
+        "17": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:44+08:00",
+      "last_observed_at": "2027-01-02T21:19:02+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 17,
+      "query": "#D社把平井桃认成朴宝英#",
+      "rank": 32,
+      "stop": "consecutive_empty_pages",
+      "title": "D社把平井桃认成朴宝英",
+      "topic_id": "2315223c2a269dba75ef20b6a1759a226f4d41",
+      "unique_posts": 123
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "6": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:51+08:00",
+      "last_observed_at": "2027-01-02T21:15:29+08:00",
+      "page_retries": 0,
+      "pages": 9,
+      "pages_at_30_minutes": 9,
+      "pages_attempted": 13,
+      "query": "#JackeyLove领证结婚#",
+      "rank": 33,
+      "stop": "consecutive_empty_pages",
+      "title": "JackeyLove领证结婚",
+      "topic_id": "2315221dbe787f7f2c95a4f51f1193bd94ec33",
+      "unique_posts": 59
+    },
+    {
+      "empty_pages": {
+        "4": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:03:58+08:00",
+      "last_observed_at": "2027-01-02T21:23:33+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "JDG对战AG",
+      "rank": 34,
+      "stop": "page_limit",
+      "title": "JDG对战AG",
+      "topic_id": "231522333e5a89de6c703c1b7c719843a83abc",
+      "unique_posts": 131
+    },
+    {
+      "empty_pages": {
+        "12": "no_more_results",
+        "13": "no_more_results",
+        "14": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:02+08:00",
+      "last_observed_at": "2027-01-02T21:16:25+08:00",
+      "page_retries": 0,
+      "pages": 11,
+      "pages_at_30_minutes": 11,
+      "pages_attempted": 14,
+      "query": "#李宇春说倪妮吃芒果吃出了鸡腿的感觉#",
+      "rank": 35,
+      "stop": "consecutive_empty_pages",
+      "title": "李宇春说倪妮吃芒果吃出了鸡腿的感觉",
+      "topic_id": "231522f96f7740c28e63c6a349f453be3e0eb3",
+      "unique_posts": 82
+    },
+    {
+      "empty_pages": {
+        "12": "no_new_results",
+        "13": "no_new_results",
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:08+08:00",
+      "last_observed_at": "2027-01-02T21:20:40+08:00",
+      "page_retries": 0,
+      "pages": 14,
+      "pages_at_30_minutes": 14,
+      "pages_attempted": 19,
+      "query": "#刘耀文说和宋亚轩养猪长大的#",
+      "rank": 36,
+      "stop": "consecutive_empty_pages",
+      "title": "刘耀文说和宋亚轩养猪长大的",
+      "topic_id": "231522e0d5cd16141c55ff9d69e2dc69ac64b9",
+      "unique_posts": 85
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:04:15+08:00",
+      "last_observed_at": "2027-01-02T21:23:35+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#5年前买的新能源车现在怎样了#",
+      "rank": 37,
+      "stop": "page_limit",
+      "title": "5年前买的新能源车现在怎样了",
+      "topic_id": "231522893729f32707ee99f1047c92384b3d6c",
+      "unique_posts": 173
+    },
+    {
+      "empty_pages": {
+        "6": "no_more_results",
+        "7": "no_more_results",
+        "8": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:16+08:00",
+      "last_observed_at": "2027-01-02T21:10:19+08:00",
+      "page_retries": 0,
+      "pages": 5,
+      "pages_at_30_minutes": 5,
+      "pages_attempted": 8,
+      "query": "#美顺与长生家有儿女是一个年代的#",
+      "rank": 38,
+      "stop": "consecutive_empty_pages",
+      "title": "美顺与长生家有儿女是一个年代的",
+      "topic_id": "231522f2ffe2527d9443bb98173e4fe05c08f2",
+      "unique_posts": 40
+    },
+    {
+      "empty_pages": {
+        "15": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:31+08:00",
+      "last_observed_at": "2027-01-02T21:23:36+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "伊朗",
+      "rank": 39,
+      "stop": "page_limit",
+      "title": "伊朗",
+      "topic_id": "231522b572d23ac56bed1f64644a7188d7dabe",
+      "unique_posts": 109
+    },
+    {
+      "empty_pages": {
+        "10": "no_more_results",
+        "8": "no_more_results",
+        "9": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:32+08:00",
+      "last_observed_at": "2027-01-02T21:12:40+08:00",
+      "page_retries": 0,
+      "pages": 7,
+      "pages_at_30_minutes": 7,
+      "pages_attempted": 10,
+      "query": "#没想到奥运冠军在香港租这么小房子#",
+      "rank": 40,
+      "stop": "consecutive_empty_pages",
+      "title": "没想到奥运冠军在香港租这么小房子",
+      "topic_id": "2315227faf5dffc2f248df1762d21e846fd24f",
+      "unique_posts": 63
+    },
+    {
+      "empty_pages": {
+        "6": "no_new_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:37+08:00",
+      "last_observed_at": "2027-01-02T21:23:38+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "卡黄",
+      "rank": 41,
+      "stop": "page_limit",
+      "title": "卡黄",
+      "topic_id": "231522fbd8858286a36486b3f0374296794ef7",
+      "unique_posts": 149
+    },
+    {
+      "empty_pages": {
+        "2": "no_more_results",
+        "3": "no_more_results",
+        "4": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:52+08:00",
+      "last_observed_at": "2027-01-02T21:04:52+08:00",
+      "page_retries": 0,
+      "pages": 1,
+      "pages_at_30_minutes": 1,
+      "pages_attempted": 4,
+      "query": "#伊朗最高层即便遭袭指挥体系仍能运转#",
+      "rank": 42,
+      "stop": "consecutive_empty_pages",
+      "title": "伊朗最高层即便遭袭指挥体系仍能运转",
+      "topic_id": "23152260b943da68576a514ee7b74a0ce001b0",
+      "unique_posts": 8
+    },
+    {
+      "empty_pages": {
+        "11": "no_more_results",
+        "12": "no_more_results",
+        "13": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:48+08:00",
+      "last_observed_at": "2027-01-02T21:15:41+08:00",
+      "page_retries": 0,
+      "pages": 10,
+      "pages_at_30_minutes": 10,
+      "pages_attempted": 13,
+      "query": "#白小纯青稚口碑这一块儿#",
+      "rank": 43,
+      "stop": "consecutive_empty_pages",
+      "title": "白小纯青稚口碑这一块儿",
+      "topic_id": "2315220c42cb67fd263f41fb3c23707bbc3a93",
+      "unique_posts": 78
+    },
+    {
+      "empty_pages": {
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:04:57+08:00",
+      "last_observed_at": "2027-01-02T21:23:39+08:00",
+      "page_retries": 0,
+      "pages": 19,
+      "pages_at_30_minutes": 19,
+      "pages_attempted": 20,
+      "query": "#否认anti陈都灵当事人报案#",
+      "rank": 44,
+      "stop": "page_limit",
+      "title": "否认anti陈都灵当事人报案",
+      "topic_id": "2315228c08f07062f3f6746a55dc7ce2c33565",
+      "unique_posts": 149
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:05:05+08:00",
+      "last_observed_at": "2027-01-02T21:23:41+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#没药花园称南大碎尸案有进展#",
+      "rank": 45,
+      "stop": "page_limit",
+      "title": "没药花园称南大碎尸案有进展",
+      "topic_id": "2315223fd2092b9fce3b9e0f06748bbfb6184a",
+      "unique_posts": 182
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:05:02+08:00",
+      "last_observed_at": "2027-01-02T21:23:42+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "#沈梦辰晒了好多张凌赫#",
+      "rank": 46,
+      "stop": "page_limit",
+      "title": "沈梦辰晒了好多张凌赫",
+      "topic_id": "23152218f83529132cc90fa090aba8c177c865",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "3": "no_more_results",
+        "4": "no_more_results",
+        "5": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:05:10+08:00",
+      "last_observed_at": "2027-01-02T21:06:47+08:00",
+      "page_retries": 0,
+      "pages": 2,
+      "pages_at_30_minutes": 2,
+      "pages_attempted": 5,
+      "query": "许飞说青稚跳得太那个了",
+      "rank": 47,
+      "stop": "consecutive_empty_pages",
+      "title": "许飞说青稚跳得太那个了",
+      "topic_id": "2315228bec6ba73a978b5c9cb54bda45c653dc",
+      "unique_posts": 12
+    },
+    {
+      "empty_pages": {},
+      "first_observed_at": "2027-01-02T21:05:12+08:00",
+      "last_observed_at": "2027-01-02T21:23:43+08:00",
+      "page_retries": 0,
+      "pages": 20,
+      "pages_at_30_minutes": 20,
+      "pages_attempted": 20,
+      "query": "东北菜量大到根本吃不完",
+      "rank": 48,
+      "stop": "page_limit",
+      "title": "东北菜量大到根本吃不完",
+      "topic_id": "23152273f79e549c375cd0ce9273e65b781b61",
+      "unique_posts": 181
+    },
+    {
+      "empty_pages": {
+        "4": "no_more_results",
+        "5": "no_more_results",
+        "6": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:05:23+08:00",
+      "last_observed_at": "2027-01-02T21:08:04+08:00",
+      "page_retries": 0,
+      "pages": 3,
+      "pages_at_30_minutes": 3,
+      "pages_attempted": 6,
+      "query": "#中方敦促美以立即停止打击伊朗#",
+      "rank": 49,
+      "stop": "consecutive_empty_pages",
+      "title": "中方敦促美以立即停止打击伊朗",
+      "topic_id": "2315221ce60eb0b4071d611046bc9ad830d958",
+      "unique_posts": 26
+    },
+    {
+      "empty_pages": {
+        "17": "no_more_results",
+        "18": "no_more_results",
+        "19": "no_more_results"
+      },
+      "first_observed_at": "2027-01-02T21:05:36+08:00",
+      "last_observed_at": "2027-01-02T21:20:51+08:00",
+      "page_retries": 0,
+      "pages": 16,
+      "pages_at_30_minutes": 16,
+      "pages_attempted": 19,
+      "query": "Anthropic Sift",
+      "rank": 50,
+      "stop": "consecutive_empty_pages",
+      "title": "Anthropic Sift",
+      "topic_id": "231522f86e01f963e922e5b9eafff36988eba8",
+      "unique_posts": 132
+    }
+  ],
+  "unresolved_topics": []
+}

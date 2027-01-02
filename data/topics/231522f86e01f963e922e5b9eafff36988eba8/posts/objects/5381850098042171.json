@@ -1,0 +1,26 @@
+{
+  "account": {
+    "badge": "蓝V",
+    "observed_at": "2027-01-02T21:20:04+08:00",
+    "source": "mobile_user",
+    "verified": true,
+    "verified_reason": "凤凰网科技频道官方微博",
+    "verified_type": 3,
+    "verified_type_ext": 0
+  },
+  "body": "【\n#新版Claude仍暗藏监控脚本#\n】\n#新版Claude被曝藏两套监控脚本#\n开发者 u/Present_Hawk5463 今天（12 月 30 日）在 Reddit 社区发帖，除了引发“间谍软件”风波的 Umber Finch 外，在最新修复版 20.3155.2 中，依然存在 Sift 和 Glistening Summit 两套设备指纹识别机制。\n此前，Anthropic 于 12 月 29 日承认 Claude Desktop 存在反欺诈检测测试（Umber Finch），并称仅涉及不到 10% 个人账号，正在删除已收集数据，在最新 20.3155.2 稳定版中已移除相关代码。\n不过该开发者深入挖掘 20.3155.2 稳定版，发现依然存在两套设备指纹识别机制。其中 Sift 下载脚本 s-122.js，登录页随后向 s-cdn.anthropic.com 发起图片请求，返回一张 1×1 像素的 GIF。\n请求网址携带 79 个参数，涵盖屏幕尺寸、内存、CPU 线程数、时区，以及对自动化、隐私浏览和广告拦截的检测。\nGlistening Summit 则运行在客户端内嵌的网页应用中，包含名为 SendBrowserReport 的组件，可采集 23 项浏览器与设备属性。\n该机制还识别 WebGL 和 Canvas 图形指纹，并将数据提交至与 Umber Finch 相同的接口。部分采集逻辑位于受保护的 WebAssembly 模块中，完整采集范围尚不明确。\n有用户在 Windows 平台复核，称发现 16 次成功的 Sift 请求，并确认 Glistening Summit 相关组件下载，但其数据是否成功上传尚未证实。（IT之家）\n收起\nd",
+  "body_observation": {
+    "complete": true,
+    "observed_at": "2027-01-02T21:11:20.584861+08:00",
+    "search_body": "【\n#新版Claude仍暗藏监控脚本#\n】\n#新版Claude被曝藏两套监控脚本#\n开发者 u/Present_Hawk5463 今天（12 月 30 日）在 Reddit 社区发帖，除了引发“间谍软件”风波的 Umber Finch 外，在最新修复版 20.3155.2 中，依然存在 Sift 和 Glistening Summit 两套设备指纹识别机制。\n此前，Anthropic 于 12 月 ...\n全文",
+    "search_observed_at": "2027-01-02T21:20:04+08:00",
+    "search_source": "m.weibo.cn/search",
+    "source": "s.weibo.com/aisearchmore",
+    "via": "pc_reference_raw"
+  },
+  "created_at_text": "Wed Dec 30 15:41:56 +0800 2026",
+  "mid": "5381850098042171",
+  "uid": "1856404484",
+  "url": "https://m.weibo.cn/detail/5381850098042171",
+  "username": "凤凰网科技"
+}
