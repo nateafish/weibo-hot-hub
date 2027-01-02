@@ -1,0 +1,13 @@
+{
+  "body": "2027年1月1日，Anthropic的CTO Rahul Patil出来道歉了。\n根据官方公告，从2024年6月到2026年12月，Claude持续向一家叫作Sift的第三方反欺诈公司错误地发送用户的聊天标题、项目名称、网页地址等信息。部分移动端用户甚至还可能被收集了地理位置。\n整整两年半，包括花了大价钱购买Enterprise企业版的客户，也没能幸免。\n根据第三方技术人员的调查，相关追踪程序里面倒是存在针对Anthropic自家员工账号的特殊处理。\n此外Tong Davis则爆料：OpenAI的智能体发现了类似的问题——即便你已经删除了Claude账号和数据，Anthropic确认你删除这些信息后，在Mac上你依旧会被最终请求。\n同时OpenAI也被曝出，Codex本地代码已经回传长达半年！ChatGPT桌面版的客户端中潜伏着一个Bug。未提交的代码、未跟踪的文件，可能都被发到了OpenAI的服务器上。\n无论是白嫖的免费版，还是交了钱Plus、Pro会员，甚至是标准的团队版账户，无一幸免。它会将高达1 MiB的本地改动代码，连同那些绝密的.env密钥文件，全部以明文形式发送至一个数据分析接口，唯一安全的，只有开启了「零数据保留」的企业版客户，以及只使CLI命令行的极客。\n收起\nd",
+  "evidence": "source_confirmed",
+  "mid": "5382905230001493",
+  "observed_at": "2027-01-02T21:11:26.727677+08:00",
+  "saved_at": "2027-01-02T21:32:03+08:00",
+  "source": "s.weibo.com/aisearchmore",
+  "source_capture_hour": "2027/01/02/21",
+  "source_raw_path": "2027-01-02/21/pc-reference/211126-727677-89d7c12d.json.gz",
+  "source_raw_run_id": "42c9d34ca54e4fa699433b9cb3402cc3",
+  "url": "https://m.weibo.cn/detail/5382905230001493",
+  "via": "archive_reuse"
+}
